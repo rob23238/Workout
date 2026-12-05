@@ -575,7 +575,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-05-sat-invrow";
+const APP_VERSION = "2026-12-05-sat-back-abs";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -737,33 +737,21 @@ const DAYS = [
     ["Doorway chest stretch","30 sec each side","Opens the chest after bench","",S("doorway chest stretch")],
     ["Pigeon","45 sec each side","Relaxed pigeon, chest tall, breathe into the outer hip",FMF,S("pigeon stretch form")]]}
   ]},
- {id:"sat", chip:"Sat", kicker:"Saturday · Home Gym Quick Hit", title:"Bench · Back · Abs", time:"~40 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch B (no push-ups tonight: bench covered chest)",
+ {id:"sat", chip:"Sat", kicker:"Saturday · Back + Abs", title:"Straight-Arm Pulldown · Pallof Press · Woodchops", time:"~20 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch B",
   blocks:[
-   {h:"Set Up First", m:"1 min", note:"40 minutes, in and out: bench pyramid, back, abs, done. You haven't benched this week, so your chest is fully rested. Smith stoppers just below your chest, check your plates (45s, not 35s). Water with electrolytes first.", rows:[]},
-   {h:"Warm-Up + Posture", m:"4 min", rows:[
+   {h:"Set Up First", m:"1 min", note:"Quick hit: back and rotational core, done. Rope on a high cable, a D-handle on a chest-height cable. Mobility between every set.", rows:[]},
+   {h:"Warm-Up + Posture", m:"3 min", rows:[
     ["Band pull-aparts + chin tuck","1 × 15","Pull the band apart to your chest and at the same time slide your chin straight back. Posture",HAM,S("band pull apart chin tuck posture")],
-    ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec. Wakes up your lats",LW,S("scapular pull ups form")],
-    ["Bench ramp-up","Bar × 10, 135 × 5","Smith machine. Fast and crisp, just grooving the bar path before the pyramid",HAM,S("smith machine bench press form")]]},
-   {h:"Bench Press Pyramid", m:"15 min", note:"Your usual pyramid. Smith machine, stoppers just below your chest. Superset A: each bench set, straight into 25 incline push-ups, then prone around the world, rest 2 min. Set 5 is your top set: do it fresh, no push-ups after.", rows:[
-    ["Set 1","200 × 10","Feet flat, shoulder blades pinched and down, 2 sec down. Watch your right shoulder at the bottom: if it rolls forward, keep both blades pinned","",S("smith machine bench press form"),"A1"],
-    ["Incline push-ups","25 · bodyweight (1 of 4)","Feet on the bench, body straight like a plank, chest to the floor. If 25 breaks, take 5 breaths and finish it",LW,S("feet elevated push up form"),"A2"],
-    ["Set 2","215 × 8","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (2 of 4)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 3","235 × 6","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (3 of 4)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 4","245 × 5","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (4 of 4)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 5","275 × 5","Top set: last time was 275 × 4 easy. 2 sec down, stoppers set, full rest before it. 5 clean reps = 315 is in you",HAM,""],
-    ["Between sets: prone around the world","5 slow reps","Shoulder mobility during your rest. Face down, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility")]]},
-   {h:"Back", m:"12 min", note:"Home gym: no lat pulldown here, so pull-ups take its place. Back is the #1 goal. Superset B, 4 rounds: pull-ups, straight into Smith inverted rows, rest 90 sec. Pull with your elbows and squeeze your shoulder blades, not your arms.", rows:[
-    ["Dead-hang pull-ups","4 × 8 · bodyweight","Stands in for the lat pulldown. Every rep from a dead hang: pool move, crush the bar, pull with your back, chin over, 2 sec down. Stop the set at the first rep that isn't perfect",LW,S("strict pull up form"),"B1"],
-    ["Smith inverted row","4 × 10 · bodyweight","Stands in for the seated row, no bench needed. Lock the Smith bar at about hip height, lie under it, grip a little wider than shoulders, heels on the floor, body straight like a plank. Pull your chest to the bar, squeeze your shoulder blades 1 sec, 2 sec down. Too easy? Lower the bar a notch or put your feet up. Rest 90 sec",LW,S("smith machine inverted row form"),"B2"]]},
-   {h:"Abs", m:"8 min", note:"Superset C, 3 rounds: hanging leg raises, straight into incline sit-ups, then the hip flexor stretch, rest 45 sec.", rows:[
-    ["Hanging leg raise, full range","3 × 6 · bodyweight","Shoulders down, curl your pelvis up first, 3 sec down, no swinging. Stop before your form breaks",MINE,S("hanging leg raise full range no swing"),"C1"],
-    ["Incline sit-ups","3 × 15 · hold a plate on the last set if easy","Feet hooked on the incline bench, arms crossed or plate on your chest. Curl up one vertebra at a time, 2 sec down. Rest 45 sec",AC,S("decline bench sit up form"),"C2"],
-    ["Between sets: half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone, squeeze the back glute FIRST, then shift forward a little. Leg raises and sit-ups tighten your hip flexors; this undoes it and helps the pelvic tilt",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt"),"C3"]]},
+    ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec. Wakes up your lats",LW,S("scapular pull ups form")]]},
+   {h:"Back", m:"7 min", note:"Back is the #1 goal. 4 sets, around the world during the rest, then rest 60 sec.", rows:[
+    ["Cable straight-arm pulldown","4 × 12–15 @ 40–60 lb (rope or bar)","Cable up high, step back, slight hinge, arms straight. Push the rope down to your thighs in an arc using only your lats (the pool move), 2-sec squeeze at the bottom, 3 sec back up to a full stretch. Feel it under your armpits, not in your arms. This is the move that teaches your back to drive your pull-ups. Last set: go heavier for 10",LW,S("cable straight arm pulldown form"),"A1"],
+    ["Between sets: prone around the world","5 slow reps","Shoulder mobility. Face down, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility"),"A2"]]},
+   {h:"Abs · Rotation", m:"8 min", note:"Superset B, 3 rounds: Pallof press, straight into woodchops, then the hip flexor stretch, rest 45 sec. Pallof = resist the twist; woodchop = create the twist. Both make your core strong for sports and boxing.", rows:[
+    ["Cable Pallof press","3 × 10 each side · 2-sec hold","Cable at chest height, stand sideways to it, feet shoulder-width, handle at your chest. Press your hands straight out, hold 2 sec without letting the cable twist you, bring them back. Ribs down, glutes tight, hips square. Too easy? Step farther from the cable",AC,S("cable pallof press form"),"B1"],
+    ["Cable woodchop, high to low","3 × 10 each side @ 20–30 lb","Cable high, pull it down across your body to the opposite hip. Turn from your hips and core, arms stay long, control it back. Same rotation as a throw or a hook",AC,S("cable woodchop high to low form"),"B2"],
+    ["Between sets: half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone, squeeze the back glute FIRST, then shift forward a little. Pelvic tilt fix",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt"),"B3"]]},
    {h:"Cool-Down", m:"1 min", rows:[
-    ["Doorway chest stretch","30 sec each side","Forearm on the door frame at shoulder height, step through. Opens the chest after bench","",S("doorway chest stretch")]]}
+    ["Child's pose","45 sec","Knees wide, sit back toward your heels, arms long. Breathe into your lats and lower back","",S("child's pose stretch")]]}
   ]},
  {id:"sun", chip:"Sun", kicker:"Sunday · Skills + Squat", title:"Handstand · L-Sit · Pike · Squat · Pull-Ups", time:"~45 min", stair:["35-min climb","optional today: easy level 6–7 only if your legs feel OK"], night:"Night stretch + 100 push-ups",
   blocks:[
