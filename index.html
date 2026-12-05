@@ -575,7 +575,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-02-wed-facepull";
+const APP_VERSION = "2026-12-05-sat-quickhit";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -737,32 +737,24 @@ const DAYS = [
     ["Doorway chest stretch","30 sec each side","Opens the chest after bench","",S("doorway chest stretch")],
     ["Pigeon","45 sec each side","Relaxed pigeon, chest tall, breathe into the outer hip",FMF,S("pigeon stretch form")]]}
   ]},
- {id:"sat", chip:"Sat", kicker:"Saturday · YMCA", title:"Back · Shoulders · Hamstrings · Arms · Core", time:"~42 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch (no push-ups tonight: chest worked Thu and Fri)",
+ {id:"sat", chip:"Sat", kicker:"Saturday · Quick Hit", title:"Bench · Back · Abs", time:"~40 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch (no push-ups tonight: chest worked Fri and today)",
   blocks:[
-   {h:"Set Up First", m:"1 min", note:"YMCA day: the machines you don't have at home. You benched, squatted and did pull-ups this week, so today is back, V-taper shoulders, hamstrings and the arms you skipped. No heavy legs, no heavy chest. Mobility between every set.", rows:[]},
-   {h:"Warm-Up + Posture", m:"5 min", rows:[
-    ["Band pull-aparts + chin tuck","1 × 15","Pull the band apart to your chest and at the same time slide your chin straight back. Posture",HAM,S("band pull apart chin tuck posture")],
-    ["Wall slides","1 × 8","Forearms on the wall, slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
-    ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec. Wakes up your lats",LW,S("scapular pull ups form")],
-    ["Wrist + elbow circles","10 each way","Gets wrists and elbows ready to pull and curl","",S("wrist elbow warm up circles")]]},
-   {h:"Back", m:"12 min", note:"Back is the #1 goal. Superset A, 4 rounds: lat pulldowns, straight into seated cable rows, then around the world, rest 90 sec. Pull with your elbows and squeeze your shoulder blades, not your arms.", rows:[
-    ["Lat pulldown","4 × 8–10 · start around 140–160 lb","Grip a little wider than your shoulders, thighs locked under the pad. Pull your shoulders DOWN first (the pool move), then drive your elbows to your back pockets, bar to your upper chest. Chest up, slight lean back, no swinging. 1-sec squeeze, 3 sec up. Same move as a pull-up: perfect reps here fix your pull-ups",HAM,S("lat pulldown form lats"),"A1"],
-    ["Seated cable row","4 × 10 · start around 120–140 lb","Close-grip handle, chest tall, slight bend in the knees. Pull the handle to your belly button, elbows tight to your sides, squeeze your shoulder blades 1 sec, 3 sec forward to a full stretch without rounding. Thickness for your mid-back and posture",HAM,S("seated cable row form"),"A2"],
-    ["Between sets: prone around the world","5 slow reps","Shoulder mobility. Face down on a mat, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility"),"A3"]]},
-   {h:"Hamstrings + Shoulders", m:"8 min", note:"Superset B, 3 rounds: hamstring curls, lateral raises, then the world's greatest stretch, rest 60 sec.", rows:[
-    ["Hamstring curl machine (lying or seated)","3 × 10–12 @ 60 lb","Hips pressed into the pad, curl your heels toward your butt, 3 sec down to a full stretch. Last week 70 was your 8-rep weight: own 60 × 12 straight, then go back to 70. Hamstrings for the L-sit, sprinting and your knees",HAM,S("lying hamstring curl machine form"),"B1"],
-    ["Dumbbell lateral raise","3 × 12–15 @ 20–30 lb","V-taper. Slight bend in the elbows, raise your arms out to the side to shoulder height, leading with your elbows, 3 sec down. Light and strict, the last reps should burn",HAM,S("dumbbell lateral raise form side delts"),"B2"],
-    ["Between sets: world's greatest stretch","2 each side","Deep lunge, inside elbow down by your front foot, rotate and reach to the ceiling, then straighten the front leg. Hips, hamstrings and T-spine",AD,S("world's greatest stretch how to"),"B3"]]},
-   {h:"Arms", m:"9 min", note:"Superset C, 3 rounds: hammer-to-curls, dips, then the doorway chest stretch, rest 60 sec.", rows:[
-    ["Standing hammer-to-curl","3 × 8 each arm @ 30–40 lb","Start palms facing each other (hammer). Curl halfway, then turn your palm up as you finish and squeeze at the top. Turn back to hammer on the way down, 3 sec. Elbows pinned, no swinging",HAM,S("hammer curl to supination curl dumbbell"),"C1"],
-    ["Dips, bodyweight","3 × 10–12","Triceps focus: stay upright (less lean), elbows tucked, lower until your elbows hit about 90°, press up and lock out. Shoulders down, away from your ears. Your chest already worked hard this week, so no added weight today",LW,S("triceps dips upright form"),"C2"],
-    ["Between sets: doorway chest stretch","20 sec each side","Forearm on the door frame or a post at shoulder height, step through. Keeps your shoulders from rounding after all the pressing this week","",S("doorway chest stretch"),"C3"]]},
-   {h:"Core · Rotation", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec. Rotation for sports and boxing.", rows:[
-    ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Pull it down across your body to the opposite hip, turn from your hips and core, arms long. Same rotation as a throw or a hook",AC,S("cable woodchop high to low form"),"D1"],
-    ["Cable rotational punch","2 × 8 each side @ 15–25 lb","Cable at chest height behind you, boxing stance. Drive off your back foot, turn your hips first, then punch straight out fast. Control it back slow",AC,S("cable rotational punch core power"),"D2"]]},
-   {h:"Cool-Down", m:"2 min", rows:[
-    ["Child's pose","45 sec","Knees wide, sit back toward your heels, arms long. Breathe into your lower back and lats","",S("child's pose stretch")],
-    ["Seated pike stretch","30 sec","Legs straight, flat back, fold forward from the hips. Hamstrings after the curls","",S("seated pike stretch flat back")]]}
+   {h:"Set Up First", m:"1 min", note:"Home gym, 40 minutes, in and out: bench, back, abs, done. Smith stoppers just below your chest, cable rope and single handle ready. You benched heavy yesterday, so today is smooth reps, not a max: if your chest feels beat, use 225. Water with electrolytes first.", rows:[]},
+   {h:"Warm-Up + Posture", m:"4 min", rows:[
+    ["Cable face pull, light","2 × 15 @ 20–30 lb (rope)","Rope at forehead height. Pull to your forehead, elbows high, thumbs back, chin slides straight back. Wakes up your rear delts and posture",HAM,S("cable face pull form")],
+    ["Prone around the world","1 × 8 slow","Shoulder + upper-back mobility. Face down, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility")],
+    ["Bench ramp-up","135 × 8, then 185 × 5","Smith machine. Fast and crisp, just grooving the bar path before your work sets",HAM,S("smith machine bench press form")]]},
+   {h:"Bench + Pull-Ups", m:"16 min", note:"Superset A, 4 rounds: bench set, straight into pull-ups, rest 90 sec. Push then pull: your chest rests while your back works.", rows:[
+    ["Smith bench press","4 × 6 @ 235","Feet flat, shoulder blades pinched and down. 2 sec down to your chest, press up fast. Watch the right shoulder at the bottom: keep both blades pinned. Last set of 6 flies up? Next time 245. Rest 90 sec after the pull-ups",HAM,S("smith machine bench press form"),"A1"],
+    ["Dead-hang pull-ups","4 × 8 · bodyweight","Every rep from a dead hang: pool move, crush the bar, pull with your back, chin over, 2 sec down. Stop the set at the first rep that isn't perfect. Rest 90 sec",LW,S("strict pull up form"),"A2"]]},
+   {h:"Back · Cables", m:"10 min", note:"Superset B, 3 rounds: single-arm rows (both arms), straight into face pulls, rest 60 sec. Back is the #1 goal: pull with your elbows, not your hands.", rows:[
+    ["Single-arm cable row","3 × 10 each arm @ 50–70 lb","Handle at chest height, staggered stance. Pull your elbow back past your ribs, squeeze 1 sec, 2 sec forward to a full stretch. Don't twist your torso. Right arm first for the rounded right shoulder",HAM,S("single arm cable row form"),"B1"],
+    ["Cable face pull","3 × 15 @ 30–40 lb (rope)","Heavier than the warm-up. Pull to your forehead, elbows high, thumbs back, 2-sec squeeze, chin slides straight back. Rear delts for posture and the V-taper. Rest 60 sec",HAM,S("cable face pull form"),"B2"]]},
+   {h:"Abs", m:"8 min", note:"Superset C, 3 rounds: hanging leg raises, straight into incline sit-ups, rest 45 sec.", rows:[
+    ["Hanging leg raise, full range","3 × 6 · bodyweight","Shoulders down, curl your pelvis up first, 3 sec down, no swinging. Stop before your form breaks",MINE,S("hanging leg raise full range no swing"),"C1"],
+    ["Incline sit-ups","3 × 15 · hold a plate on the last set if easy","Feet hooked on the incline bench, arms crossed or plate on your chest. Curl up one vertebra at a time, 2 sec down. Rest 45 sec",AC,S("decline bench sit up form"),"C2"]]},
+   {h:"Cool-Down", m:"1 min", rows:[
+    ["Doorway chest stretch","30 sec each side","Forearm on the door frame at shoulder height, step through. Opens the chest after bench","",S("doorway chest stretch")]]}
   ]},
  {id:"sun", chip:"Sun", kicker:"Sunday · Skills + Squat", title:"Handstand · L-Sit · Pike · Squat · Pull-Ups", time:"~45 min", stair:["35-min climb","optional today: easy level 6–7 only if your legs feel OK"], night:"Night stretch + 100 push-ups",
   blocks:[
@@ -800,6 +792,33 @@ const SAVED_EXERCISES = [
 ];
 /* Not on the schedule this week; kept for next week. */
 const SPARE_DAYS = [
+ {id:"sat", chip:"Sat", kicker:"Saturday · YMCA (saved)", title:"Back · Shoulders · Hamstrings · Arms · Core", time:"~42 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch (no push-ups tonight: chest worked Thu and Fri)",
+  blocks:[
+   {h:"Set Up First", m:"1 min", note:"YMCA day: the machines you don't have at home. You benched, squatted and did pull-ups this week, so today is back, V-taper shoulders, hamstrings and the arms you skipped. No heavy legs, no heavy chest. Mobility between every set.", rows:[]},
+   {h:"Warm-Up + Posture", m:"5 min", rows:[
+    ["Band pull-aparts + chin tuck","1 × 15","Pull the band apart to your chest and at the same time slide your chin straight back. Posture",HAM,S("band pull apart chin tuck posture")],
+    ["Wall slides","1 × 8","Forearms on the wall, slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
+    ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec. Wakes up your lats",LW,S("scapular pull ups form")],
+    ["Wrist + elbow circles","10 each way","Gets wrists and elbows ready to pull and curl","",S("wrist elbow warm up circles")]]},
+   {h:"Back", m:"12 min", note:"Back is the #1 goal. Superset A, 4 rounds: lat pulldowns, straight into seated cable rows, then around the world, rest 90 sec. Pull with your elbows and squeeze your shoulder blades, not your arms.", rows:[
+    ["Lat pulldown","4 × 8–10 · start around 140–160 lb","Grip a little wider than your shoulders, thighs locked under the pad. Pull your shoulders DOWN first (the pool move), then drive your elbows to your back pockets, bar to your upper chest. Chest up, slight lean back, no swinging. 1-sec squeeze, 3 sec up. Same move as a pull-up: perfect reps here fix your pull-ups",HAM,S("lat pulldown form lats"),"A1"],
+    ["Seated cable row","4 × 10 · start around 120–140 lb","Close-grip handle, chest tall, slight bend in the knees. Pull the handle to your belly button, elbows tight to your sides, squeeze your shoulder blades 1 sec, 3 sec forward to a full stretch without rounding. Thickness for your mid-back and posture",HAM,S("seated cable row form"),"A2"],
+    ["Between sets: prone around the world","5 slow reps","Shoulder mobility. Face down on a mat, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility"),"A3"]]},
+   {h:"Hamstrings + Shoulders", m:"8 min", note:"Superset B, 3 rounds: hamstring curls, lateral raises, then the world's greatest stretch, rest 60 sec.", rows:[
+    ["Hamstring curl machine (lying or seated)","3 × 10–12 @ 60 lb","Hips pressed into the pad, curl your heels toward your butt, 3 sec down to a full stretch. Last week 70 was your 8-rep weight: own 60 × 12 straight, then go back to 70. Hamstrings for the L-sit, sprinting and your knees",HAM,S("lying hamstring curl machine form"),"B1"],
+    ["Dumbbell lateral raise","3 × 12–15 @ 20–30 lb","V-taper. Slight bend in the elbows, raise your arms out to the side to shoulder height, leading with your elbows, 3 sec down. Light and strict, the last reps should burn",HAM,S("dumbbell lateral raise form side delts"),"B2"],
+    ["Between sets: world's greatest stretch","2 each side","Deep lunge, inside elbow down by your front foot, rotate and reach to the ceiling, then straighten the front leg. Hips, hamstrings and T-spine",AD,S("world's greatest stretch how to"),"B3"]]},
+   {h:"Arms", m:"9 min", note:"Superset C, 3 rounds: hammer-to-curls, dips, then the doorway chest stretch, rest 60 sec.", rows:[
+    ["Standing hammer-to-curl","3 × 8 each arm @ 30–40 lb","Start palms facing each other (hammer). Curl halfway, then turn your palm up as you finish and squeeze at the top. Turn back to hammer on the way down, 3 sec. Elbows pinned, no swinging",HAM,S("hammer curl to supination curl dumbbell"),"C1"],
+    ["Dips, bodyweight","3 × 10–12","Triceps focus: stay upright (less lean), elbows tucked, lower until your elbows hit about 90°, press up and lock out. Shoulders down, away from your ears. Your chest already worked hard this week, so no added weight today",LW,S("triceps dips upright form"),"C2"],
+    ["Between sets: doorway chest stretch","20 sec each side","Forearm on the door frame or a post at shoulder height, step through. Keeps your shoulders from rounding after all the pressing this week","",S("doorway chest stretch"),"C3"]]},
+   {h:"Core · Rotation", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec. Rotation for sports and boxing.", rows:[
+    ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Pull it down across your body to the opposite hip, turn from your hips and core, arms long. Same rotation as a throw or a hook",AC,S("cable woodchop high to low form"),"D1"],
+    ["Cable rotational punch","2 × 8 each side @ 15–25 lb","Cable at chest height behind you, boxing stance. Drive off your back foot, turn your hips first, then punch straight out fast. Control it back slow",AC,S("cable rotational punch core power"),"D2"]]},
+   {h:"Cool-Down", m:"2 min", rows:[
+    ["Child's pose","45 sec","Knees wide, sit back toward your heels, arms long. Breathe into your lower back and lats","",S("child's pose stretch")],
+    ["Seated pike stretch","30 sec","Legs straight, flat back, fold forward from the hips. Hamstrings after the curls","",S("seated pike stretch flat back")]]}
+  ]},
  {id:"sat", chip:"Sat", kicker:"Saturday · Next Week", title:"Lower Body A · Power + Squat", time:"~45 min", stair:["35-min intervals","after leg day"], night:"Night stretch + 100 push-ups",
   blocks:[
    {h:"Jump Rope + Warm-Up", m:"6 min", rows:[
