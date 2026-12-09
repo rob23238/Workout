@@ -575,7 +575,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-09-40min-week.5";
+const APP_VERSION = "2026-12-09-40min-week.6";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -630,16 +630,16 @@ const DAYS = [
  {id:"wed", chip:"Wed", kicker:"Wednesday · Upper A · Home", title:"Incline · Pull-Ups · Handstand · V-Taper", time:"40 min", stair:["35-min climb","optional, after you lift"], night:"Night stretch",
   blocks:[
    {h:"Set Up First", m:"1 min", note:"40 minutes, in and out. Incline bench at 30–45°, bar loaded at 135, 25 lb dumbbells and the rope on the cable. Water with electrolytes first. Mobility between every set.", rows:[]},
-   {h:"Warm-Up + Posture", m:"4 min", rows:[
+   {h:"Warm-Up + Posture", m:"3 min", rows:[
     ["Band pull-aparts + chin tuck","1 × 15, then 1 × 12 right arm only","Pull the band to your chest and slide your chin straight back. Extra set for the more rounded right shoulder",HAM,S("band pull apart chin tuck posture")],
     ["Wall slides","1 × 8","Forearms on the wall, slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
     ["Wrist rocks on the floor","1 × 10 each way","Wrists ready for the handstand","",S("wrist warm up handstand")],
     ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec",LW,S("scapular pull ups form")]]},
-   {h:"Skill · Handstand", m:"3 min", note:"Calisthenics first while you're fresh. Rest 30 sec between holds.", rows:[
-    ["Wall handstand hold, chest to wall","3 × 30–40 sec · bodyweight","Walk your feet up the wall until your chest faces it. Arms locked, push the floor away so your shoulders reach your ears, squeeze your glutes, point your toes. One straight line. All 3 at 40 sec? Next week 45",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"]]},
-   {h:"Incline Bench Press", m:"11 min", note:"Superset A, 3 rounds: incline bench, straight into 25 incline push-ups, then around the world, rest 2 min. Warm up 135 × 8 first.", rows:[
-    ["Incline bench press","3 × 8 @ 165–175","Feet flat, shoulder blades pinched and down. Lower to your upper chest in 2–3 sec, press up and slightly back. All 3 × 8 clean at 175? Next time 185",HAM,S("incline barbell bench press form"),"A1"],
-    ["Incline push-ups (feet on the bench)","3 × 25 · bodyweight","Straight from the bench. Body straight like a plank, chest to the floor. If a set breaks, take 5 breaths and finish it",LW,S("feet elevated push up form"),"A2"],
+   {h:"Skill · Handstand", m:"2 min", note:"Calisthenics first while you're fresh. Rest 30 sec between holds.", rows:[
+    ["Wall handstand hold, chest to wall","2 × 30–40 sec · bodyweight","Walk your feet up the wall until your chest faces it. Arms locked, push the floor away so your shoulders reach your ears, squeeze your glutes, point your toes. One straight line. Both at 40 sec? Next week 45",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"]]},
+   {h:"Incline Bench Press", m:"14 min", note:"Superset A, 4 rounds: incline bench, straight into 25 incline push-ups, then around the world, rest 2 min. Warm up 135 × 8 first.", rows:[
+    ["Incline bench press","4 × 8 @ 165–175","Feet flat, shoulder blades pinched and down. Lower to your upper chest in 2–3 sec, press up and slightly back. All 4 × 8 clean at 175? Next time 185",HAM,S("incline barbell bench press form"),"A1"],
+    ["Incline push-ups (feet on the bench)","4 × 25 · bodyweight","Straight from the bench. Body straight like a plank, chest to the floor. If a set breaks, take 5 breaths and finish it",LW,S("feet elevated push up form"),"A2"],
     ["Between sets: prone around the world","5 slow reps","Shoulder mobility. Face down, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility"),"A3"]]},
    {h:"Pull-Up Volume", m:"8 min", guide:true, note:"Pull-up day 1 of 2. 4 strict sets: dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Hip flexor stretch during the rest, then rest 90 sec.", rows:[
     ["Bodyweight pull-ups","4 × 8 perfect · build to 4 × 10","Only perfect reps count: end the set at the first rep that isn't. All 4 × 8 perfect? Add 1 rep per set next week until 4 × 10",LW,S("strict pull up form"),"B1"],
@@ -650,7 +650,7 @@ const DAYS = [
    {h:"Core", m:"5 min", note:"Superset D, 2 rounds, rest 60 sec. Rotation this week: hanging raises + woodchop.", rows:[
     ["Hanging leg raise, full range","2 × 5–6 · bodyweight","Shoulders down, curl your pelvis up first, 3 sec down, no swinging",MINE,S("hanging leg raise full range no swing"),"D1"],
     ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Slow and controlled: 2 sec across, 2 sec back. Pull it down across your body to the opposite hip, turn from your hips, arms stay long",AC,S("cable woodchop high to low form"),"D2"]]},
-   {h:"Cool-Down", m:"2 min", rows:[
+   {h:"Cool-Down", m:"1 min", rows:[
     ["Doorway chest stretch","30 sec each side","Forearm on the door frame at shoulder height, step through. Opens the chest after pressing","",S("doorway chest stretch")]]}
   ]},
  {id:"thu", chip:"Thu", kicker:"Thursday · Legs · Home", title:"Vertical Jump · Squat · Bulgarians · Core", time:"40 min", stair:["35-min climb","optional, later today: legs come first"], night:"Night stretch + 100 push-ups",
@@ -682,28 +682,30 @@ const DAYS = [
  {id:"fri", chip:"Fri", kicker:"Friday · Upper B · Home", title:"Bench · Cable Pulldown · Zercher · Arms · L-Sit", time:"40 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch",
   blocks:[
    {h:"Set Up First", m:"1 min", note:"Home gym, Smith machine: stoppers just below your chest. Check your plates: 45s, not 35s. Both cables up high (long bar + rope) for pulldowns; move one low with a single handle for the lateral raises. Mobility between every set.", rows:[]},
-   {h:"Warm-Up + Posture", m:"4 min", rows:[
+   {h:"Warm-Up + Posture", m:"3 min", rows:[
     ["Band pull-aparts + chin tuck","1 × 15","Pull the band apart to your chest and slide your chin straight back. Posture",HAM,S("band pull apart chin tuck posture")],
     ["Wall slides","1 × 8","Forearms on the wall, slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
     ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec. Wakes up your lats",LW,S("scapular pull ups form")],
     ["Wrist + elbow circles","10 each way","Wrists and elbows ready to bench and curl","",S("wrist elbow warm up circles")]]},
-   {h:"Bench Press Pyramid", m:"13 min", note:"Warm up: bar × 10, 135 × 5. Each of the first 3 sets goes straight into 25 incline push-ups (no vest), then rest 2 min. Set 4 is your top set: fresh, no push-ups after. Watch the right shoulder at the bottom: if it rolls forward, lower the weight.", rows:[
-    ["Set 1","205 × 10","","",S("smith machine bench press form"),"A1"],
-    ["Incline push-ups","25 · bodyweight (1 of 3)","If 25 breaks, take 5 breaths and finish it","",S("feet elevated push up form"),"A2"],
-    ["Set 2","235 × 6","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (2 of 3)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 3","255 × 4","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (3 of 3)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 4","275 × 5","Top set: last best was 275 × 4 easy. 2 sec down, stoppers set, full rest before it. 5 clean = a 315 single is close",HAM,""],
+   {h:"Bench Press Pyramid", m:"16 min", note:"Warm up: bar × 10, 135 × 5. Superset A: each of the first 4 sets goes straight into 25 incline push-ups (no vest), then rest 2 min. 100 push-ups total. Set 5 is your top set: fresh, no push-ups after. Watch the right shoulder at the bottom: if it rolls forward, lower the weight.", rows:[
+    ["Set 1","200 × 10","","",S("smith machine bench press form"),"A1"],
+    ["Incline push-ups","25 · bodyweight (1 of 4)","If 25 breaks, take 5 breaths and finish it","",S("feet elevated push up form"),"A2"],
+    ["Set 2","215 × 8","","","","A1"],
+    ["Incline push-ups","25 · bodyweight (2 of 4)","Straight from the bench, then rest 2 min","","","A2"],
+    ["Set 3","235 × 6","","","","A1"],
+    ["Incline push-ups","25 · bodyweight (3 of 4)","Straight from the bench, then rest 2 min","","","A2"],
+    ["Set 4","245 × 5","","","","A1"],
+    ["Incline push-ups","25 · bodyweight (4 of 4)","Straight from the bench, then rest 2 min","","","A2"],
+    ["Set 5","275 × 5","Top set: last best was 275 × 4 easy. 2 sec down, stoppers set, full rest before it. 5 clean = a 315 single is close",HAM,""],
     ["Between sets: prone around the world","5 slow reps","Shoulder mobility during the rest. Face down, hands off the floor, sweep from your lower back to overhead and back, thumbs up as you pass your shoulders","",S("prone around the world shoulder mobility")]]},
    {h:"Back · V-Taper + Zercher", m:"11 min", note:"Superset R, 3 rounds: kneeling cable lat pulldown, Zercher squat on the Smith, then straight-arm pulldown, rest 60 sec. Both cables up high: long bar on one side, rope on the other. Back and legs don't compete, so both stay strong.", rows:[
     ["Kneeling cable lat pulldown","3 × 10 · heavy (start around 100–120 lb)","Your home lat pulldown, loaded from the stack. Long bar on a high cable, kneel facing it, hands a little wider than your shoulders. Shoulders DOWN first (the pool move), then drive your elbows to your back pockets, bar to your upper chest. Chest up, slight lean back, 1-sec squeeze, 3 sec up to a full stretch. Lat width = the top of the V",HAM,S("kneeling cable lat pulldown form"),"R1"],
-    ["Smith Zercher squat","3 × 5 @ 185","Lift anybody strength. Bar in the crook of your elbows (pad it with a towel), chest tall, elbows up. Sit down between your heels, drive up fast, squeeze your glutes at the top. You squatted heavy yesterday, so 185 stays smooth, not a grind. All 3 × 5 easy? 195 next week",HAM,S("smith machine zercher squat"),"R2"],
+    ["Smith Zercher squat","3 × 6 @ 185","Lift anybody strength. Bar in the crook of your elbows (pad it with a towel), chest tall, elbows up. Sit down between your heels, drive up fast, squeeze your glutes at the top. You squatted heavy yesterday, so 185 stays smooth, not a grind. All 3 × 6 easy? 195 next week",HAM,S("smith machine zercher squat"),"R2"],
     ["Cable straight-arm pulldown","3 × 12 @ 40–60 lb (rope or bar)","Cable up high, step back, slight hinge, arms straight. Push the rope down to your thighs in an arc with only your lats (the pool move), 2-sec squeeze, 3 sec up. Teaches your back to drive your pull-ups",LW,S("cable straight arm pulldown form"),"R3"]]},
-   {h:"Arms + Side Delts", m:"5 min", note:"Superset E, 3 rounds, rest 30 sec.", rows:[
-    ["Standing hammer-to-curl","3 × 8 each arm @ 30–40 lb","Start palms facing each other, curl halfway, then turn your palm up as you finish and squeeze. Turn back on the way down, 3 sec. Elbows pinned, no swinging",HAM,S("hammer curl to supination curl dumbbell"),"E1"],
-    ["Single-arm cable lateral raise","3 × 12 each side · light","V-taper. Handle on a low cable, stand sideways, handle in the far hand. Raise out to shoulder height, 3 sec down. The cable keeps tension at the bottom where dumbbells go slack",HAM,S("single arm cable lateral raise form"),"E2"]]},
-   {h:"Core + L-Sit", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec. Rotation this week: hanging raises + low-to-high cable lift, then the L-sit.", rows:[
+   {h:"Arms + Side Delts", m:"4 min", note:"Superset E, 2 rounds, rest 30 sec.", rows:[
+    ["Standing hammer-to-curl","2 × 8 each arm @ 30–40 lb","Start palms facing each other, curl halfway, then turn your palm up as you finish and squeeze. Turn back on the way down, 3 sec. Elbows pinned, no swinging",HAM,S("hammer curl to supination curl dumbbell"),"E1"],
+    ["Single-arm cable lateral raise","2 × 12 each side · light","V-taper. Handle on a low cable, stand sideways, handle in the far hand. Raise out to shoulder height, 3 sec down. The cable keeps tension at the bottom where dumbbells go slack",HAM,S("single arm cable lateral raise form"),"E2"]]},
+   {h:"Core + L-Sit", m:"4 min", note:"Superset D, 2 rounds, rest 30 sec. Rotation this week: hanging raises + low-to-high cable lift, then the L-sit.", rows:[
     ["Hanging leg raise, full range","2 × 5–6 · bodyweight","Shoulders down, curl your pelvis up first, 3 sec down, no swinging",MINE,S("hanging leg raise full range no swing"),"D1"],
     ["Half-kneeling cable lift, low to high","2 × 8 each side · slow","Your new controlled rotation (the opposite of the woodchop). Kneel sideways to a low cable, inside knee up. Pull the handle from your outside hip up and across past your far shoulder in 3 sec, 3 sec back. Hips stay square and still: the turn comes from your torso. Like a slow uppercut path, no snap",AC,S("half kneeling cable lift low to high"),"D2"],
     ["L-sit, straight legs","2 × max hold (aim 10–20 sec)","Hands next to your hips, arms locked, push down so your shoulders drop. Lift your hips, lock both legs straight out, toes pointed. Stop when your legs drop or your knees bend",LW,S("l sit tutorial straight legs"),"D3"]]},
