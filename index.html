@@ -575,7 +575,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-05-sat-back-abs";
+const APP_VERSION = "2026-12-09-40min-week";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -619,166 +619,125 @@ const PULL_GUIDE = `
 <div class="big">Rough path: your dead-hang max goes up 2–3 reps a month. 20 strict by early 2027, 30 after that. 50 is elite and takes a year or more of steady work.</div>`;
 const SS = "Superset: do the 1 then the 2 back to back, rest, repeat for all rounds.";
 const DAYS = [
- {id:"mon", chip:"Mon", kicker:"Monday", title:"Conditioning ✓", time:"", stair:["30-min max burn","done"], night:"Night stretch + 100 push-ups",
+ {id:"mon", chip:"Mon", kicker:"Monday · Off", title:"Recovery", time:"Off this week. Lifting runs Wednesday through Saturday.", stair:["30-min max burn","optional"], night:"Night stretch",
   blocks:[
-   {h:"Today's Session", m:"", note:"You did the StairMaster. Done.", rows:[]}
+   {h:"Today", m:"", note:"No lifting. Morning posture + night stretch still count.", rows:[]}
   ]},
- {id:"tue", chip:"Tue", kicker:"Tuesday · Lower Body", title:"Squat · Hamstrings · Single-Leg · Calves", time:"~40 min", stair:["40-min steady sweat","done this morning"], night:"Night stretch + 100 push-ups",
+ {id:"tue", chip:"Tue", kicker:"Tuesday · Off", title:"Recovery", time:"Off this week. Lifting runs Wednesday through Saturday.", stair:["40-min steady sweat","optional"], night:"Night stretch",
   blocks:[
-   {h:"Set Up First", m:"1 min", note:"Quick and efficient: 40 minutes, in and out. You did StairMaster this morning, so the warm-up is short. Load the Smith bar at 135, two dumbbells by the bench. Mobility between every set. Drink water with electrolytes before you start.", rows:[]},
-   {h:"Warm-Up", m:"5 min", rows:[
-    ["Jump rope","2 × 30 sec · light bounce","Light on the balls of your feet, lips together, nose breathing","",S("jump rope basic bounce beginner")],
-    ["Tibialis raise","1 × 15","Back to the wall, lift your toes, pause top and bottom. Shins absorb your landings","",S("tibialis raise wall knees over toes")],
-    ["Knee-over-toe ankle rocks","1 × 10 each side","Half-kneeling, front heel flat, drive the knee forward past your toes and back. Stiff ankles cost you depth and jump height",FMF,"https://www.youtube.com/watch?v=8dioRJlX_L8"],
-    ["Half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone, squeeze the back glute, shift forward a little. Fixes the pelvic tilt and opens your hips for the squat",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt")]]},
-   {h:"Vertical Jump", m:"5 min", note:"Dunk work. Every jump is max effort with full rest, and land soft and quiet.", rows:[
-    ["Pogo hops","2 × 15 · bodyweight","Stiff ankles, straight-ish knees, bounce off the balls of your feet fast and high. Builds the spring in your ankles. Rest 45 sec",AD,S("pogo hops plyometric ankle stiffness")],
-    ["Jump and reach","3 × 3 · bodyweight","Stand under something high (wall, door frame, rim). Dip, swing your arms back hard, then throw them up and touch as high as you can. Tape your best touch and try to beat it. Rest 60 sec",AD,S("vertical jump and reach technique arm swing")],
-    ["Between sets: deep squat hold","20 sec","Sit all the way down, heels flat, elbows push your knees out. Ankles + hips","",S("deep squat hold mobility heels down")]]},
-   {h:"Strength · Squat", m:"12 min", note:"Superset A: squat, then 90/90 switches during the rest. Rest 2 min.", rows:[
-    ["Smith back squat","135 × 5, 185 × 3, then 3 × 5 @ 215–225","Bar on your upper back, feet shoulder-width, brace your abs. Sit down between your heels as deep as you can control, chest up, knees over your toes. Control down, drive up FAST. All 3 × 5 fast and clean at 215? Use 225 next time",HAM,S("smith machine back squat form"),"A1"],
-    ["Between sets: 90/90 switches","3 each side","Sit in 90/90, switch both knees to the other side and back, chest tall, hands off the floor if you can. Outer hips + hip rotation",FMF,"https://www.youtube.com/watch?v=D0ZMMCkoDxQ","A2"]]},
-   {h:"Hamstrings + Single-Leg", m:"10 min", note:"Superset B, 3 rounds: single-leg RDLs (both legs), reverse lunges (both legs), then the couch stretch, rest 75 sec. Weaker leg first. Hamstrings get you to the L-sit; single-leg work evens your legs out.", rows:[
-    ["Single-leg dumbbell RDL","3 × 8 each leg @ 40–50 lb","Dumbbell in the opposite hand, soft knee. Hinge at the hip and reach the dumbbell toward the floor as your back leg rises, flat back, hips square (don't open up). 3 sec down, feel the hamstring stretch, squeeze your glute to stand",HAM,S("single leg dumbbell romanian deadlift form"),"B1"],
-    ["Dumbbell reverse lunge","3 × 8 each leg @ 40–50 lb","Step back, drop the back knee almost to the floor, front shin vertical, drive up through the front heel. Torso slightly forward for more glute. Rest 75 sec",FMF,S("dumbbell reverse lunge form glutes"),"B2"],
-    ["Between sets: couch stretch","20 sec each side","Back knee against the bench or wall, front foot forward, squeeze the back glute. Hip flexors + quads for the pelvic tilt","",S("couch stretch hip flexor"),"B3"]]},
-   {h:"Calves + Groin", m:"5 min", note:"Superset C, 2 rounds, rest 45 sec.", rows:[
-    ["Single-leg calf raise off a step","2 × 12 each leg · 2-sec pause at the bottom","Ball of your foot on a step or plate, hold the rack. Drop your heel all the way down and hold 2 sec, then rise as high as you can",LW,S("elevated single leg calf raise form"),"C1"],
-    ["Copenhagen side plank (groin)","2 × 20 sec each side","Top leg on the bench (knee on the bench is easier), lift your hips in a straight line. Groin strength for jumping and your middle split. Rest 45 sec",AD,S("copenhagen plank progression"),"C2"]]},
-   {h:"Cool-Down", m:"2 min", rows:[
-    ["Pigeon","45 sec each side","Relaxed pigeon, chest tall, breathe into the outer hip",FMF,S("pigeon stretch form")],
-    ["Seated hamstring stretch","30 sec","Legs straight, flat back, reach for your toes. Breathe out and sink a little more each time","",S("seated hamstring stretch flat back")]]}
+   {h:"Today", m:"", note:"No lifting. Morning posture + night stretch still count.", rows:[]}
   ]},
- {id:"wed", chip:"Wed", kicker:"Wednesday · Incline Day", title:"Incline Bench · Pull-Ups · Shoulders · Core", time:"~40 min", stair:["35-min climb","optional, after you lift"], night:"Night stretch (no push-ups tonight, you did 100 here)",
+ {id:"wed", chip:"Wed", kicker:"Wednesday · Upper A · Home", title:"Incline · Pull-Ups · Handstand · V-Taper", time:"40 min", stair:["35-min climb","optional, after you lift"], night:"Night stretch",
   blocks:[
-   {h:"Set Up First", m:"1 min", note:"40 minutes. Incline bench at 30–45°, bar loaded at 135, dumbbells by the bench. Water with electrolytes first, StairMaster after. Mobility between every set: shoulders, posture and hips.", rows:[]},
-   {h:"Warm-Up + Posture", m:"5 min", rows:[
-    ["Band pull-aparts + chin tuck","2 × 15, then 1 × 12 right arm only","Pull the band to your chest and slide your chin straight back. Extra set for the more rounded right shoulder",HAM,S("band pull apart chin tuck posture")],
+   {h:"Set Up First", m:"1 min", note:"40 minutes, in and out. Incline bench at 30–45°, bar loaded at 135, 25 lb dumbbells and the rope on the cable. Water with electrolytes first. Mobility between every set.", rows:[]},
+   {h:"Warm-Up + Posture", m:"4 min", rows:[
+    ["Band pull-aparts + chin tuck","1 × 15, then 1 × 12 right arm only","Pull the band to your chest and slide your chin straight back. Extra set for the more rounded right shoulder",HAM,S("band pull apart chin tuck posture")],
     ["Wall slides","1 × 8","Forearms on the wall, slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
-    ["Side-lying open book","5 each side","T-spine + chest. Knees stacked, open the top arm across, eyes follow your hand, breathe out as you open",MINE,S("side lying open book thoracic rotation")],
-    ["Half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone, squeeze the back glute, shift forward a little. Pelvic tilt fix",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt")],
+    ["Wrist rocks on the floor","1 × 10 each way","Wrists ready for the handstand","",S("wrist warm up handstand")],
     ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec",LW,S("scapular pull ups form")]]},
-   {h:"Incline Bench Press", m:"12 min", note:"Superset A, 4 rounds: incline bench, straight into 25 incline push-ups, then around the world, rest 2 min.", rows:[
-    ["Incline bench press","135 × 8 warm-up, then 4 × 8 @ 165–175","Feet flat, shoulder blades pinched and down. Lower to your upper chest in 2–3 sec, press up and slightly back. All 4 × 8 clean at 175? Next time 185",HAM,S("incline barbell bench press form"),"A1"],
-    ["Incline push-ups (feet on the bench)","4 × 25 · bodyweight","Straight from the bench. Body straight like a plank, chest to the floor. If a set breaks, take 5 breaths and finish it",LW,S("feet elevated push up form"),"A2"],
-    ["Between sets: prone around the world","5 slow reps","Shoulder mobility. Face down, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders. Too easy? Hold 1–2.5 lb plates","",S("prone around the world shoulder mobility"),"A3"]]},
-   {h:"Pull-Up Volume", m:"9 min", guide:true, note:"Plateau breaker: 4 full sets, every one strict. Dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Kneeling hip flexor stretch during the rest, then rest 90 sec.", rows:[
-    ["Bodyweight pull-ups","4 × 8 perfect · build to 4 × 10","Only perfect reps count: end the set at the first rep that isn't. All 4 sets of 8 perfect? Add 1 rep per set next week until 4 × 10",LW,S("strict pull up form"),"B1"],
-    ["Between sets: kneeling hip flexor stretch","30 sec each side","Flow Motion. Half-kneeling, back knee on a pad. Tuck your tailbone under and squeeze the back glute FIRST, then shift your hips forward until you feel the front of the back hip stretch. Reach the same-side arm up and slightly away for more. Don't arch your lower back to fake it",FMF,"https://www.youtube.com/watch?v=JTvF34XZ-Cc","B2"]]},
-   {h:"Shoulders · V-Taper", m:"6 min", note:"Superset S, 3 rounds: lateral raises, face pulls, then the overhead hip flexor stretch, rest 45 sec. Side delts for width, rear delts for posture.", rows:[
-    ["Dumbbell lateral raise","3 × 12–15 @ 20–30 lb","Slight bend in the elbows, raise out to the side to shoulder height, leading with your elbows, 3 sec down. Light and strict",HAM,S("dumbbell lateral raise form side delts"),"S1"],
-    ["Cable face pull","3 × 15 @ 30–40 lb (rope)","Rope at forehead height. Pull to your forehead, elbows high, thumbs pointing back, 2-sec squeeze, and slide your chin straight back. Same rear-delt and posture job as the reverse fly, but easier to feel. Helps the rounded right shoulder",HAM,S("cable face pull form"),"S2"],
-    ["Between sets: overhead hip flexor stretch","5 slow reps each side","Flow Motion. Deep lunge with the back knee down, tailbone tucked, back glute squeezed. Reach both arms overhead and lean slightly away from the back leg, breathe out and sink, then come back. Deeper than a regular hip flexor stretch: it pulls from your hip all the way up through your side",FMF,"https://www.youtube.com/watch?v=ddTooiD0aa8","S3"]]},
-   {h:"Core", m:"5 min", note:"Superset D, 2 rounds, rest 60 sec.", rows:[
+   {h:"Skill · Handstand", m:"3 min", note:"Calisthenics first while you're fresh. Rest 30 sec between holds.", rows:[
+    ["Wall handstand hold, chest to wall","3 × 30–40 sec · bodyweight","Walk your feet up the wall until your chest faces it. Arms locked, push the floor away so your shoulders reach your ears, squeeze your glutes, point your toes. One straight line. All 3 at 40 sec? Next week 45",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"]]},
+   {h:"Incline Bench Press", m:"11 min", note:"Superset A, 3 rounds: incline bench, straight into 25 incline push-ups, then around the world, rest 2 min. Warm up 135 × 8 first.", rows:[
+    ["Incline bench press","3 × 8 @ 165–175","Feet flat, shoulder blades pinched and down. Lower to your upper chest in 2–3 sec, press up and slightly back. All 3 × 8 clean at 175? Next time 185",HAM,S("incline barbell bench press form"),"A1"],
+    ["Incline push-ups (feet on the bench)","3 × 25 · bodyweight","Straight from the bench. Body straight like a plank, chest to the floor. If a set breaks, take 5 breaths and finish it",LW,S("feet elevated push up form"),"A2"],
+    ["Between sets: prone around the world","5 slow reps","Shoulder mobility. Face down, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility"),"A3"]]},
+   {h:"Pull-Up Volume", m:"8 min", guide:true, note:"Pull-up day 1 of 2. 4 strict sets: dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Hip flexor stretch during the rest, then rest 90 sec.", rows:[
+    ["Bodyweight pull-ups","4 × 8 perfect · build to 4 × 10","Only perfect reps count: end the set at the first rep that isn't. All 4 × 8 perfect? Add 1 rep per set next week until 4 × 10",LW,S("strict pull up form"),"B1"],
+    ["Between sets: kneeling hip flexor stretch","30 sec each side","Tuck your tailbone and squeeze the back glute FIRST, then shift your hips forward. Reach the same-side arm up. Don't arch your lower back to fake it",FMF,"https://www.youtube.com/watch?v=JTvF34XZ-Cc","B2"]]},
+   {h:"Shoulders · V-Taper", m:"6 min", note:"Superset S, 3 rounds, rest 45 sec. Side delts make you wide; rear delts pull your shoulders back.", rows:[
+    ["Dumbbell lateral raise","3 × 12–15 @ 20–30 lb","Slight bend in the elbows, raise out to shoulder height leading with your elbows, 3 sec down. Light and strict, last reps burn",HAM,S("dumbbell lateral raise form side delts"),"S1"],
+    ["Cable face pull","3 × 15 @ 30–40 lb (rope)","Rope at forehead height. Pull to your forehead, elbows high, thumbs back, 2-sec squeeze, chin slides straight back. Helps the rounded right shoulder",HAM,S("cable face pull form"),"S2"]]},
+   {h:"Core", m:"5 min", note:"Superset D, 2 rounds, rest 60 sec. Rotation this week: hanging raises + woodchop.", rows:[
     ["Hanging leg raise, full range","2 × 5–6 · bodyweight","Shoulders down, curl your pelvis up first, 3 sec down, no swinging",MINE,S("hanging leg raise full range no swing"),"D1"],
-    ["Cable crunch, heavy","2 × 12 @ 100–120 lb","Kneel facing the cable, rope by your ears. Crunch your ribs toward your hips, 2-sec squeeze",MINE,S("cable crunch form"),"D2"],
-    ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Rotational core. Pull it across your body to the opposite hip, turn from your hips, arms long. Rest 60 sec",AC,S("cable woodchop high to low form"),"D3"]]},
+    ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Slow and controlled: 2 sec across, 2 sec back. Pull it down across your body to the opposite hip, turn from your hips, arms stay long",AC,S("cable woodchop high to low form"),"D2"]]},
    {h:"Cool-Down", m:"2 min", rows:[
-    ["Doorway chest stretch","30 sec each side","Forearm on the door frame at shoulder height, step through. Opens the chest after pressing","",S("doorway chest stretch")],
-    ["Couch stretch","30 sec each side","Back knee against the wall or bench, squeeze the back glute. Hip flexors for the pelvic tilt","",S("couch stretch hip flexor")]]}
+    ["Doorway chest stretch","30 sec each side","Forearm on the door frame at shoulder height, step through. Opens the chest after pressing","",S("doorway chest stretch")]]}
   ]},
- {id:"thu", chip:"Thu", kicker:"Thursday · Lower Body", title:"Vertical Jump · Zercher · Single-Leg · Calves", time:"~40 min", stair:["35-min climb","optional, later today: legs come first"], night:"Night stretch + 100 push-ups",
+ {id:"thu", chip:"Thu", kicker:"Thursday · Legs · Home", title:"Jump Primer · Squat · Single-Leg · Core", time:"40 min", stair:["35-min climb","optional, later today: legs come first"], night:"Night stretch + 100 push-ups",
   blocks:[
-   {h:"Set Up First", m:"1 min", note:"40 minutes: jump higher (dunk), Zercher strength (lift anybody), even legs. Load the Smith bar at 135, towel for your elbows, light dumbbells for squat jumps. Mobility between every set. Drink water with electrolytes before you start.", rows:[]},
-   {h:"Warm-Up", m:"5 min", rows:[
+   {h:"Set Up First", m:"1 min", note:"40 minutes: get athletic again, squat strong, even legs. Load the Smith bar at 135, two 20–25 lb dumbbells for jumps, 40–50s for single-leg. Mobility between every set.", rows:[]},
+   {h:"Warm-Up", m:"4 min", rows:[
     ["Jump rope","2 × 30 sec · light bounce","Light on the balls of your feet, lips together, nose breathing","",S("jump rope basic bounce beginner")],
     ["Tibialis raise","1 × 15","Back to the wall, lift your toes, pause top and bottom. Shins absorb your landings","",S("tibialis raise wall knees over toes")],
     ["Knee-over-toe ankle rocks","1 × 10 each side","Half-kneeling, front heel flat, drive the knee forward past your toes and back. Stiff ankles cost you depth and jump height",FMF,"https://www.youtube.com/watch?v=8dioRJlX_L8"],
-    ["Half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone, squeeze the back glute, shift forward a little. Fixes the pelvic tilt and opens your hips for the squat",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt")]]},
-   {h:"Vertical Jump", m:"5 min", note:"Dunk work. Every jump is max effort with full rest, and land soft and quiet.", rows:[
-    ["Pogo hops","2 × 15 · bodyweight","Stiff ankles, straight-ish knees, bounce off the balls of your feet fast and high. Builds the spring in your ankles. Rest 45 sec",AD,S("pogo hops plyometric ankle stiffness")],
-    ["Jump and reach","3 × 3 · bodyweight","Stand under something high (wall, door frame, rim). Dip, swing your arms back hard, then throw them up and touch as high as you can. Tape your best touch and try to beat it. Rest 60 sec",AD,S("vertical jump and reach technique arm swing")],
-    ["Between sets: deep squat hold","20 sec","Sit all the way down, heels flat, elbows push your knees out. Ankles + hips","",S("deep squat hold mobility heels down")]]},
-   {h:"Strength · Zercher + Jump", m:"12 min", note:"Superset A, 3 rounds: heavy Zercher set, straight into dumbbell squat jumps within 15 sec (the heavy set wakes up more muscle, so you jump higher), then 90/90 switches, rest 2 min. Warm up first: bar × 8, 135 × 5.", rows:[
-    ["Smith Zercher squat","3 × 6 @ 185","Bar in the crook of your elbows (pad it with a towel), chest tall, elbows up. Sit down between your heels, drive up FAST. Squeeze your glutes at the top. All 3 × 6 fast and clean? Next time 195",HAM,S("smith machine zercher squat"),"A1"],
-    ["Dumbbell squat jumps","3 × 4 @ 20–25 lb","Dumbbells at your sides, dip to a quarter squat and explode as high as you can, land soft. Speed builds the vertical, not the weight",AD,S("dumbbell squat jump form"),"A2"],
-    ["Between sets: 90/90 switches","3 each side","Sit in 90/90, switch both knees to the other side and back, chest tall, hands off the floor if you can. Outer hips + hip rotation",FMF,"https://www.youtube.com/watch?v=D0ZMMCkoDxQ","A3"]]},
-   {h:"Hamstrings + Single-Leg", m:"10 min", note:"Superset B, 3 rounds: single-leg RDLs (both legs), reverse lunges (both legs), then the couch stretch, rest 75 sec. Weaker leg first. Hamstrings get you to the L-sit; single-leg work evens your legs out.", rows:[
-    ["Single-leg dumbbell RDL","3 × 8 each leg @ 40–50 lb","Dumbbell in the opposite hand, soft knee. Hinge at the hip and reach the dumbbell toward the floor as your back leg rises, flat back, hips square (don't open up). 3 sec down, feel the hamstring stretch, squeeze your glute to stand",HAM,S("single leg dumbbell romanian deadlift form"),"B1"],
-    ["Dumbbell reverse lunge","3 × 8 each leg @ 40–50 lb","Step back, drop the back knee almost to the floor, front shin vertical, drive up through the front heel. Torso slightly forward for more glute. Rest 75 sec",FMF,S("dumbbell reverse lunge form glutes"),"B2"],
-    ["Between sets: couch stretch","20 sec each side","Back knee against the bench or wall, front foot forward, squeeze the back glute. Hip flexors + quads for the pelvic tilt","",S("couch stretch hip flexor"),"B3"]]},
-   {h:"Calves + Groin", m:"5 min", note:"Superset C, 2 rounds, rest 45 sec.", rows:[
-    ["Single-leg calf raise off a step","2 × 12 each leg · 2-sec pause at the bottom","Ball of your foot on a step or plate, hold the rack. Drop your heel all the way down and hold 2 sec, then rise as high as you can",LW,S("elevated single leg calf raise form"),"C1"],
-    ["Copenhagen side plank (groin)","2 × 20 sec each side","Top leg on the bench (knee on the bench is easier), lift your hips in a straight line. Groin strength for jumping and your middle split. Rest 45 sec",AD,S("copenhagen plank progression"),"C2"]]},
-   {h:"Cool-Down", m:"2 min", rows:[
+    ["Half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone, squeeze the back glute, shift forward a little. Pelvic tilt fix before you squat",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt")]]},
+   {h:"Athletic Primer · Jumps", m:"5 min", note:"Functional Training base. Jump 1 and 2 here, jump 3 is the squat jump paired with your squats. About 40 landings total today: research on coming back to jumping says start around 40–60 a session and build. Land soft and quiet, knees over toes, weaker leg first. Rest 45 sec between sets.", rows:[
+    ["Lateral ankle pops","2 × 10 each ankle · bodyweight","Quick and springy, small side-to-side bounces off the ball of one foot. The bounce comes from your ankle, not your knee",AD,"https://youtube.com/shorts/KlBF-L7wmhE"],
+    ["Lateral bounds, stick the landing","2 × 4 each side · bodyweight","Jump sideways off one leg, land on the other and freeze 2 sec, knee over toes, hip back. Short jumps this week; distance comes later",AD,"https://youtube.com/shorts/00tM64YTOTE"]]},
+   {h:"Strength · Squat + Jump", m:"12 min", note:"Superset A, 3 rounds: heavy squat, straight into dumbbell squat jumps within 15 sec (the heavy set wakes up more muscle so you jump higher), then 90/90 switches, rest 2 min. Warm up first: 135 × 5, 185 × 3.", rows:[
+    ["Smith back squat","3 × 5 @ 215–225","Bar on your upper back, brace your abs. Sit down between your heels as deep as you control, chest up, knees over toes. Control down, drive up FAST. All 3 × 5 fast and clean at 215? Use 225 next time",HAM,S("smith machine back squat form"),"A1"],
+    ["Dumbbell squat jumps","3 × 4 @ 20–25 lb","Dumbbells at your sides, dip to a quarter squat and explode as high as you can, land soft and reset each rep. Speed builds the vertical, not the weight",AD,S("dumbbell squat jump form"),"A2"],
+    ["Between sets: 90/90 switches","3 each side","Switch both knees to the other side and back, chest tall, hands off the floor if you can. Outer hips + hip rotation",FMF,"https://www.youtube.com/watch?v=D0ZMMCkoDxQ","A3"]]},
+   {h:"Hamstrings + Single-Leg", m:"10 min", note:"Superset B, 3 rounds: single-leg RDLs (both legs), reverse lunges (both legs), then the couch stretch, rest 60 sec. Weaker leg first: evens your legs out and builds the hamstrings for the L-sit.", rows:[
+    ["Single-leg dumbbell RDL","3 × 8 each leg @ 40–50 lb","Dumbbell in the opposite hand, soft knee. Hinge and reach toward the floor as your back leg rises, flat back, hips square. 3 sec down, squeeze your glute to stand",HAM,S("single leg dumbbell romanian deadlift form"),"B1"],
+    ["Dumbbell reverse lunge","3 × 8 each leg @ 40–50 lb","Step back, back knee almost to the floor, front shin vertical, drive up through the front heel",FMF,S("dumbbell reverse lunge form glutes"),"B2"],
+    ["Between sets: couch stretch","20 sec each side","Back knee against the bench or wall, squeeze the back glute. Hip flexors + quads for the pelvic tilt","",S("couch stretch hip flexor"),"B3"]]},
+   {h:"Core", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec. Rotation this week: Pallof press + cable crunch.", rows:[
+    ["Cable Pallof press","2 × 10 each side · 2-sec hold","Cable at chest height, stand sideways to it. Press straight out, hold 2 sec without letting it twist you, bring it back. Ribs down, glutes tight. Too easy? Step farther away",AC,S("cable pallof press form"),"D1"],
+    ["Cable crunch, heavy","2 × 12 @ 100–120 lb","Kneel facing the cable, rope by your ears. Crunch your ribs toward your hips, 2-sec squeeze, hips still",MINE,S("cable crunch form"),"D2"]]},
+   {h:"Cool-Down", m:"3 min", rows:[
     ["Pigeon","45 sec each side","Relaxed pigeon, chest tall, breathe into the outer hip",FMF,S("pigeon stretch form")],
-    ["Seated hamstring stretch","30 sec","Legs straight, flat back, reach for your toes. Breathe out and sink a little more each time","",S("seated hamstring stretch flat back")]]}
+    ["Seated hamstring stretch","45 sec","Legs straight, flat back, reach for your toes. Breathe out and sink a little more each time","",S("seated hamstring stretch flat back")]]}
   ]},
- {id:"fri", chip:"Fri", kicker:"Friday · Bench Day", title:"Bench Pyramid · Back · Biceps · Abs", time:"~40 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch (no push-ups tonight, you did 100 with bench)",
+ {id:"fri", chip:"Fri", kicker:"Friday · Upper B · Home", title:"Bench Pyramid · Smith Row · Arms · L-Sit", time:"40 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch",
   blocks:[
-   {h:"Set Up First", m:"1 min", note:"Home gym: Smith machine, stoppers just below your chest. Check your plates: 45s, not 35s. Water with electrolytes first, lift before cardio. Mobility between every set.", rows:[]},
-   {h:"Warm-Up + Posture", m:"5 min", rows:[
-    ["Band pull-aparts + chin tuck","1 × 15","Pull the band apart to your chest and at the same time slide your chin straight back. Posture",HAM,S("band pull apart chin tuck posture")],
+   {h:"Set Up First", m:"1 min", note:"Home gym, Smith machine: stoppers just below your chest. Check your plates: 45s, not 35s. Single handle on a low cable for lateral raises. Mobility between every set.", rows:[]},
+   {h:"Warm-Up + Posture", m:"4 min", rows:[
+    ["Band pull-aparts + chin tuck","1 × 15","Pull the band apart to your chest and slide your chin straight back. Posture",HAM,S("band pull apart chin tuck posture")],
     ["Wall slides","1 × 8","Forearms on the wall, slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
     ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec. Wakes up your lats",LW,S("scapular pull ups form")],
-    ["Wrist + elbow circles","10 each way","Gets wrists and elbows ready to bench and curl","",S("wrist elbow warm up circles")]]},
-   {h:"Bench Press Pyramid", m:"15 min", note:"Home gym, Smith machine: set the stoppers just below your chest. Warm up: bar × 10, 135 × 5. Watch your right shoulder at the bottom: if it rolls forward, lower the weight and keep both shoulder blades pinned. Superset A: each bench set, straight into 25 incline push-ups (no vest), then rest 2 min. 100 push-ups total. Set 5 is your top set: do it fresh, no push-ups after.", rows:[
-    ["Set 1","200 × 10","","",S("smith machine bench press form"),"A1"],
-    ["Incline push-ups","25 · bodyweight (1 of 4)","If 25 breaks, take 5 breaths and finish it","",S("feet elevated push up form"),"A2"],
-    ["Set 2","215 × 8","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (2 of 4)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 3","235 × 6","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (3 of 4)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 4","245 × 5","","","","A1"],
-    ["Incline push-ups","25 · bodyweight (4 of 4)","Straight from the bench, then rest 2 min","","","A2"],
-    ["Set 5","275 × 5","Top set: last week was 275 × 4 easy. 2 sec down, stoppers set, full rest before it. 5 clean reps = 315 is in you; next step is a 315 single",HAM,""],
-    ["Between sets: prone around the world","5 slow reps","Shoulder mobility during your rest. Lie face down, arms by your sides, palms up, hands lifted off the floor. Keeping your hands off the floor, sweep them out wide and around until they meet overhead, then reverse back to your lower back. Thumbs turn up as your arms pass your shoulders. Slow and controlled: if a spot pinches, make the circle smaller. Too easy? Hold 1–2.5 lb plates","",S("prone around the world shoulder mobility")]]},
-   {h:"Back · Cables", m:"6 min", note:"Superset R, 3 rounds: face pulls, straight into straight-arm pulldowns, rest 60 sec. Balances all the pressing and pulls your shoulders back.", rows:[
-    ["Cable face pull","3 × 15 @ 30–40 lb (rope)","Rope at forehead height. Pull to your forehead, elbows high, thumbs back, 2-sec squeeze, chin slides straight back. Rear delts + posture, and extra help for the rounded right shoulder",HAM,S("cable face pull form"),"R1"],
-    ["Cable straight-arm pulldown","3 × 12 @ 40–60 lb (rope or bar)","Cable up high, step back, slight hinge, arms straight. Push the rope down to your thighs in an arc using only your lats (the pool move), 2-sec squeeze. Feel it under your armpits, not in your arms. This teaches your back to drive your pull-ups. Rest 60 sec",LW,S("cable straight arm pulldown form"),"R2"]]},
-   {h:"Biceps", m:"5 min", note:"3 sets, rest 45 sec, 90/90 switches during the rest.", rows:[
-    ["Standing hammer-to-curl","3 × 8 each arm @ 30–40 lb","Start palms facing each other (hammer). Curl halfway, then turn your palm up as you finish and squeeze at the top. Turn back on the way down, 3 sec. Elbows pinned, no swinging",HAM,S("hammer curl to supination curl dumbbell"),"E1"],
-    ["Between sets: 90/90 switches","3 each side","Sit in 90/90, switch both knees to the other side and back, chest tall, hands off the floor if you can. Outer hips + hip rotation",FMF,"https://www.youtube.com/watch?v=D0ZMMCkoDxQ","E2"]]},
-   {h:"Abs", m:"5 min", note:"Superset D, 2 rounds, rest 60 sec.", rows:[
+    ["Wrist + elbow circles","10 each way","Wrists and elbows ready to bench and curl","",S("wrist elbow warm up circles")]]},
+   {h:"Bench Press Pyramid", m:"13 min", note:"Warm up: bar × 10, 135 × 5. Each of the first 3 sets goes straight into 25 incline push-ups (no vest), then rest 2 min. Set 4 is your top set: fresh, no push-ups after. Watch the right shoulder at the bottom: if it rolls forward, lower the weight.", rows:[
+    ["Set 1","205 × 10","","",S("smith machine bench press form"),"A1"],
+    ["Incline push-ups","25 · bodyweight (1 of 3)","If 25 breaks, take 5 breaths and finish it","",S("feet elevated push up form"),"A2"],
+    ["Set 2","235 × 6","","","","A1"],
+    ["Incline push-ups","25 · bodyweight (2 of 3)","Straight from the bench, then rest 2 min","","","A2"],
+    ["Set 3","255 × 4","","","","A1"],
+    ["Incline push-ups","25 · bodyweight (3 of 3)","Straight from the bench, then rest 2 min","","","A2"],
+    ["Set 4","275 × 5","Top set: last best was 275 × 4 easy. 2 sec down, stoppers set, full rest before it. 5 clean = a 315 single is close",HAM,""],
+    ["Between sets: prone around the world","5 slow reps","Shoulder mobility during the rest. Face down, hands off the floor, sweep from your lower back to overhead and back, thumbs up as you pass your shoulders","",S("prone around the world shoulder mobility")]]},
+   {h:"Back · V-Taper", m:"9 min", note:"Superset R, 3 rounds: Smith rows, straight into straight-arm pulldowns, rest 75 sec. Your dumbbells cap at 50, so the Smith bar is your heavy back builder at home: thickness from the row, width from the pulldown.", rows:[
+    ["Smith bent-over row","3 × 8 @ 135–185","Bar at mid-thigh height on the hooks. Hinge until your chest is about 45°, flat back, overhand grip a little wider than shoulders. Drive your elbows back to your back pockets, bar to your belly button, 1-sec squeeze, 2 sec down. No jerking with your hips",HAM,S("smith machine bent over row form"),"R1"],
+    ["Cable straight-arm pulldown","3 × 12 @ 40–60 lb (rope or bar)","Cable up high, step back, slight hinge, arms straight. Push the rope down to your thighs in an arc with only your lats (the pool move), 2-sec squeeze, 3 sec up. Teaches your back to drive your pull-ups",LW,S("cable straight arm pulldown form"),"R2"]]},
+   {h:"Arms + Side Delts", m:"5 min", note:"Superset E, 3 rounds, rest 30 sec.", rows:[
+    ["Standing hammer-to-curl","3 × 8 each arm @ 30–40 lb","Start palms facing each other, curl halfway, then turn your palm up as you finish and squeeze. Turn back on the way down, 3 sec. Elbows pinned, no swinging",HAM,S("hammer curl to supination curl dumbbell"),"E1"],
+    ["Single-arm cable lateral raise","3 × 12 each side · light","V-taper. Handle on a low cable, stand sideways, handle in the far hand. Raise out to shoulder height, 3 sec down. The cable keeps tension at the bottom where dumbbells go slack",HAM,S("single arm cable lateral raise form"),"E2"]]},
+   {h:"Core + L-Sit", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec. Rotation this week: hanging raises + low-to-high cable lift, then the L-sit.", rows:[
     ["Hanging leg raise, full range","2 × 5–6 · bodyweight","Shoulders down, curl your pelvis up first, 3 sec down, no swinging",MINE,S("hanging leg raise full range no swing"),"D1"],
-    ["Cable crunch, heavy","2 × 12 @ 100–120 lb","Kneel facing the cable, rope by your ears. Crunch your ribs toward your hips, 2-sec squeeze",MINE,S("cable crunch form"),"D2"],
-    ["Seated heel lifts (L-sit builder)","2 × 8 · 2-sec hold","Legs straight on the floor, hands by your knees, lift both heels 1–2 inches and hold 2 sec. Squeeze your quads. Builds the hip flexor strength your L-sit needs. Rest 60 sec",LW,S("seated pike compression leg lifts l sit"),"D3"]]},
-   {h:"Cool-Down", m:"2 min", rows:[
+    ["Half-kneeling cable lift, low to high","2 × 8 each side · slow","Your new controlled rotation (the opposite of the woodchop). Kneel sideways to a low cable, inside knee up. Pull the handle from your outside hip up and across past your far shoulder in 3 sec, 3 sec back. Hips stay square and still: the turn comes from your torso. Like a slow uppercut path, no snap",AC,S("half kneeling cable lift low to high"),"D2"],
+    ["L-sit, straight legs","2 × max hold (aim 10–20 sec)","Hands next to your hips, arms locked, push down so your shoulders drop. Lift your hips, lock both legs straight out, toes pointed. Stop when your legs drop or your knees bend",LW,S("l sit tutorial straight legs"),"D3"]]},
+   {h:"Cool-Down", m:"3 min", rows:[
     ["Doorway chest stretch","30 sec each side","Opens the chest after bench","",S("doorway chest stretch")],
     ["Pigeon","45 sec each side","Relaxed pigeon, chest tall, breathe into the outer hip",FMF,S("pigeon stretch form")]]}
   ]},
- {id:"sat", chip:"Sat", kicker:"Saturday · Back + Abs", title:"Straight-Arm Pulldown · Pallof Press · Woodchops", time:"~20 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch B",
+ {id:"sat", chip:"Sat", kicker:"Saturday · YMCA", title:"Pull-Ups · Lat Pulldown · Row · Dips · Hamstrings", time:"40 min", stair:["40-min steady sweat","optional, after you lift"], night:"Night stretch",
   blocks:[
-   {h:"Set Up First", m:"1 min", note:"Quick hit: back and rotational core, done. Rope on a high cable, a D-handle on a chest-height cable. Mobility between every set.", rows:[]},
-   {h:"Warm-Up + Posture", m:"3 min", rows:[
-    ["Band pull-aparts + chin tuck","1 × 15","Pull the band apart to your chest and at the same time slide your chin straight back. Posture",HAM,S("band pull apart chin tuck posture")],
-    ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec. Wakes up your lats",LW,S("scapular pull ups form")]]},
-   {h:"Back", m:"7 min", note:"Back is the #1 goal. 4 sets, around the world during the rest, then rest 60 sec.", rows:[
-    ["Cable straight-arm pulldown","4 × 12–15 @ 40–60 lb (rope or bar)","Cable up high, step back, slight hinge, arms straight. Push the rope down to your thighs in an arc using only your lats (the pool move), 2-sec squeeze at the bottom, 3 sec back up to a full stretch. Feel it under your armpits, not in your arms. This is the move that teaches your back to drive your pull-ups. Last set: go heavier for 10",LW,S("cable straight arm pulldown form"),"A1"],
-    ["Between sets: prone around the world","5 slow reps","Shoulder mobility. Face down, hands lifted off the floor, sweep your arms from your lower back all the way around to overhead and back, thumbs turning up as they pass your shoulders","",S("prone around the world shoulder mobility"),"A2"]]},
-   {h:"Abs · Rotation", m:"8 min", note:"Superset B, 3 rounds: Pallof press, straight into woodchops, then the hip flexor stretch, rest 45 sec. Pallof = resist the twist; woodchop = create the twist. Both make your core strong for sports and boxing.", rows:[
-    ["Cable Pallof press","3 × 10 each side · 2-sec hold","Cable at chest height, stand sideways to it, feet shoulder-width, handle at your chest. Press your hands straight out, hold 2 sec without letting the cable twist you, bring them back. Ribs down, glutes tight, hips square. Too easy? Step farther from the cable",AC,S("cable pallof press form"),"B1"],
-    ["Cable woodchop, high to low","3 × 10 each side @ 20–30 lb","Cable high, pull it down across your body to the opposite hip. Turn from your hips and core, arms stay long, control it back. Same rotation as a throw or a hook",AC,S("cable woodchop high to low form"),"B2"],
-    ["Between sets: half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone, squeeze the back glute FIRST, then shift forward a little. Pelvic tilt fix",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt"),"B3"]]},
-   {h:"Cool-Down", m:"1 min", rows:[
-    ["Child's pose","45 sec","Knees wide, sit back toward your heels, arms long. Breathe into your lats and lower back","",S("child's pose stretch")]]}
-  ]},
- {id:"sun", chip:"Sun", kicker:"Sunday · Skills + Squat", title:"Handstand · L-Sit · Pike · Squat · Pull-Ups", time:"~45 min", stair:["35-min climb","optional today: easy level 6–7 only if your legs feel OK"], night:"Night stretch + 100 push-ups",
-  blocks:[
-   {h:"Warm-Up", m:"5 min", note:"Timer on every rest. Skills first while you're fresh.", rows:[
-    ["Half-kneeling hip flexor stretch, tucked","30 sec each side","Tuck your tailbone and squeeze the back glute first, then shift forward a little. Pelvic tilt fix before you squat",MINE,S("half kneeling hip flexor stretch posterior pelvic tilt")],
-    ["Wall slides","1 × 10","Posture. Back, head and arms flat on the wall, slide up into a Y and down","",S("wall slides shoulder mobility")],
-    ["Wrist rocks on the floor","1 × 10 each way","Gets wrists ready for handstands and L-sits","",S("wrist warm up handstand")],
-    ["Standing pike, rocking","10 slow rocks + 20 sec hold","Hamstrings for the L-sit. Feet together, hang forward, rock toes to heels, then straighten the knees and hold",MINE,S("standing pike hamstring stretch rocking")],
-    ["Scapular pull-ups, 2-sec hold","1 × 8","The pool move: shoulders down, arms straight",LW,S("scapular pull ups form")]]},
-   {h:"Calisthenics Skills", m:"14 min", note:"Three skills only, so you master them. Stop every set when your form breaks. Handstand first, then Superset B: pike push-ups straight into the L-sit, rest 90 sec.", rows:[
-    ["Wall handstand hold, chest to wall","4 × 30–40 sec · bodyweight","Walk your feet up the wall until your chest faces it. Hands shoulder-width, arms locked, push the floor away so your shoulders reach your ears, squeeze your glutes and point your toes. Body in one straight line. Rest 60 sec. All 4 at 40 sec? Next week go for 45–60",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"],
-    ["Pike push-ups","3 × 6–8 · bodyweight","Hands on the floor, hips high so your body is an upside-down V. Bend your elbows and lower the top of your head toward a spot just in front of your hands, then press back up. Elbows angle back, not flared out. All 3 × 8 clean? Put your feet on the bench next time. Handstand push-up step 2",LW,S("pike push up form"),"B1"],
-    ["L-sit, straight legs","3 × max hold (aim 10–20 sec) · bodyweight","Hands on the floor or parallettes next to your hips, arms locked, push down hard so your shoulders drop. Lift your hips, then lock both legs straight out in front, toes pointed, at hip height. Stop the hold when your legs drop or your knees bend",LW,S("l sit tutorial straight legs"),"B2"]]},
-   {h:"Squat + Pull-Ups", m:"12 min", note:"Superset C, 4 rounds: squat set, straight to pull-ups, rest 90 sec. Legs and back don't compete, so both stay strong. Leg day 2 of 2 this week: technique squats, not a max day.", rows:[
-    ["Smith back squat","135 × 5, 185 × 3, then 3 × 5 @ 215","Bar on your upper back, feet shoulder-width, brace your abs. Sit down between your heels as deep as you can control, chest up, knees track over your toes, drive up through the whole foot. 3 sec down, smooth up. All 3 × 5 clean and easy? Next week 225",HAM,S("smith machine back squat form"),"C1"],
-    ["Pull-ups","4 × 8 · bodyweight","Pull-up day 2 of 2. Every rep from a dead hang: arms straight, pool move, crush the bar, chin over, 3 sec down. Stop 1–2 reps short of failure",LW,S("strict pull up form"),"C2"]]},
-   {h:"Arms + Posture", m:"7 min", note:"Superset D, 3 rounds, rest 45 sec.", rows:[
-    ["Cable rope triceps pushdown","3 × 12 @ 40–50 lb (cable)","Elbows pinned to your sides, spread the rope at the bottom","",S("cable rope triceps pushdown form"),"D1"],
-    ["Cross-body dumbbell hammer curl","3 × 12 each arm @ 30–35 lb","Curl across your body toward the opposite shoulder: forearm + outer arm","",S("cross body hammer curl"),"D2"],
-    ["Cable face pull","3 × 15 @ 30–40 lb (cable)","Pull to your forehead, thumbs back, 2-sec squeeze: posture and the right shoulder","",S("cable face pull form"),"D3"]]},
-   {h:"Core + Grip", m:"6 min", note:"Superset E, 3 rounds, rest 45 sec. Finish with one dead hang for grip.", rows:[
-    ["Hanging leg raise, full range","3 × 5 · bodyweight","Shoulders down, curl your pelvis up first, 3 sec down, no swinging",MINE,S("hanging leg raise full range no swing"),"E1"],
-    ["Cable woodchop, high to low","3 × 10 each side @ 20–30 lb (cable)","Rotational core. Cable high, pull it down across your body to the opposite hip. Turn from your hips and core, arms stay long",AC,S("cable woodchop high to low form"),"E2"],
-    ["Dead hang","1 × max hold · bodyweight","Squeeze the bar hard, shoulders down. Grip for levers and heavy pulls","",S("dead hang grip strength")]]},
+   {h:"Set Up First", m:"1 min", note:"YMCA day: the back machines you don't have at home (lat pulldown + seated cable row) and the dip bar. V-taper day: width from the pulldown, thickness from the row. Mobility between every set.", rows:[]},
+   {h:"Warm-Up + Posture", m:"4 min", rows:[
+    ["Band pull-aparts + chin tuck","1 × 15","Light cable or band. Pull apart to your chest and slide your chin straight back",HAM,S("band pull apart chin tuck posture")],
+    ["Wall slides","1 × 8","Forearms on the wall, slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
+    ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down, hold 2 sec",LW,S("scapular pull ups form")]]},
+   {h:"Pull-Ups", m:"7 min", guide:true, note:"Pull-up day 2 of 2. 3 strict sets from a dead hang, stop 1–2 reps short of failure, rest 90 sec.", rows:[
+    ["Bodyweight pull-ups","3 × 8 · bodyweight","Every rep from a dead hang: arms straight, pool move, crush the bar, chest to the bar, 3 sec down",LW,S("strict pull up form")]]},
+   {h:"Back · V-Taper", m:"10 min", note:"Superset A, 3 rounds: lat pulldowns, straight into seated cable rows, then around the world, rest 90 sec. Pull with your elbows, not your hands.", rows:[
+    ["Lat pulldown","3 × 8–10 · start around 140–160 lb","Grip a little wider than your shoulders, thighs locked under the pad. Shoulders DOWN first (the pool move), then drive your elbows to your back pockets, bar to your upper chest. Chest up, slight lean back, 1-sec squeeze, 3 sec up",HAM,S("lat pulldown form lats"),"A1"],
+    ["Seated cable row","3 × 10 · start around 120–140 lb","Close-grip handle, chest tall. Pull to your belly button, elbows tight, squeeze your shoulder blades 1 sec, 3 sec forward to a full stretch without rounding",HAM,S("seated cable row form"),"A2"],
+    ["Between sets: prone around the world","5 slow reps","Shoulder mobility on a mat","",S("prone around the world shoulder mobility"),"A3"]]},
+   {h:"Shoulders + Dips", m:"8 min", note:"Superset B, 3 rounds, rest 45 sec.", rows:[
+    ["Dumbbell lateral raise","3 × 12–15 @ 20–30 lb","V-taper. Raise out to shoulder height leading with your elbows, 3 sec down. Light and strict",HAM,S("dumbbell lateral raise form side delts"),"B1"],
+    ["Dips, bodyweight","3 × 10–12","Stay upright, elbows tucked, lower to about 90°, press up and lock out. Shoulders down, away from your ears. Muscle-up half #2",LW,S("triceps dips upright form"),"B2"],
+    ["Cable face pull","3 × 15 · rope","Pull to your forehead, elbows high, thumbs back, 2-sec squeeze, chin straight back. Posture + rear delts",HAM,S("cable face pull form"),"B3"]]},
+   {h:"Hamstrings + Core", m:"8 min", note:"Superset C, 2 rounds, rest 45 sec. Rotation this week: cable crunch + Pallof press.", rows:[
+    ["Hamstring curl machine","2 × 10–12 @ 60–70 lb","Hips pressed into the pad, curl your heels toward your butt, 3 sec down to a full stretch. Hamstrings for the L-sit, sprinting and your knees",HAM,S("lying hamstring curl machine form"),"C1"],
+    ["Cable crunch, heavy","2 × 12","Kneel facing the cable, rope by your ears. Crunch your ribs toward your hips, 2-sec squeeze",MINE,S("cable crunch form"),"C2"],
+    ["Cable Pallof press","2 × 10 each side · 2-sec hold","Press straight out, hold 2 sec, don't let it twist you. Ribs down, glutes tight",AC,S("cable pallof press form"),"C3"]]},
    {h:"Cool-Down", m:"2 min", rows:[
-    ["Doorway chest stretch","30 sec each side","Posture. Forearm on the door frame, step through","",S("doorway pec minor stretch")],
-    ["Seated pike pulses","1 × 10 + 20 sec hold","Hamstrings for the L-sit. Legs straight together, reach for your toes, belly toward your thighs",MINE,S("seated pike pulses hamstring flexibility")]]}
+    ["Child's pose","45 sec","Knees wide, sit back toward your heels, arms long. Breathe into your lats and lower back","",S("child's pose stretch")],
+    ["Seated pike stretch","30 sec","Legs straight, flat back, fold from the hips. Hamstrings after the curls","",S("seated pike stretch flat back")]]}
+  ]},
+ {id:"sun", chip:"Sun", kicker:"Sunday · Rest", title:"Recover", time:"Rest day. Morning posture and night stretch only. Week 2 builds from here.", stair:["35-min climb","optional, easy level 6–7"], night:"Night stretch",
+  blocks:[
+   {h:"Today", m:"", note:"Rest. Copy your data at the end of the day so we can scale up next week.", rows:[]}
   ]},
 ];
 /* Saved for later: exercises Big RPJ wants to add in the future. Not on any day yet. */
@@ -895,29 +854,23 @@ const SPARE_DAYS = [
 ];
 
 const NIGHT = {
- a:{title:"Night A", focus:"Mon · Wed · Fri · Sun", days:"Mon · Wed · Fri · Sun", rows:[
-  ["Couch stretch, arm overhead","60–90 sec each side, right side twice · 3 min","Long line. Back knee on a pillow against the wall or bed, front foot forward. Squeeze the back glute, tuck your tailbone, then reach the same-side arm overhead and lean away. Too much? Move the knee away from the wall. Opens the hip flexors and the whole front",FMF,S("couch stretch overhead reach")],
-  ["90/90, lean + rotate","60 sec each side · 2 min","Change the angle. Sit in 90/90 (hands behind you is fine). Lean your chest over the front shin, then slowly turn toward it and away from it. Stay where it's tight and breathe out long",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg"],
-  ["Pigeon pose, relaxed","60 sec each side, right side twice · 3 min","Hold + breathe. Front shin across in front of you, foot flexed, back leg straight behind. Pillow under the front hip if it doesn't reach the floor. Start upright on your hands, then walk them forward and fold over the shin. Relaxed only: no pushing down or lifting the knee (that's active pigeon, skip it). Feel it in the outer hip, never the knee",MINE,S("pigeon pose pillow under hip beginner")],
-  ["Half split, rocking","10 slow rocks + 60 sec hold each leg · 2 min","Rock + hold. Back knee down, front leg straight, toes up, hands on books. Rock your hips back and forward slowly, then hold and breathe. Soft knee is fine",FMF,S("half split hamstring stretch rocking")],
-  ["Hip CARs, quadruped","3 slow circles each way, each side · 2 min","Own the range. On hands and knees, draw the biggest, slowest circle you can with your knee, squeezing the whole way. Teaches your body it's safe in the new range",MINE,"https://www.youtube.com/shorts/xKPhW_At_7w"],
-  ["Side-lying open book","6 each side, 3-sec hold · 1.5 min","Spine + shoulders. Knees bent and down, open the top arm across to the other side, eyes follow your hand. Breathe out as you open","",S("side lying open book thoracic rotation")],
-  ["Thread the needle","5 each side, 3-sec hold · 1.5 min","Spine + shoulders. On hands and knees, reach one arm up, then thread it under your body and rest the shoulder down","",S("thread the needle stretch thoracic")]]},
- b:{title:"Night B", focus:"Tue · Thu · Sat", days:"Tue · Thu · Sat", rows:[
-  ["Frog rocks","10 slow rocks + 5 breaths · 2 min","Rock + hold. On hands and knees, knees only as wide as feels OK, shins parallel. Rock back and forward 10 times, then hold the deepest spot for 5 long exhales",FMF,S("frog stretch rock back")],
-  ["Quadruped adductor rocks","2 × 5 each side · 1.5 min","Rock. On hands and knees, one leg straight out to the side. Rock your hips back toward your heel and forward again. Opens the inner thigh for the middle split",MINE,"https://www.youtube.com/watch?v=yF8o6I6aSZg"],
-  ["Butterfly, lean to each knee","2 × 60 sec · 2 min","Change the angle. Feet together, sit on a pillow if your back rounds. Press your knees up into your hands 5 sec, relax, let them drop. Then lean toward each knee for a few breaths",FMF,"https://www.youtube.com/watch?v=ml5kqS6LZWc"],
-  ["Straddle, reach to each side","60 sec center + 30 sec each side · 2 min","Long line. Legs wide, toes up, bend the knees a little if your hamstrings pull. Walk your hands forward, then reach your arm over toward each foot",FMF,S("straddle side reach stretch")],
-  ["Slow Cossack squats","2 × 5 each side, 3 sec down + pause · 2 min","Own the range. Hold a door frame. Sit into one hip, other leg straight, toes up. 3 seconds down, pause at the bottom, stand up. Strength at the end of the range so your body stops guarding it",AH,S("cossack squat slow tempo")],
-  ["Puppy pose (hands on the bed)","2 × 30 sec · 1 min","Shoulders. Kneel facing the bed, hands on the edge, walk your knees back and let your chest sink. Opens the lats and the front of the shoulders","",S("puppy pose shoulder stretch")],
-  ["Floor angels","2 × 8 · 1.5 min","Shoulders + posture. On your back, knees bent, arms in a goal-post shape. Slide them up and down, keeping the backs of your hands and elbows close to the floor","",S("floor angels supine shoulder mobility")]]}
+ a:{title:"Night A · Outer Hips", focus:"Goal: outer hips sink in butterfly, cross-legged and fire log · hip flexors", days:"Wed · Fri · Sun · Tue", rows:[
+  ["90/90, lean + rotate","45 sec each side · 1.5 min","Sit in 90/90 (hands behind you is fine). Lean your chest over the front shin, then slowly turn toward it and away. Stay where it's tight and breathe out long",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg"],
+  ["Pigeon pose, relaxed","60 sec each side · 2 min","Front shin across in front of you, foot flexed, back leg straight. Pillow under the front hip if it doesn't reach the floor. Upright on your hands, then walk them forward and fold. Feel it in the outer hip, never the knee",MINE,S("pigeon pose pillow under hip beginner")],
+  ["Fire log (shins stacked)","45 sec each side · 1.5 min","Sit tall, left shin parallel to the front of your mat, right shin stacked on top so ankle sits over knee and knee over ankle. Feet flexed. Pillow under the top knee if it floats; the goal is both shins flat and square, no gap. Hinge forward from the hips a little each exhale. Switch which shin is on top",FMF,S("fire log pose double pigeon how to")],
+  ["Couch stretch, arm overhead","60 sec each side · 2 min","Back knee on a pillow against the wall or bed, front foot forward. Squeeze the back glute, tuck your tailbone, reach the same-side arm overhead and lean away. Hip flexors for the pelvic tilt and your splits",FMF,S("couch stretch overhead reach")]]},
+ b:{title:"Night B · Butterfly + Hamstrings", focus:"Goal: knees to the floor in butterfly + cross-legged · hamstrings · splits", days:"Thu · Sat · Mon",  rows:[
+  ["Butterfly, press + relax","2 min","Feet together, sit on a pillow if your back rounds. Press your knees UP into your hands 5 sec, relax, let them drop lower. Repeat 6 times. The press tells your outer hips it's safe to let go",FMF,"https://www.youtube.com/watch?v=ml5kqS6LZWc"],
+  ["Cross-legged fold, both crosses","45 sec each cross · 1.5 min","Sit cross-legged, left shin in front. Walk your hands forward and let your knees drop toward the floor. Switch the cross. Your knees stand up here, so this is the exact shape you're training",MINE,S("cross legged forward fold hip stretch")],
+  ["Frog rocks","10 slow rocks + 5 breaths · 1.5 min","On hands and knees, knees only as wide as feels OK, shins parallel. Rock back and forward, then hold the deepest spot for 5 long exhales. Inner thighs for the middle split",FMF,S("frog stretch rock back")],
+  ["Half split, rocking","10 rocks + 20 sec hold each leg · 2 min","Back knee down, front leg straight, toes up, hands on books. Rock your hips back and forward, then hold. Hamstrings for the front split and L-sit",FMF,S("half split hamstring stretch rocking")]]}
 };
 
 
 const CR = "Breathe in through your nose for 4, out slowly for 6–8. Sink a little deeper on every exhale. On holds, push into the stretch 5 sec, relax 5 sec, go a little further. Rock gently at the edge, change the angle to find new tight spots, and never force sharp pain. Do the tighter side first and longer.";
-const NIGHT_BY_DAY = {mon:"a",tue:"b",wed:"a",thu:"b",fri:"a",sat:"b",sun:"a"};
-const NIGHT_LEVELUP = {a:[["Couch stretch","Knee closer to the wall, then chest fully upright"],["90/90","No hands, sitting tall"],["Pigeon","Take away the pillow, then fold all the way down onto your forearms"],["Half split","Take away a book, then hands on the floor"],["Hip CARs","Pause 1 sec at each side, then light ankle weight"]], b:[["Frog","Knees wider, hips lower"],["Adductor rocks","Deeper rock, then hold at the back"],["Butterfly","Fold your chest toward your feet"],["Straddle","Straight knees, then elbows down"],["Cossack squats","No hands, then hold a 10–20 lb weight"]]};
-const PUSH_BY_DAY = {mon:true,tue:false,wed:false,thu:true,fri:true,sat:false,sun:false};
+const NIGHT_BY_DAY = {mon:"b",tue:"a",wed:"a",thu:"b",fri:"a",sat:"b",sun:"a"};
+const NIGHT_LEVELUP = {a:[["90/90","No hands, sitting tall"],["Pigeon","Take away the pillow, then fold onto your forearms"],["Fire log","Take away the pillow under the top knee, then fold forward"],["Couch stretch","Knee closer to the wall, chest fully upright"]], b:[["Butterfly","Feet closer to your hips, then fold your chest toward your feet"],["Cross-legged","Sit without the pillow, then fold to your forearms"],["Frog","Knees wider, hips lower"],["Half split","Take away a book, then hands on the floor"]]};
+const PUSH_BY_DAY = {mon:false,tue:false,wed:false,thu:true,fri:false,sat:false,sun:false};
 
 const ZONES = [["6","Easy, almost a warm-up","Warm-up and cool-down","#8597A8"],["7","Cruising, feel good","As long as you want","#4B9BFF"],["8","Starting to push it","Several minutes at a time","#0064E0"],["9","Getting there","10–15 min max","#D98A1F"],["10","Hard","1–2 min","#E0612B"],["15","Sprint","30 sec–1 min bursts only","#D12F2F"]];
 const COLOR = Object.fromEntries(ZONES.map(z=>[z[0],z[3]]));
@@ -929,7 +882,7 @@ const PLANS = {
  p30:{h:"30-min max burn", when:"Monday + Thursday", desc:"Most calories in 30 minutes. 5 rounds of 2 min level 9, 1 min level 10, 1 min level 8 to recover. Hard but short: intervals pack more work into less time.", segs:[[3,6],[2,7],[2,8],...rounds(5,[[2,9],[1,10],[1,8]]),[3,6]]}
 };
 const PLAN_BY_DAY = {mon:"p30",tue:null,wed:"p35",thu:"p40c",fri:"p40c",sat:"p40",sun:"p40c"};
-const LOGGABLE = /pull-ups|Smith|jump squat|walking lunge|bent-over row|curl|Romanian|Hanging leg raise, full|Cable crunch|dips|shoulder press|skull crusher|^Set \d/i;
+const LOGGABLE = /pull-ups|Smith|Lat pulldown|cable row|lateral raise|Hamstring curl|jump squat|walking lunge|bent-over row|curl|Romanian|Hanging leg raise, full|Cable crunch|dips|shoulder press|skull crusher|^Set \d/i;
 
 
 /* ---------- Timers: rest standards by block type ----------
@@ -1036,7 +989,7 @@ function save(id){
 }
 let saveTimer = {};
 function saveSoon(id){ clearTimeout(saveTimer[id]); saveTimer[id] = setTimeout(()=>save(id), 700); }
-(function hero(){ try{ const d=new Date(), h=d.getHours(); const day=d.toLocaleDateString("en-US",{weekday:"long"}), md=d.toLocaleDateString("en-US",{month:"short",day:"numeric"}); const el=document.getElementById("hero-date"); if(el) el.textContent=`${day} · ${md} · Week 3`; const g=document.getElementById("hero-greet"); if(g) g.innerHTML=(h<12?"Good morning":h<17?"Good afternoon":"Good evening")+',<br><span class="grad">Big RPJ.</span>'; }catch(e){} })();
+(function hero(){ try{ const d=new Date(), h=d.getHours(); const day=d.toLocaleDateString("en-US",{weekday:"long"}), md=d.toLocaleDateString("en-US",{month:"short",day:"numeric"}); const el=document.getElementById("hero-date"); if(el) el.textContent=`${day} · ${md} · 40-min week`; const g=document.getElementById("hero-greet"); if(g) g.innerHTML=(h<12?"Good morning":h<17?"Good afternoon":"Good evening")+',<br><span class="grad">Big RPJ.</span>'; }catch(e){} })();
 function setSync(t){ const el=document.getElementById("sync"); if(el) el.textContent=t; }
 document.getElementById("copydata")?.addEventListener("click", async()=>{
   const out=allData(); Object.keys(out).forEach(k=>{ if(k==="hy1-archive"||PREF_KEYS.test(k)) delete out[k]; });
@@ -1106,7 +1059,7 @@ function renderDay(day){
   const rowCount = day.blocks.reduce((a,b)=>a+b.rows.length,0);
   const plan = PLAN_BY_DAY[day.id], night = NIGHT_BY_DAY[day.id], K = keysFor(day.blocks);
   const valid = new Set(K.flat()); Object.keys(d.checks||{}).forEach(k=>{ if(!valid.has(k)) delete d.checks[k]; });
-  let h = `<div class="dayhead"><div class="kicker">${esc(day.kicker)} · Week 3</div><h2>${esc(day.title)}</h2>${rowCount?`<div class="spec"><div><b>${mins(day.time)||"–"}</b><span>min</span></div><div><b>${rowCount}</b><span>moves</span></div><div><b>${day.blocks.filter(b=>b.rows.length).length}</b><span>blocks</span></div></div>`:`<p>${esc(day.time)}</p>`}`;
+  let h = `<div class="dayhead"><div class="kicker">${esc(day.kicker)} · 40-min week</div><h2>${esc(day.title)}</h2>${rowCount?`<div class="spec"><div><b>${mins(day.time)||"–"}</b><span>min</span></div><div><b>${rowCount}</b><span>moves</span></div><div><b>${day.blocks.filter(b=>b.rows.length).length}</b><span>blocks</span></div></div>`:`<p>${esc(day.time)}</p>`}`;
   if(rowCount){ const on = W.finish && W.dayId===day.id; h += on ? `<button class="btn startw" id="startw" type="button" style="margin-top:12px;width:100%">Workout running · finish by ${clock(new Date(W.finish))} · tap to end</button>` : `<div class="startpair"><button class="btn" id="startw" type="button">▶ Start · finish by ${clock(new Date(Date.now()+mins(day.time)*60000))}</button><button class="btn" id="startios" type="button" aria-label="iPhone finish alarm only">${IC_PHONE}</button></div>`; }
   if(rowCount) h += `<div class="progress"><div class="bar"><i id="barfill"></i></div><b id="count">0 / ${rowCount}</b></div>`;
   h += `<div class="after"><div class="pill" style="background:var(--accent-soft)"><strong style="color:var(--accent)">Morning</strong><span>Open up + breathe · <a href="#morning" data-go="morning" style="color:var(--accent);font-weight:700">open</a></span></div><div class="pill"><strong>Tonight</strong><span>${night?"Night "+night.toUpperCase():"Rest night"}${PUSH_BY_DAY[day.id]?" + 100 push-ups":""} + breathing · <a href="#night" data-go="night" style="color:var(--warm);font-weight:700">open</a></span></div></div></div>`;
@@ -1141,15 +1094,15 @@ function renderNight(){
     <div class="seg"><button type="button" data-n="a" aria-pressed="false">Do A anyway</button><button type="button" data-n="b" aria-pressed="false">Do B anyway</button></div></div>`;
   } else {
     const sel = nightSel || tonight, n = NIGHT[sel];
-    h = `<div class="dayhead"><div class="kicker">Night · after Normatec · ~13 min + wind down</div><h2>${esc(n.title)}</h2><p style="color:var(--accent);font-weight:700">${esc(n.focus)}</p>
-    <div class="seg"><button type="button" data-n="a" aria-pressed="${sel==="a"}">A · Mon Wed Fri Sun</button><button type="button" data-n="b" aria-pressed="${sel==="b"}">B · Tue Thu Sat</button></div>
-    <div class="tbar" style="margin-top:12px">${tpair("block", 780, "13:00 routine", n.title)}</div></div>
-    <div class="callout"><b>Each move is one of three kinds:</b> <b>Mobility</b> moves the joint through its full range. <b>Stretch</b> opens it. <b>Strength</b> makes you strong in the new range so it sticks.<br><br><b>How to hold a stretch:</b> ${esc(CR)}<br><br><b>Rest:</b> 15 sec between sides or holds on stretches, 30 sec after strength moves. Tap the rest button under each move.</div>`;
+    h = `<div class="dayhead"><div class="kicker">Night · after Normatec · ~7 min + wind down</div><h2>${esc(n.title)}</h2><p style="color:var(--accent);font-weight:700">${esc(n.focus)}</p>
+    <div class="seg"><button type="button" data-n="a" aria-pressed="${sel==="a"}">A · Outer hips</button><button type="button" data-n="b" aria-pressed="${sel==="b"}">B · Butterfly + hams</button></div>
+    <div class="tbar" style="margin-top:12px">${tpair("block", 420, "7:00 routine", n.title)}</div></div>
+    <div class="callout"><b>Long game:</b> 4 moves, 7 minutes, every night. Same moves until they feel easy for 2 weeks, then level up.<br><br><b>How to hold a stretch:</b> ${esc(CR)}</div>`;
     h += `<section class="block"><h3>Routine <small>${esc(n.days)}</small></h3><div class="list">` + n.rows.map(r=>rowHTML("night"+sel, "n"+sel+"-"+slug(r[0]), r, d, false, {sec:/^Strength/.test(r[2])?30:15})).join("") + `</div></section>`;
     h += `<details class="guide" style="border-width:1px"><summary>Level up (when a move feels easy for 2 weeks)</summary><ul>${NIGHT_LEVELUP[sel].map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])}</li>`).join("")}</ul></details>`;
   }
   if(PUSH_BY_DAY[wk]) h += `<section class="block"><h3>100 push-ups</h3><p class="note">4 × 25 incline push-ups with clean form, no vest. Feet up on the edge of the bed, hands on the floor. <a class="vid" href="${S("feet elevated push up form")}" target="_blank" rel="noopener">Find video ↗</a></p><div class="field"><input type="checkbox" id="pu" style="flex:0 0 auto;width:24px;height:24px;accent-color:var(--accent)"${d.push?" checked":""}><label for="pu">Done tonight</label></div></section>`;
-  h += `<section class="block"><h3>Wind Down <small>lying down · 4 min</small></h3><p class="note">After stretching (and push-ups), lie down: open your chest, then slow everything down.</p>${breathHTML("chest","nchest")}${breathHTML("box","nbox")}<div class="list" style="margin-top:10px">${[["w-chest",["Open-chest breathing done","","","",""]],["w-box",["Box breathing done","","","",""]]].map(([k,r])=>rowHTML("night",k,r,d,false)).join("")}</div></section>`;
+  h += `<section class="block"><h3>Wind Down <small>lying down · 4 min</small></h3><p class="note">No goals here. Lie down, breathe, enjoy it.</p>${breathHTML("box","nbox")}${breathHTML("coherent","ncoh")}<div class="list" style="margin-top:10px">${[["w-box",["Box breathing done","","","",""]],["w-coh",["Slow 5-5 breathing done","","","",""]]].map(([k,r])=>rowHTML("night",k,r,d,false)).join("")}</div></section>`;
   h += `<div class="callout"><b>Knee safety:</b> keep your foot flexed in pigeon and the seated glute stretch. Feel it in the hip; knee pain means come out.</div>`;
   h += `<section class="block"><h3>Sunday check</h3><p class="note">Sit in 90/90 each way and note if you can sit tall without your hands, and how pigeon feels on each side. Easier each week means it's working.</p><div class="field"><label for="gaps">Notes</label><input id="gaps" placeholder="e.g. 90/90 L ok, R needs hands · pigeon R tighter" value="${esc((docOf("checks").gaps)||"")}"></div></section>`;
   app.innerHTML = h;
@@ -1200,7 +1153,7 @@ function renderStair(){
   const def = PLAN_BY_DAY[todayId()] || "p40";
   if(!tState.plan) tState.plan = def;
   const lc = levelChanges(tState.plan);
-  let h = `<div class="dayhead"><div class="kicker">StairMaster · Week 3</div><h2>${esc(PLANS[tState.plan].h)}</h2><p>${esc(PLANS[tState.plan].desc)}</p><p style="margin-top:6px">Hands off the rails the whole time; if you grab them, drop one level for the rest of that interval.</p>
+  let h = `<div class="dayhead"><div class="kicker">StairMaster</div><h2>${esc(PLANS[tState.plan].h)}</h2><p>${esc(PLANS[tState.plan].desc)}</p><p style="margin-top:6px">Hands off the rails the whole time; if you grab them, drop one level for the rest of that interval.</p>
   <div class="seg">${Object.entries(PLANS).map(([k,p])=>`<button type="button" data-p="${k}" aria-pressed="${tState.plan===k}">${p.b||p.h.split(" ")[0]}</button>`).join("")}</div></div>
   <div class="timer"><div class="kicker" style="font:600 14px var(--body);color:var(--muted)">${esc(PLANS[tState.plan].h)} · ${esc(PLANS[tState.plan].when)}</div><div class="big" id="tbig">Level ${PLANS[tState.plan].segs[0][1]}</div><div class="clock" id="tclock"></div><div class="next" id="tnext"></div>
   <div class="ctl"><button class="btn" id="tgo" type="button">Start</button><button class="btn ghost" id="treset" type="button">Reset</button></div>
@@ -1364,12 +1317,12 @@ function renderCali(){
   app.querySelectorAll("[data-sk]").forEach(cb=>cb.addEventListener("change",()=>{ d.done[cb.dataset.sk]=cb.checked; save("cali"); const y=scrollY; renderCali(); scrollTo(0,y); }));
   app.querySelectorAll("[data-best]").forEach(inp=>inp.addEventListener("input",()=>{ d.best[inp.dataset.best]=inp.value; saveSoon("cali"); }));
 }
-const SKILLS_BY_DAY = {mon:[],tue:["Lower abs"],wed:[],thu:[],fri:["Pistol squat","Pull-ups → 50"],sat:[],sun:["Handstand push-up","L-sit","Pull-ups → 50","Lower abs"]};
+const SKILLS_BY_DAY = {mon:[],tue:[],wed:["Handstand push-up","Pull-ups → 50","Lower abs"],thu:[],fri:["L-sit","Lower abs"],sat:["Pull-ups → 50","Muscle-up"],sun:[]};
 
 /* ---------- Breathing + mindset (used in Morning and Night) ---------- */
 const BREATHS = {
- box:{vid:S("box breathing how to"), name:"Box breathing", how:"Sit or lie still. In through your nose for 4. Hold for 4. Out through your mouth for 4. Hold for 4. Repeat.", phases:[["Breathe in",4],["Hold",4],["Breathe out",4],["Hold",4]], rounds:7},
- belly:{vid:S("belly breathing how to"), name:"Belly breathing", how:"One hand on your chest, one on your stomach. In through your nose for 4 so only your stomach rises. Out slowly through your nose for 6.", phases:[["Breathe in",4],["Breathe out",6]], rounds:12},
+ box:{vid:S("box breathing how to"), name:"Box breathing", how:"Lie still. In through your nose for 4. Hold for 4. Out for 4. Hold empty for 4. Like tracing the four sides of a square. Calm and even, never straining on the holds.", phases:[["Breathe in",4],["Hold",4],["Breathe out",4],["Hold",4]], rounds:7},
+ belly:{vid:S("diaphragmatic breathing how to"), name:"Diaphragm breathing", how:"Sit or lie down comfortably, one hand on your chest, one on your belly. In through your nose for 4: the belly hand rises and your lower ribs widen, the chest hand stays still. Out slowly through your nose for 6 and let everything soften. No forcing, nothing to win. Just slow, low breaths.", phases:[["Breathe in · belly",4],["Breathe out slow",6]], rounds:12},
  imt:{vid:"https://www.youtube.com/watch?v=DRwyObvLvJ4", vlab:"Dr. Rowe: how to strengthen your diaphragm", vid2:"https://www.youtube.com/watch?v=TIzM5uv1Dm0", v2lab:"DNS loaded belly breathing (harder)", name:"30 power breaths (diaphragm strength)", how:"The research standard for a stronger diaphragm: 30 hard breaths in against resistance, twice a day (morning and night, 6+ hours apart). No device: pinch your nostrils about 75% closed. Sit tall, blow all the air out first. Then pull in HARD and fast against the resistance, deep into your belly and ribs, like you're trying to inflate your whole torso through a straw. Let go and breathe out slow and relaxed. The last 5 breaths should be tough; when they aren't, close the nose more. Upgrade: a breathing trainer (like POWERbreathe) lets you add load like a dumbbell.", phases:[["Pull in HARD",2],["Let go · slow out",4]], rounds:30, caution:true},
  lungside:{vid:"https://www.youtube.com/watch?v=zCRs7H-i5Wc", vlab:"Molchanovs: lung stretching (Nusy Horvath)", vid2:"https://www.youtube.com/watch?v=cuG2Z1zm8mQ", v2lab:"Molchanovs: stretching for lung capacity (follow-along)", name:"Full-lung stretch (freediver)", how:"Stretches your rib cage from the inside. Take the biggest breath you can (belly, ribs, chest), close your throat, and hold. Slowly lean to one side, reaching your top arm over your head, and feel your ribs stretch from the inside. Come back to center, breathe out slowly. Then the other side. Never force it or pack extra air: smooth and gentle.", phases:[["Full breath in",6],["Hold · lean left, reach",5],["Center · breathe out",6],["Full breath in",6],["Hold · lean right, reach",5],["Center · breathe out",6]], rounds:3, caution:true},
  uddi:{vid:"https://www.youtube.com/watch?v=Bb95YWlNvak", vlab:"Molchanovs: Uddiyana Bandha", vid2:"https://www.youtube.com/watch?v=bQ3blUMsxyQ", v2lab:"Molchanovs: empty-lung diaphragm stretching (guided)", name:"Empty-lung diaphragm stretch (Uddiyana)", how:"The freediver and yoga move for diaphragm flexibility. Empty stomach only. Stand with hands on your thighs, slight bend. Breathe in, then blow ALL the air out until you're empty. Hold empty, and without breathing in, open your ribs like you're inhaling: your belly gets sucked up under your rib cage. Hold, relax your belly, then breathe in slowly. Start with short holds.", phases:[["Breathe in",4],["Blow it ALL out",6],["Empty · belly up under ribs",8],["Relax · breathe in slow",6]], rounds:4, caution:true},
@@ -1380,7 +1333,7 @@ const BREATHS = {
  chest:{vid:S("supine chest opener breathing foam roller lengthwise"), name:"Open-chest breathing", how:"Opens your chest. Lie on your back on a rolled towel or foam roller running down your spine (head supported). Arms out like goalposts, palms up, and let them sink toward the floor. Breathe in through your nose and fill your upper chest: feel it rise and your collarbones spread wide. Hold for 2 at the top. Long breath out and let your shoulders melt down. No forcing, just let the stretch happen a little more each breath.", phases:[["Breathe in · chest wide",5],["Hold",2],["Long breath out",7]], rounds:8},
  reach:{vid:S("overhead reach breathing rib cage stretch"), name:"Overhead reach breath", how:"Standing. Breathe in as you sweep your arms up overhead and reach tall, ribs lifting off your hips. Hold at the top and reach a little higher. Breathe out as you lower your arms slowly. On the last 2 rounds, lean a little to the left at the top to open your right side.", phases:[["Breathe in · reach up",4],["Hold · reach",2],["Breathe out · lower",6]], rounds:6},
  sigh:{vid:S("double inhale long exhale breathing how to"), name:"Double-inhale reset", how:"Breathe in through your nose, then take one more quick sip of air on top, like topping off a gas tank. Then let it all out slowly through your mouth, like letting air out of a tire, until you're empty. The double breath in opens your lungs all the way, and the long breath out is what slows your heart rate and calms you down fastest.", phases:[["Breathe in",2],["Sip in more",1],["Long breath out",6]], rounds:13},
- coherent:{vid:S("5 seconds in 5 seconds out breathing guided"), name:"Slow 5-5 breathing", how:"Lying down, in through your nose for 5, out through your nose for 5. Smooth and steady, no pauses. About 6 breaths a minute.", phases:[["Breathe in",5],["Breathe out",5]], rounds:12},
+ coherent:{vid:S("5 seconds in 5 seconds out breathing guided"), name:"Slow 5-5 breathing", how:"Lying down, in through your nose for 5, out through your nose for 5. Smooth and steady, no pauses, like a slow wave rolling in and out. About 6 breaths a minute, the pace research links to a calmer heart rate.", phases:[["Breathe in",5],["Breathe out",5]], rounds:12},
  b478:{vid:S("4-7-8 breathing how to"), name:"4-7-8 breathing", how:"In through your nose for 4, hold for 7, then out through your mouth for 8 with a soft whoosh. Good for falling asleep.", phases:[["Breathe in",4],["Hold",7],["Breathe out",8]], rounds:4},
  skull:{vid:S("skull shining breath how to"), name:"Skull shining breath", how:"Sit tall. Take a normal breath in. Then short, sharp exhales through your nose by snapping your belly in. Let each inhale happen on its own. Do 30 quick pumps (about 1 per second), then breathe normally for 30 sec. That's one round.", phases:[...Array(30).fill(["Pump out",1]),["Breathe normally",30]], rounds:2, caution:"Stop and switch to belly breathing if you feel dizzy or lightheaded. Save it for when you want energy, not when you're winding down."}
 };
@@ -1416,29 +1369,23 @@ const NOSE_CARDIO = `<div class="callout"><b>Nose training:</b> breathe only thr
 
 /* ---------- Morning routine ---------- */
 const MORNING_MOB = [
- ["Chin tuck + head lift","5 × 10-sec holds · 1.5 min","Forward head fix. Lie on your back, no pillow. Nod your chin straight down (make a double chin) without lifting, then lift your head one inch off the floor and hold 10 sec. Chin stays tucked the whole time; if your chin pokes up, you lost it. Trains the deep neck muscles that hold your head back over your shoulders","",S("supine chin tuck head lift deep neck flexor")],
- ["Prone Y-T raises","1 × 8 Y + 8 T · 1.5 min","Posture. Lie face down, thumbs up. Lift your arms in a Y, then a T, 2-sec hold each rep. Shoulder blades down and back. The Y is the best-tested move there is for the lower traps, the muscles that pull your shoulders back and down","",S("prone Y T raise lower trap")],
- ["Side-lying external rotation","Right 2 × 12 · left 1 × 12 · 1.5 min","Rounded right shoulder fix. Lie on your side, towel under the top elbow, elbow bent 90°. Rotate the forearm up toward the ceiling, 2-sec hold, 3 sec down. Use a water bottle or 5 lb. Works the lower traps and rear rotator cuff while keeping the upper traps (the shrug muscles) quiet","",S("side lying external rotation towel")],
- ["Wall slide with lift-off","2 × 8 · 1.5 min","Serratus + lower traps. Forearms on the wall, pinkies touching it, a towel under each forearm. Slide up into a V while you push the wall away, then lift your hands 1 inch off the wall for 2 sec at the top. Ribs down, no low-back arch. Pulls your shoulder blades around and up, the opposite of a slouch","",S("wall slide lift off serratus lower trap")],
- ["Corner pec minor stretch, arm high","Right 2 × 30 sec · left 1 × 30 sec · 1.5 min","Rounded shoulder fix. Forearm on the door frame or wall corner with your elbow above shoulder height (higher than a normal chest stretch), step through and turn slightly away. Feel it near the front of your shoulder, under the collarbone. Tight pec minor is what tips your shoulder forward","",S("doorway pec minor stretch elbow high")],
- ["Right-side opener breathing","5 slow breaths · 1 min","Fixes the crunched right side. Lie on your LEFT side with a rolled towel or pillow under your left ribs. Reach your right arm long overhead. Breathe in through your nose into your right ribs and feel them spread, long exhale. The right side gets longer and your right shoulder sits back","",S("side lying lateral breathing rib expansion")]];
-/* Anterior pelvic tilt: stretch the hip flexors, strengthen glutes + abs, teach the pelvis to tuck */
-const MORNING_HIPS = [
- ["Half-kneeling hip flexor stretch, tucked","2 × 30 sec each side · 2 min","Right knee down on a pillow, left foot forward. First tuck your tailbone under (flatten your low back) and squeeze your right glute hard. That alone should stretch the front of your hip; only then shift forward a little. Reach your right arm up and lean slightly left. If your low back arches, you lost the tuck","",S("half kneeling hip flexor stretch posterior pelvic tilt")],
- ["90/90 hip lift with full exhale","2 × 5 breaths · 1.5 min","Lie on your back, feet flat on a wall, hips and knees at 90°. Dig your heels down and back into the wall, curl your tailbone up an inch so your low back flattens to the floor. Breathe in through your nose, then blow ALL the air out through your mouth until your ribs drop. Pause 3 sec, repeat. Turns on your hamstrings and abs, the muscles that pull your pelvis back to level","",S("90 90 hip lift breathing PRI")],
- ["Dead bug, full exhale","2 × 6 each side · 1.5 min","On your back, arms up, knees over hips. Head stays down on the floor, relaxed, chin slightly tucked (a small nod), eyes on the ceiling; don't lift your head or crunch your neck. Press your low back into the floor and keep it there. Breathe out fully as you lower the opposite arm and leg slowly, then return. If your back lifts off the floor, shorten the reach. Trains your abs to hold the pelvis level","",S("dead bug exhale low back flat")]];
+ ["Chin tuck + head lift","3 × 10-sec holds · 1 min","Forward head fix. Lie on your back, no pillow. Nod your chin straight down (double chin), then lift your head one inch and hold 10 sec. If your chin pokes up, you lost it","",S("supine chin tuck head lift deep neck flexor")],
+ ["Prone Y raises","1 × 8, 2-sec hold · 1 min","Face down, thumbs up. Lift your arms in a Y, shoulder blades down and back. Lower traps: the muscles that pull your shoulders back","",S("prone Y raise lower trap")],
+ ["Corner pec minor stretch, arm high","Right 2 × 20 sec · left 1 × 20 sec · 1 min","Forearm on the door frame with your elbow above shoulder height, step through and turn slightly away. Tight pec minor is what tips the right shoulder forward","",S("doorway pec minor stretch elbow high")],
+ ["Half-kneeling hip flexor stretch, tucked","2 × 30 sec each side · 2 min","Tuck your tailbone under and squeeze the back glute hard FIRST, then shift forward a little. Reach the same-side arm up. If your low back arches, you lost the tuck. Pelvic tilt fix","",S("half kneeling hip flexor stretch posterior pelvic tilt")]];
+const MORNING_HIPS = [];
 function renderMorning(){
   const wk=todayId(), weekend = wk==="sat"||wk==="sun", d=docOf("morning-"+wk);
-  const breaths = ["dirga"].concat(weekend?["skull"]:[]), core = breaths;
+  const breaths = ["belly"], core = breaths;
   const checks = [...MORNING_MOB.map(r=>["m-"+slug(r[0]),r]), ...MORNING_HIPS.map(r=>["m-"+slug(r[0]),r]), ...breaths.map(b=>["m-"+b,[BREATHS[b].name+" done","","","",""]]), ["m-belief",["Said my belief out loud","","","",""]]];
   const faith = [["m-up",["Up on time, out of bed","No snooze. Feet on the floor","","",""]],["m-bible",["Read the Bible","Start the day with the Word","","",""]],["m-notes",["Read my notes","Your goals and notes for today","","",""]]];
   checks.unshift(...faith);
-  let h = `<div class="dayhead"><div class="kicker">Morning · every day · ~17 min + Bible</div><h2>Wake up loose and clear</h2><p>Get up, read the Bible and your notes. Then posture for your head, right shoulder and hips, one deep breath drill, and your belief before work. ${weekend?"It's the weekend, so skull shining breath is on too.":""}</p>
-  <div class="tbar" style="margin-top:12px">${tpair("block", 1020, "17:00 routine", "Morning routine")}</div>
+  let h = `<div class="dayhead"><div class="kicker">Morning · every day · ~8 min + Bible</div><h2>Wake up loose and clear</h2><p>Get up, read the Bible and your notes. Then 5 minutes of posture, 2 minutes of easy diaphragm breathing, and your belief before work.</p>
+  <div class="tbar" style="margin-top:12px">${tpair("block", 480, "8:00 routine", "Morning routine")}</div>
   <div class="progress"><div class="bar"><i id="barfill"></i></div><b id="count">0 / ${checks.length}</b></div></div>`;
   h += `<section class="block"><h3>Wake Up · Bible · Notes</h3><p class="note">First thing, before your phone.</p><div class="list">` + faith.map(([k,r])=>rowHTML("morning",k,r,d,false)).join("") + `</div></section>`;
-  h += `<section class="block"><h3>Posture <small>13.5 min</small></h3><div class="list">` + MORNING_MOB.concat(MORNING_HIPS).map(r=>rowHTML("morning","m-"+slug(r[0]),r,d,false)).join("") + `</div></section>`;
-  h += `<section class="block"><h3>Breathe <small>${weekend?"4 min":"2 min"}</small></h3><p class="note">One drill: deep diaphragm breath that opens your ribs and chest. Nose in, all day.</p>` + core.map(b=>breathHTML(b,"m"+b)).join("") + `</section>`;
+  h += `<section class="block"><h3>Posture <small>5 min</small></h3><div class="list">` + MORNING_MOB.concat(MORNING_HIPS).map(r=>rowHTML("morning","m-"+slug(r[0]),r,d,false)).join("") + `</div></section>`;
+  h += `<section class="block"><h3>Breathe <small>2 min</small></h3><p class="note">Just breathe and enjoy it. Nose in, all day.</p>` + core.map(b=>breathHTML(b,"m"+b)).join("") + `</section>`;
   h += `<section class="block"><h3>Mindset <small>1 min</small></h3><div class="callout"><b>My belief:</b> "${esc(BELIEF)}"<div style="font-size:13px;font-weight:600;color:var(--accent);margin-top:4px">${esc(BELIEF_REF)}</div><div style="font:700 22px var(--display);letter-spacing:-.02em;margin-top:10px">Keep going 🦁🦍</div></div></section>`;
   h += `<section class="block"><h3>Check off</h3><div class="list">` + checks.slice(faith.length+MORNING_MOB.length+MORNING_HIPS.length).map(([k,r])=>rowHTML("morning",k,r,d,false)).join("") + `</div></section>`;
   app.innerHTML = h; wire("morning-"+wk, checks.length); wirePacers();
