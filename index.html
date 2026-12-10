@@ -612,9 +612,9 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-09-plan-tab.2";
+const APP_VERSION = "2026-12-09-mobility-12wk.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
-const AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
+const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
 <div class="big">Don't pull yourself up. Pull the bar down to your chest.</div>
 <h4>1. Crush the bar</h4>
@@ -774,9 +774,21 @@ const DAYS = [
     ["Child's pose","45 sec","Knees wide, sit back toward your heels, arms long. Breathe into your lats and lower back","",S("child's pose stretch")],
     ["Seated pike stretch","30 sec","Legs straight, flat back, fold from the hips. Hamstrings after the curls","",S("seated pike stretch flat back")]]}
   ]},
- {id:"sun", chip:"Sun", kicker:"Sunday · Rest", title:"Recover", time:"Rest day. Morning posture and night stretch only. Week 2 builds from here.", stair:["35-min climb","optional, easy level 6–7"], night:"Night stretch",
+ {id:"sun", chip:"Sun", kicker:"Sunday · Flow session", title:"Hips · Feet · Single-Leg Control", time:"20 min", stair:["35-min climb","optional, easy level 6–7"], night:"Night A · 5 min",
   blocks:[
-   {h:"Today", m:"", note:"Rest. Copy your data at the end of the day so we can scale up next week.", rows:[]}
+   {h:"Set Up First", m:"1 min", note:"Phase 1 · Foundation (Weeks 1–4). Barefoot, mat, the bench, a 6-inch step, a band. Every other Sunday do the biweekly test first (Night tab); Dec 13 is your baseline. Rest 30–45 sec between moves, weaker side first. Copy your data at the end of the day.", rows:[]},
+   {h:"Hips · Rotation", m:"7 min", rows:[
+    ["Quadruped hip CARs","2 × 3 slow circles each way, each side","Hands and knees, biggest slow circle you can with your knee, back and pelvis still",FMF,"https://www.youtube.com/watch?v=rqLtUosOs0U"],
+    ["Supported deep squat hold","3 × 30 sec","Hold a door frame, heels down, sit as deep as is comfortable and breathe. Pillow behind the knees if they're tight. Never force depth",AD,S("supported deep squat hold door frame")],
+    ["90/90 switches, hands behind you","2 × 6","Both knees at 90°, switch both to the other side and back, chest tall",FMF,"https://www.youtube.com/watch?v=D0ZMMCkoDxQ"]]},
+   {h:"Strength in Range", m:"6 min", rows:[
+    ["Side-lying hip abduction","2 × (10 straight leg + 5 bent leg) each side","Lie on your side, lift the top leg slightly behind you. Hips stay stacked",FMF,"https://www.youtube.com/watch?v=C4bQSvhSGZA"],
+    ["Copenhagen plank, knee on the bench","2 × 15 sec each side","Side plank, top knee on the bench, hips in a straight line. Adductor strength for the middle split",AD,S("copenhagen plank short lever knee")],
+    ["Psoas march, 5-sec hold","2 × 5 each leg","Band on your feet, lying down, drive one knee up and hold. Hip flexor strength",FMF,S("psoas march band supine")]]},
+   {h:"Feet · Balance · Knees", m:"6 min", rows:[
+    ["Short-foot holds","5 × 5 sec each foot","Standing, pull the ball of your foot toward your heel to lift the arch. Toes stay long, no clawing",GOATA,S("short foot exercise")],
+    ["Single-leg balance, tripod foot","2 × 30 sec each leg","Barefoot. Weight on heel, big-toe ball and little-toe ball. Knee soft, hips level",GOATA,S("single leg balance tripod foot")],
+    ["Step-down, 3 sec down","2 × 6 each leg","On a 6-inch step, lower the other heel to the floor in 3 sec. Knee stays over your second toe, hips level",AD,S("step down exercise knee control")]]}
   ]},
 ];
 /* Saved for later: exercises Big RPJ wants to add in the future. Not on any day yet. */
@@ -893,22 +905,27 @@ const SPARE_DAYS = [
 ];
 
 const NIGHT = {
- a:{title:"Night A · Outer Hips", focus:"Goal: outer hips sink in butterfly, cross-legged and fire log · hip flexors", days:"Wed · Fri · Sun · Tue", rows:[
-  ["90/90, lean + rotate","45 sec each side · 1.5 min","Sit in 90/90 (hands behind you is fine). Lean your chest over the front shin, then slowly turn toward it and away. Stay where it's tight and breathe out long",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg"],
-  ["Pigeon pose, relaxed","60 sec each side · 2 min","Front shin across in front of you, foot flexed, back leg straight. Pillow under the front hip if it doesn't reach the floor. Upright on your hands, then walk them forward and fold. Feel it in the outer hip, never the knee",MINE,S("pigeon pose pillow under hip beginner")],
-  ["Fire log (shins stacked)","45 sec each side · 1.5 min","Sit tall, left shin parallel to the front of your mat, right shin stacked on top so ankle sits over knee and knee over ankle. Feet flexed. Pillow under the top knee if it floats; the goal is both shins flat and square, no gap. Hinge forward from the hips a little each exhale. Switch which shin is on top",FMF,S("fire log pose double pigeon how to")],
-  ["Couch stretch, arm overhead","60 sec each side · 2 min","Back knee on a pillow against the wall or bed, front foot forward. Squeeze the back glute, tuck your tailbone, reach the same-side arm overhead and lean away. Hip flexors for the pelvic tilt and your splits",FMF,S("couch stretch overhead reach")]]},
- b:{title:"Night B · Butterfly + Hamstrings", focus:"Goal: knees to the floor in butterfly + cross-legged · hamstrings · splits", days:"Thu · Sat · Mon",  rows:[
-  ["Butterfly, press + relax","2 min","Feet together, sit on a pillow if your back rounds. Press your knees UP into your hands 5 sec, relax, let them drop lower. Repeat 6 times. The press tells your outer hips it's safe to let go",FMF,"https://www.youtube.com/watch?v=ml5kqS6LZWc"],
-  ["Cross-legged fold, both crosses","45 sec each cross · 1.5 min","Sit cross-legged, left shin in front. Walk your hands forward and let your knees drop toward the floor. Switch the cross. Your knees stand up here, so this is the exact shape you're training",MINE,S("cross legged forward fold hip stretch")],
-  ["Frog rocks","10 slow rocks + 5 breaths · 1.5 min","On hands and knees, knees only as wide as feels OK, shins parallel. Rock back and forward, then hold the deepest spot for 5 long exhales. Inner thighs for the middle split",FMF,S("frog stretch rock back")],
-  ["Half split, rocking","10 rocks + 20 sec hold each leg · 2 min","Back knee down, front leg straight, toes up, hands on books. Rock your hips back and forward, then hold. Hamstrings for the front split and L-sit",FMF,S("half split hamstring stretch rocking")]]}
+ a:{title:"Version A · 5 min", focus:"Minimum, every night: big toes → ankles → hip rotation → outer hips", days:"Thu · Sun (and any busy night)", min:5, rows:[
+  ["Big-toe kneel + toe yoga","30 sec kneel, then 10 toe-yoga reps · 1 min","Kneel with your toes tucked under and sit back toward your heels: big-toe bend for push-off. Then toe yoga: lift only the big toe while the other four stay down, then switch. Don't roll onto your little toes",GOATA,S("kneeling toe stretch big toe extension")],
+  ["Knee-over-toe ankle rocks","10 slow rocks each side · 1 min","Half-kneeling, front heel flat. Drive the knee forward past your toes in line with your second toe, then back. Heel stays down, knee never caves in",FMF,"https://www.youtube.com/watch?v=8dioRJlX_L8"],
+  ["90/90 lean + rotate","45 sec each side · 1.5 min","Both knees at 90°. Lean your chest over the front shin, then turn toward it and away. Front hip turns out, back hip turns in. Chest tall, hands behind you are fine",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg"],
+  ["Pigeon, relaxed (press + relax)","45 sec each side · 1.5 min","Front shin across, foot flexed, back leg straight, pillow under the front hip if it floats. Press the front shin down 5 sec, relax, sink on the exhale. Feel it in the outer hip, never the knee",MINE,S("pigeon pose pillow under hip beginner")]]},
+ b:{title:"Version B · 10 min", focus:"Full routine: Version A + hip flexors, butterfly, fire log, adductors, hamstrings", days:"Mon · Tue · Wed · Fri · Sat (aim for 4+ nights)", min:10, rows:[
+  ["Big-toe kneel + toe yoga","30 sec kneel, then 10 toe-yoga reps · 1 min","Kneel with your toes tucked under and sit back toward your heels: big-toe bend for push-off. Then toe yoga: lift only the big toe while the other four stay down, then switch. Don't roll onto your little toes",GOATA,S("kneeling toe stretch big toe extension")],
+  ["Knee-over-toe ankle rocks","10 slow rocks each side · 1 min","Half-kneeling, front heel flat. Drive the knee forward past your toes in line with your second toe, then back. Heel stays down, knee never caves in",FMF,"https://www.youtube.com/watch?v=8dioRJlX_L8"],
+  ["90/90 lean + rotate","45 sec each side · 1.5 min","Both knees at 90°. Lean your chest over the front shin, then turn toward it and away. Front hip turns out, back hip turns in. Chest tall, hands behind you are fine",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg"],
+  ["Pigeon, relaxed (press + relax)","45 sec each side · 1.5 min","Front shin across, foot flexed, back leg straight, pillow under the front hip if it floats. Press the front shin down 5 sec, relax, sink on the exhale. Feel it in the outer hip, never the knee",MINE,S("pigeon pose pillow under hip beginner")],
+  ["Kneeling hip flexor stretch, arm overhead","30 sec each side · 1 min","Back knee on a pillow. Tuck your tailbone and squeeze the back glute FIRST, then shift forward and reach the same-side arm up. Don't arch your low back. Hip flexors + pelvic tilt",FMF,"https://www.youtube.com/watch?v=JTvF34XZ-Cc"],
+  ["Butterfly, press + relax","1 min","Feet together, sit on a pillow if your back rounds. Press your knees UP into your hands 5 sec, relax, let them drop lower. No bouncing",FMF,"https://www.youtube.com/watch?v=ml5kqS6LZWc"],
+  ["Fire log (shins stacked)","30 sec with each shin on top · 1 min","Sit tall, bottom shin parallel to your hips, top shin stacked on it, ankle over knee, feet flexed. Pillow under the top knee if it floats. Never force the knee down",FMF,S("fire log pose double pigeon how to")],
+  ["Frog rocks","10 rocks + 3 breaths deepest spot · 1 min","Hands and knees, knees wide on a pad, shins parallel. Rock back and forward, then breathe at the deepest spot. Middle split",FMF,S("frog stretch rock back")],
+  ["Half split, rocking","30 sec each leg · 1 min","Back knee down, front leg straight, toes up, hands on books. Rock your hips back and forward with a flat back. Hamstrings for the front split + L-sit",FMF,S("half split hamstring stretch rocking")]]}
 };
 
 
 const CR = "Breathe in through your nose for 4, out slowly for 6–8. Sink a little deeper on every exhale. On holds, push into the stretch 5 sec, relax 5 sec, go a little further. Rock gently at the edge, change the angle to find new tight spots, and never force sharp pain. Do the tighter side first and longer.";
-const NIGHT_BY_DAY = {mon:"b",tue:"a",wed:"a",thu:"b",fri:"a",sat:"b",sun:"a"};
-const NIGHT_LEVELUP = {a:[["90/90","No hands, sitting tall"],["Pigeon","Take away the pillow, then fold onto your forearms"],["Fire log","Take away the pillow under the top knee, then fold forward"],["Couch stretch","Knee closer to the wall, chest fully upright"]], b:[["Butterfly","Feet closer to your hips, then fold your chest toward your feet"],["Cross-legged","Sit without the pillow, then fold to your forearms"],["Frog","Knees wider, hips lower"],["Half split","Take away a book, then hands on the floor"]]};
+const NIGHT_BY_DAY = {mon:"b",tue:"b",wed:"b",thu:"a",fri:"b",sat:"b",sun:"a"};
+const NIGHT_PHASES = [["Weeks 1–4 · Foundation (Dec 14 – Jan 10)","Relaxed holds with the 5-sec press, as written."],["Weeks 5–8 · Mobility + strength (Jan 11 – Feb 7)","Tense-and-lift on 90/90, pigeon and butterfly: hold 20 sec, press 10 sec, then try to lift out 10 sec."],["Weeks 9–12 · Integration (Feb 8 – Mar 7)","Add lift-offs: back knee in 90/90, front shin in pigeon, 3 slow reps at the end of each hold."]];
 const PUSH_BY_DAY = {mon:false,tue:false,wed:false,thu:true,fri:false,sat:false,sun:false};
 
 const ZONES = [["6","Easy, almost a warm-up","Warm-up and cool-down","#8597A8"],["7","Cruising, feel good","As long as you want","#4B9BFF"],["8","Starting to push it","Several minutes at a time","#0064E0"],["9","Getting there","10–15 min max","#D98A1F"],["10","Hard","1–2 min","#E0612B"],["15","Sprint","30 sec–1 min bursts only","#D12F2F"]];
@@ -1101,7 +1118,7 @@ function renderDay(day){
   let h = `<div class="dayhead"><div class="kicker">${esc(day.kicker)} · 40-min week</div><h2>${esc(day.title)}</h2>${rowCount?`<div class="spec"><div><b>${mins(day.time)||"–"}</b><span>min</span></div><div><b>${rowCount}</b><span>moves</span></div><div><b>${day.blocks.filter(b=>b.rows.length).length}</b><span>blocks</span></div></div>`:`<p>${esc(day.time)}</p>`}`;
   if(rowCount){ const on = W.finish && W.dayId===day.id; h += on ? `<button class="btn startw" id="startw" type="button" style="margin-top:12px;width:100%">Workout running · finish by ${clock(new Date(W.finish))} · tap to end</button>` : `<div class="startpair"><button class="btn" id="startw" type="button">▶ Start · finish by ${clock(new Date(Date.now()+mins(day.time)*60000))}</button><button class="btn" id="startios" type="button" aria-label="iPhone finish alarm only">${IC_PHONE}</button></div>`; }
   if(rowCount) h += `<div class="progress"><div class="bar"><i id="barfill"></i></div><b id="count">0 / ${rowCount}</b></div>`;
-  h += `<div class="after"><div class="pill" style="background:var(--accent-soft)"><strong style="color:var(--accent)">Morning</strong><span>Open up + breathe · <a href="#morning" data-go="morning" style="color:var(--accent);font-weight:700">open</a></span></div><div class="pill"><strong>Tonight</strong><span>${night?"Night "+night.toUpperCase():"Rest night"}${PUSH_BY_DAY[day.id]?" + 100 push-ups":""} + breathing · <a href="#night" data-go="night" style="color:var(--warm);font-weight:700">open</a></span></div></div></div>`;
+  h += `<div class="after"><div class="pill" style="background:var(--accent-soft)"><strong style="color:var(--accent)">Morning</strong><span>Open up + breathe · <a href="#morning" data-go="morning" style="color:var(--accent);font-weight:700">open</a></span></div><div class="pill"><strong>Tonight</strong><span>${night?(night==="a"?"Night A · 5 min":"Night B · 10 min"):"Rest night"}${PUSH_BY_DAY[day.id]?" + 100 push-ups":""} + breathing · <a href="#night" data-go="night" style="color:var(--warm);font-weight:700">open</a></span></div></div></div>`;
   if((plan&&PLANS[plan]) || d.am || d.cal){ const am=d.am||"", pl=plan&&PLANS[plan]; h += `<section class="block"><h3>StairMaster${pl?` <small>${esc(pl.h)}</small>`:""}</h3>${pl?`<p class="note">${esc(day.stair[1]?day.stair[1].charAt(0).toUpperCase()+day.stair[1].slice(1)+". ":"")}Plan and level timer are in the Stair tab.</p>`:""}<div class="seg"><button type="button" data-am="went" aria-pressed="${am==="went"}">Went ✓</button><button type="button" data-am="skip" aria-pressed="${am==="skip"}">Didn't go</button></div><div class="field" style="margin-top:8px"><label for="cal">Calories</label><input id="cal" inputmode="numeric" placeholder="from the machine" value="${esc(d.cal||"")}"></div></section>`; }
   day.blocks.forEach((b,bi)=>{
     const rpl = restPlan(b), bm = mins(b.m);
@@ -1133,17 +1150,17 @@ function renderNight(){
     <div class="seg"><button type="button" data-n="a" aria-pressed="false">Do A anyway</button><button type="button" data-n="b" aria-pressed="false">Do B anyway</button></div></div>`;
   } else {
     const sel = nightSel || tonight, n = NIGHT[sel];
-    h = `<div class="dayhead"><div class="kicker">Night · after Normatec · ~7 min + wind down</div><h2>${esc(n.title)}</h2><p style="color:var(--accent);font-weight:700">${esc(n.focus)}</p>
-    <div class="seg"><button type="button" data-n="a" aria-pressed="${sel==="a"}">A · Outer hips</button><button type="button" data-n="b" aria-pressed="${sel==="b"}">B · Butterfly + hams</button></div>
-    <div class="tbar" style="margin-top:12px">${tpair("block", 420, "7:00 routine", n.title)}</div></div>
-    <div class="callout"><b>Long game:</b> 4 moves, 7 minutes, every night. Same moves until they feel easy for 2 weeks, then level up.<br><br><b>How to hold a stretch:</b> ${esc(CR)}</div>`;
+    h = `<div class="dayhead"><div class="kicker">Night · after Normatec · ${n.min} min + wind down</div><h2>${esc(n.title)}</h2><p style="color:var(--accent);font-weight:700">${esc(n.focus)}</p>
+    <div class="seg"><button type="button" data-n="a" aria-pressed="${sel==="a"}">A · 5 min</button><button type="button" data-n="b" aria-pressed="${sel==="b"}">B · 10 min</button></div>
+    <div class="tbar" style="margin-top:12px">${tpair("block", n.min*60, n.min+":00 routine", n.title)}</div></div>
+    <div class="callout"><b>FINISH:</b> 5 minutes every night, no matter what. 10 when you have it. Up the chain: toes, ankles, knees, hips. Tighter side first.<br><br><b>Breathe:</b> in through your nose for 4, out for 6–8. 2 breaths to settle, press 5 sec, relax, sink on the exhale. Stretch up to 3/10; sharp, pinching or in the knee = back off.</div>`;
     h += `<section class="block"><h3>Routine <small>${esc(n.days)}</small></h3><div class="list">` + n.rows.map(r=>rowHTML("night"+sel, "n"+sel+"-"+slug(r[0]), r, d, false, {sec:/^Strength/.test(r[2])?30:15})).join("") + `</div></section>`;
-    h += `<details class="guide" style="border-width:1px"><summary>Level up (when a move feels easy for 2 weeks)</summary><ul>${NIGHT_LEVELUP[sel].map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])}</li>`).join("")}</ul></details>`;
+    h += `<details class="guide" style="border-width:1px"><summary>12-week phases (same moves, harder inside each one)</summary><ul>${NIGHT_PHASES.map(x=>`<li><b>${esc(x[0])}:</b> ${esc(x[1])}</li>`).join("")}</ul></details>`;
   }
   if(PUSH_BY_DAY[wk]) h += `<section class="block"><h3>100 push-ups</h3><p class="note">4 × 25 incline push-ups with clean form, no vest. Feet up on the edge of the bed, hands on the floor. <a class="vid" href="${S("feet elevated push up form")}" target="_blank" rel="noopener">Find video ↗</a></p><div class="field"><input type="checkbox" id="pu" style="flex:0 0 auto;width:24px;height:24px;accent-color:var(--accent)"${d.push?" checked":""}><label for="pu">Done tonight</label></div></section>`;
   h += `<section class="block"><h3>Wind Down <small>lying down · 4 min</small></h3><p class="note">No goals here. Lie down, breathe, enjoy it.</p>${breathHTML("box","nbox")}${breathHTML("coherent","ncoh")}<div class="list" style="margin-top:10px">${[["w-box",["Box breathing done","","","",""]],["w-coh",["Slow 5-5 breathing done","","","",""]]].map(([k,r])=>rowHTML("night",k,r,d,false)).join("")}</div></section>`;
-  h += `<div class="callout"><b>Knee safety:</b> keep your foot flexed in pigeon and the seated glute stretch. Feel it in the hip; knee pain means come out.</div>`;
-  h += `<section class="block"><h3>Sunday check</h3><p class="note">Sit in 90/90 each way and note if you can sit tall without your hands, and how pigeon feels on each side. Easier each week means it's working.</p><div class="field"><label for="gaps">Notes</label><input id="gaps" placeholder="e.g. 90/90 L ok, R needs hands · pigeon R tighter" value="${esc((docOf("checks").gaps)||"")}"></div></section>`;
+  h += `<div class="callout"><b>Knee safety:</b> pillow behind the knee in frog and fire log, foot flexed in pigeon. Deep bending is tight for you, so never force it. Feel it in the hip; anything in the knee means come out.</div>`;
+  h += `<section class="block"><h3>Biweekly test (every other Sunday, cold)</h3><p class="note">Knee-to-wall cm · big-toe angle · hip IR/ER angle (phone on shin) · butterfly + fire-log gap cm · split gaps · one-leg balance eyes closed. Full sheet and targets are in the program doc. Under 2 cm or 5° of change is noise.</p><div class="field"><label for="gaps">Notes</label><input id="gaps" placeholder="e.g. KTW 9/11 · IR 30/35 · butterfly 18/14 cm" value="${esc((docOf("checks").gaps)||"")}"></div></section>`;
   app.innerHTML = h;
   app.querySelectorAll("[data-n]").forEach(b=>b.addEventListener("click",()=>{ nightSel=b.dataset.n; renderNight(); }));
   const g=document.getElementById("gaps"); if(g) g.addEventListener("input",()=>{ docOf("checks").gaps=g.value; saveSoon("checks"); });
@@ -1533,13 +1550,13 @@ const PLAN = [
   ["8:00 PM","","Shower + eat","No nap. Straight to the desk after.","life",""],
   ["9:00 PM","30 min","Math warm-up","Next M lesson on Khan, iPad.","study",""],
   ["9:30 PM","60 min","AI from the Ground Up","Next A lesson: watch, lock-in, build.","study",""],
-  ["10:35 PM","7 min","Night stretch","Then wind down. Lights out by 11:30.","life","night"]]},
+  ["10:35 PM","10 min","Night B","New 10-min routine. Then wind down. Lights out by 11:30.","life","night"]]},
  {date:"2026-12-10", id:"thu", chip:"Thu", title:"Remote · Legs · Rest from study", note:"Remote day, no drive. Study rest day. Diamond comes over.", items:[
   ["6:00 AM","35 min","StairMaster (easy)","Keep it light: legs are the main event today.","cardio","stair"],
   ["Work","30–45 min","AWS Cloud Practitioner","Downtime at work. Only study today.","study",""],
   ["4:30 PM","40 min","Lift: Legs (home)","Vertical jump · Squat · Bulgarians · Core.","lift","thu"],
   ["Evening","","Rest night","No study. Time with Diamond.","free",""],
-  ["10:00 PM","~15 min","Night stretch + 100 push-ups","4 × 25 incline push-ups.","life","night"]]},
+  ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"]]},
  {date:"2026-12-11", id:"fri", chip:"Fri", title:"Remote · Upper B + Coding", note:"Remote day. Friday is also your catch-up block if you missed a day.", items:[
   ["6:00 AM","40 min","StairMaster","40-min steady sweat.","cardio","stair"],
   ["Work","30–45 min","AWS Cloud Practitioner","Fridays are slower at work: push for the full 45.","study",""],
@@ -1547,20 +1564,21 @@ const PLAN = [
   ["5:15 PM","","Shower + eat","No nap.","life",""],
   ["7:30 PM","30 min","Math warm-up","Next M lesson.","study",""],
   ["8:00 PM","60 min","Blind 75 problem","Algorithm on iPad first, then VS Code, submit on LeetCode.","study",""],
-  ["10:00 PM","7 min","Night stretch","11:30 PM = hard stop.","life","night"]]},
+  ["10:00 PM","10 min","Night B","11:30 PM = hard stop.","life","night"]]},
  {date:"2026-12-12", id:"sat", chip:"Sat", title:"YMCA + one study block", note:"Lift and study early, so the rest of the day is free. Diamond comes over.", items:[
   ["8:30 AM","40 min","Lift: YMCA","Pull-ups · Lat pulldown · Row · Dips · Hamstrings. StairMaster after if you want it.","lift","sat"],
   ["10:00 AM","","Shower + eat","","life",""],
   ["11:00 AM","90 min","Study block","Blind 75 problem or AWS hands-on. One block, timer on.","study",""],
   ["Afternoon","","Free","Day with Diamond.","free",""],
-  ["10:00 PM","7 min","Night stretch","","life","night"]]},
+  ["10:00 PM","10 min","Night B","","life","night"]]},
  {date:"2026-12-13", id:"sun", chip:"Sun", title:"Big study morning · Rest from lifting", note:"Get your 2 hours in while Diamond sleeps. No lifting today.", items:[
   ["8:00 AM","60 min","AI Security lab","Next S lesson: the bigger hands-on session of the week.","study",""],
   ["9:00 AM","45 min","Python","Next P lesson. Write it cold.","study",""],
   ["9:50 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Plan changes happen only here.","study",""],
+  ["10:10 AM","25 min","Baseline test + Flow session","Biweekly test first (Night tab), then the 20-min Flow session. Week 1 of 12 starts tomorrow.","lift","sun"],
   ["Optional","35 min","StairMaster (easy)","Level 6–7 if you feel like it.","cardio","stair"],
   ["Rest of day","","Free · recover","","free",""],
-  ["10:00 PM","7 min","Night stretch","Tomorrow the next week starts.","life","night"]]}
+  ["10:00 PM","5 min","Night A","Tomorrow the next week starts.","life","night"]]}
 ];
 const PL_TAG = {lift:"Lift", cardio:"Cardio", study:"Study", life:"", free:""};
 let planSel = null;
