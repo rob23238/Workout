@@ -536,6 +536,7 @@ section.block:first-of-type::before{top:54px}
 .pl-day[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .pl-day[aria-pressed="true"] i{color:var(--accent-ink);opacity:.85}
 .pl-day.today:not([aria-pressed="true"]){border-color:var(--accent)}
+.pl-note{margin:4px 0 12px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,200,80,.45);background:rgba(255,200,80,.10);font-weight:600;line-height:1.35}.pl-note b{display:block;font-size:11px;letter-spacing:.12em;opacity:.8;margin-bottom:4px}
 .pl-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px}
 .pl-sum div{background:var(--surface);border-radius:var(--r-md);padding:10px 12px}
 .pl-sum b{display:block;font:700 20px var(--display);color:var(--ink)}
@@ -612,7 +613,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-09-db-press.1";
+const APP_VERSION = "2026-12-11-note.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1546,6 +1547,7 @@ function renderAM(){
    Each item: [start time, small note, what, details, tag, tab to open]
    tag: lift · cardio · study · life · free.  Week runs Wed Dec 9 to Sun Dec 13, 2026. */
 const PLAN_WEEK = "Week of Dec 9";
+const PLAN_NOTE = "Waiting and naps don't help you. When you want to do something, go straight to your goals. Don't procrastinate.";
 const PLAN = [
  {date:"2026-12-09", id:"wed", chip:"Wed", title:"Office day · Upper A + AI", note:"Late night tonight: lift at 7:10, study 9:00–10:30, lights out by 11:30. Work tomorrow.", items:[
   ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
@@ -1567,13 +1569,14 @@ const PLAN = [
   ["Work","30–45 min","AWS Cloud Practitioner","Fridays are slower at work: push for the full 45.","study",""],
   ["4:30 PM","40 min","Lift: Upper B (home)","Bench · Cable pulldown · Zercher · Arms · L-sit.","lift","fri"],
   ["5:15 PM","","Shower + eat","No nap.","life",""],
-  ["7:30 PM","30 min","Math warm-up","Next M lesson.","study",""],
-  ["8:00 PM","60 min","Blind 75 problem","Algorithm on iPad first, then VS Code, submit on LeetCode.","study",""],
+  ["Lunch","10 min","Say it out loud: linear regression","Explain y′ = b + w·x to Claude by voice.","study",""],
+  ["7:30 PM","60 min","Catch-up: AI security S1","Desk at 7:25. Top goal, most behind.","study",""],
+  ["8:30 PM","30 min","Catch-up: AI security S2","Only if S1 is done and you're sharp.","study",""],
   ["10:00 PM","10 min","Night B","11:30 PM = hard stop.","life","night"]]},
  {date:"2026-12-12", id:"sat", chip:"Sat", title:"YMCA + one study block", note:"Lift and study early, so the rest of the day is free. Diamond comes over.", items:[
   ["8:30 AM","40 min","Lift: YMCA","Pull-ups · Lat pulldown · Row · Dips · Hamstrings. StairMaster after if you want it.","lift","sat"],
   ["10:00 AM","","Shower + eat","","life",""],
-  ["11:00 AM","90 min","Study block","Blind 75 problem or AWS hands-on. One block, timer on.","study",""],
+  ["11:00 AM","90 min","Blind 75 problem","Moved from Friday. Algorithm on iPad first, then VS Code, submit on LeetCode.","study",""],
   ["Afternoon","","Free","Day with Diamond.","free",""],
   ["10:00 PM","10 min","Night B","","life","night"]]},
  {date:"2026-12-13", id:"sun", chip:"Sun", title:"Big study morning · Rest from lifting", note:"Get your 2 hours in while Diamond sleeps. No lifting today.", items:[
@@ -1603,7 +1606,8 @@ function renderPlan(){
   if(planSel===today){ const now=new Date(), nm=now.getHours()*60+now.getMinutes();
     next = day.items.findIndex((it,i)=>{ if(mine[i]||it[4]==="free") return false; const st=plMins(it[0]); return st===null ? false : st+Math.max(plDur(it[1]),20) >= nm; }); }
   const dt = new Date(planSel+"T12:00:00");
-  let h = `<div class="dayhead"><div class="kicker">${esc(PLAN_WEEK)} · ${dt.toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})}</div><h2>${esc(day.title)}</h2><p>${esc(day.note)}</p></div>`;
+  let h = `<div class="pl-note"><b>NOTE TO SELF</b>${esc(PLAN_NOTE)}</div>`;
+  h += `<div class="dayhead"><div class="kicker">${esc(PLAN_WEEK)} · ${dt.toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})}</div><h2>${esc(day.title)}</h2><p>${esc(day.note)}</p></div>`;
   h += `<div class="pl-days" role="tablist">` + PLAN.map(d=>{ const x=new Date(d.date+"T12:00:00"), c=(done[d.date]||{}), tot=d.items.filter(it=>it[4]!=="free").length, dn=d.items.filter((it,i)=>it[4]!=="free"&&c[i]).length;
     return `<button type="button" class="pl-day${d.date===today?" today":""}" data-pl="${d.date}" aria-pressed="${d.date===planSel}">${esc(d.chip)}<b>${x.getDate()}</b><i>${dn}/${tot}</i></button>`; }).join("") + `</div>`;
   h += `<div class="pl-sum"><div><b>${nDone}/${real.length}</b><span>done</span></div><div><b>${liftMin||"–"}</b><span>min lifting</span></div><div><b>${studyMin?(studyMin>=60?(Math.round(studyMin/6)/10)+"h":studyMin+"m"):"–"}</b><span>study</span></div></div>`;
