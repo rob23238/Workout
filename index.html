@@ -536,7 +536,7 @@ section.block:first-of-type::before{top:54px}
 .pl-day[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .pl-day[aria-pressed="true"] i{color:var(--accent-ink);opacity:.85}
 .pl-day.today:not([aria-pressed="true"]){border-color:var(--accent)}
-.pl-note{margin:4px 0 12px;padding:12px 14px;border-radius:14px;border:1px solid rgba(255,200,80,.45);background:rgba(255,200,80,.10);font-weight:600;line-height:1.35}.pl-note b{display:block;font-size:11px;letter-spacing:.12em;opacity:.8;margin-bottom:4px}
+.pl-note{margin:4px 0 14px;padding:16px 16px 15px;border-radius:16px;border:1.5px solid #ffc850;background:linear-gradient(135deg,rgba(255,200,80,.22),rgba(255,90,60,.16));box-shadow:0 0 0 1px rgba(255,200,80,.15),0 6px 22px rgba(255,170,60,.22)}.pl-note b{display:block;font-size:10px;letter-spacing:.18em;color:#ffc850;margin-bottom:6px}.pl-note strong{display:block;font-size:26px;font-weight:900;letter-spacing:.02em;line-height:1.05;margin-bottom:6px}.pl-note span{display:block;font-size:15px;font-weight:700;line-height:1.35;opacity:.95}
 .pl-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px}
 .pl-sum div{background:var(--surface);border-radius:var(--r-md);padding:10px 12px}
 .pl-sum b{display:block;font:700 20px var(--display);color:var(--ink)}
@@ -613,7 +613,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-11-note.1";
+const APP_VERSION = "2026-12-11-note.2";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1547,7 +1547,7 @@ function renderAM(){
    Each item: [start time, small note, what, details, tag, tab to open]
    tag: lift · cardio · study · life · free.  Week runs Wed Dec 9 to Sun Dec 13, 2026. */
 const PLAN_WEEK = "Week of Dec 9";
-const PLAN_NOTE = "Waiting and naps don't help you. When you want to do something, go straight to your goals. Don't procrastinate.";
+const PLAN_NOTE = ["WAITING IS LOSING.","The moment you want it, move. Straight to the work. No delay. No excuses."];
 const PLAN = [
  {date:"2026-12-09", id:"wed", chip:"Wed", title:"Office day · Upper A + AI", note:"Late night tonight: lift at 7:10, study 9:00–10:30, lights out by 11:30. Work tomorrow.", items:[
   ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
@@ -1606,7 +1606,7 @@ function renderPlan(){
   if(planSel===today){ const now=new Date(), nm=now.getHours()*60+now.getMinutes();
     next = day.items.findIndex((it,i)=>{ if(mine[i]||it[4]==="free") return false; const st=plMins(it[0]); return st===null ? false : st+Math.max(plDur(it[1]),20) >= nm; }); }
   const dt = new Date(planSel+"T12:00:00");
-  let h = `<div class="pl-note"><b>NOTE TO SELF</b>${esc(PLAN_NOTE)}</div>`;
+  let h = `<div class="pl-note"><b>NOTE TO SELF</b><strong>${esc(PLAN_NOTE[0])}</strong><span>${esc(PLAN_NOTE[1])}</span></div>`;
   h += `<div class="dayhead"><div class="kicker">${esc(PLAN_WEEK)} · ${dt.toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})}</div><h2>${esc(day.title)}</h2><p>${esc(day.note)}</p></div>`;
   h += `<div class="pl-days" role="tablist">` + PLAN.map(d=>{ const x=new Date(d.date+"T12:00:00"), c=(done[d.date]||{}), tot=d.items.filter(it=>it[4]!=="free").length, dn=d.items.filter((it,i)=>it[4]!=="free"&&c[i]).length;
     return `<button type="button" class="pl-day${d.date===today?" today":""}" data-pl="${d.date}" aria-pressed="${d.date===planSel}">${esc(d.chip)}<b>${x.getDate()}</b><i>${dn}/${tot}</i></button>`; }).join("") + `</div>`;
