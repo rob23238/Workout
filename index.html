@@ -537,6 +537,11 @@ section.block:first-of-type::before{top:54px}
 .pl-day[aria-pressed="true"] i{color:var(--accent-ink);opacity:.85}
 .pl-day.today:not([aria-pressed="true"]){border-color:var(--accent)}
 .pl-note{margin:4px 0 14px;padding:16px 16px 15px;border-radius:16px;border:1.5px solid #ffc850;background:linear-gradient(135deg,rgba(255,200,80,.22),rgba(255,90,60,.16));box-shadow:0 0 0 1px rgba(255,200,80,.15),0 6px 22px rgba(255,170,60,.22)}.pl-note b{display:block;font-size:10px;letter-spacing:.18em;color:#ffc850;margin-bottom:6px}.pl-note strong{display:block;font-size:26px;font-weight:900;letter-spacing:.02em;line-height:1.05;margin-bottom:6px}.pl-note span{display:block;font-size:15px;font-weight:700;line-height:1.35;opacity:.95}
+.pl-goals{margin:0 0 14px;padding:14px 14px 6px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
+.pl-goals-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.pl-goals-h b{font-size:10.5px;letter-spacing:.18em;color:var(--accent)}.pl-goals-h span{font:700 14px var(--display);color:var(--ink)}
+.pl-goal{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
+.pl-goal strong{display:block;font:700 15px/1.25 var(--display);color:var(--ink)}.pl-goal small{display:block;font-size:13px;color:var(--muted);line-height:1.35;margin-top:2px}
+.pl-goal.done strong{color:var(--done);text-decoration:line-through}
 .pl-sum{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 6px}
 .pl-sum div{background:var(--surface);border-radius:var(--r-md);padding:10px 12px}
 .pl-sum b{display:block;font:700 20px var(--display);color:var(--ink)}
@@ -613,7 +618,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-11-squat.3";
+const APP_VERSION = "2026-12-13-reset.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1538,45 +1543,61 @@ function renderAM(){
 /* ---------- tabs ---------- */
 /* ---------- PLAN: this week's schedule. One list per day: what to do and when ----------
    Each item: [start time, small note, what, details, tag, tab to open]
-   tag: lift · cardio · study · life · free.  Week runs Wed Dec 9 to Sun Dec 13, 2026. */
-const PLAN_WEEK = "Week of Dec 9";
-const PLAN_NOTE = ["WAITING IS LOSING.","The moment you want it, move. Straight to the work. No delay. No excuses."];
+   tag: lift · cardio · study · life · free.  Week runs Mon Dec 14 to Sun Dec 20, 2026.
+   Reset week: one study focus per day, 15 minutes is the floor. Add more once the flow is in. */
+const PLAN_WEEK = "Week of Dec 14";
+const PLAN_NOTE = ["DO SOMETHING.","Setup's done. One thing a day. 15 minutes counts. Never miss twice."];
+/* Weekly goals: hit these and the week is a win. Checkmarks save per week on this phone. */
+const WEEK_GOALS = [
+ ["Two Sum, locked in","Algorithm by hand on the iPad, code it from memory, explain it out loud."],
+ ["Best Time to Buy & Sell Stock","Same method. Builds on min/max: track the lowest price so far."],
+ ["2 AI security lessons","Tuesday lesson + Sunday lab."],
+ ["Math: dividing fractions → decimals","Wednesday + Saturday. Short and clean."],
+ ["AWS: finish the EC2 section","Friday block + Sunday review."],
+ ["Lift 4 days + Sunday flow","Wed Upper A · Thu Legs · Fri Squat · Sat YMCA."],
+ ["Never miss twice","Every study day gets at least 15 minutes. Check it off."]
+];
 const PLAN = [
- {date:"2026-12-09", id:"wed", chip:"Wed", title:"Office day · Upper A + AI", note:"Late night tonight: lift at 7:10, study 9:00–10:30, lights out by 11:30. Work tomorrow.", items:[
+ {date:"2026-12-14", id:"mon", chip:"Mon", title:"Reset day · LeetCode #1", note:"Office day. The week starts here: one study block, then done. No lifting today.", items:[
+  ["6:00 AM","30 min","StairMaster","30-min max burn before work. Get the body moving again.","cardio","stair"],
+  ["4:15 PM","~28 min","Drive home","Eat, then straight to the desk. No nap.","life",""],
+  ["7:00 PM","60 min","LeetCode: Two Sum (redo)","1) Say the problem in plain English. 2) Brute force on the iPad and why it's slow. 3) Watch NeetCode's Two Sum. 4) Code it cold in VS Code. 5) Explain it out loud to Claude.","study",""],
+  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
+ {date:"2026-12-15", id:"tue", chip:"Tue", title:"Office day · AI security", note:"One block tonight: the next AI security lesson. Nothing else.", items:[
+  ["6:00 AM","40 min","StairMaster (optional)","40-min steady sweat if you're up for it.","cardio","stair"],
+  ["4:15 PM","~28 min","Drive home","Eat, then the desk. No couch.","life",""],
+  ["7:00 PM","60 min","AI security lesson","Next S lesson: watch first, then the hands-on part with Claude.","study",""],
+  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
+ {date:"2026-12-16", id:"wed", chip:"Wed", title:"Office day · Upper A + Math", note:"Lift first, then a short math block.", items:[
   ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
-  ["Work","30–45 min","AWS Cloud Practitioner","Course in downtime at work. Stop when the timer ends.","study",""],
-  ["4:15 PM","~28 min","Drive home","Clothes on, straight to the weights. No couch.","life",""],
+  ["4:15 PM","~28 min","Drive home","Clothes on, straight to the weights.","life",""],
   ["7:10 PM","40 min","Lift: Upper A","Incline · Pull-ups · Handstand · V-Taper.","lift","wed"],
   ["8:00 PM","","Shower + eat","No nap. Straight to the desk after.","life",""],
-  ["9:00 PM","30 min","Math warm-up","Next M lesson on Khan, iPad.","study",""],
-  ["9:30 PM","60 min","AI from the Ground Up","Next A lesson: watch, lock-in, build.","study",""],
-  ["10:35 PM","10 min","Night B","New 10-min routine. Then wind down. Lights out by 11:30.","life","night"]]},
- {date:"2026-12-10", id:"thu", chip:"Thu", title:"Remote · Legs · Rest from study", note:"Remote day, no drive. Study rest day. Diamond comes over.", items:[
-  ["6:00 AM","35 min","StairMaster (easy)","Keep it light: legs are the main event today.","cardio","stair"],
-  ["Work","30–45 min","AWS Cloud Practitioner","Downtime at work. Only study today.","study",""],
+  ["9:00 PM","45 min","Math: dividing fractions","Khan on the iPad. Flip the second fraction and multiply, and know why it works.","study",""],
+  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
+ {date:"2026-12-17", id:"thu", chip:"Thu", title:"Remote · Legs · Rest from study", note:"Remote day. No study tonight. Diamond comes over.", items:[
+  ["6:00 AM","35 min","StairMaster (easy)","Keep it light: legs are the main event.","cardio","stair"],
   ["4:30 PM","40 min","Lift: Legs (home)","Vertical jump · Squat · Bulgarians · Core.","lift","thu"],
   ["Evening","","Rest night","No study. Time with Diamond.","free",""],
   ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"]]},
- {date:"2026-12-11", id:"fri", chip:"Fri", title:"Remote · Squat Day + Coding", note:"Remote day. Friday is also your catch-up block if you missed a day.", items:[
+ {date:"2026-12-18", id:"fri", chip:"Fri", title:"Remote · Squat Day + AWS", note:"AWS is tonight's block, on your own time. Work downtime is a bonus, not the plan.", items:[
   ["6:00 AM","40 min","StairMaster","40-min steady sweat.","cardio","stair"],
-  ["Work","30–45 min","AWS Cloud Practitioner","Fridays are slower at work: push for the full 45.","study",""],
   ["4:30 PM","40 min","Lift: Squat Day (home)","Squat · Split squat · Handstand · Curls.","lift","fri"],
   ["5:15 PM","","Shower + eat","No nap.","life",""],
-  ["Lunch","10 min","Say it out loud: linear regression","Explain y′ = b + w·x to Claude by voice.","study",""],
-  ["7:30 PM","60 min","Catch-up: AI security S1","Desk at 7:25. Top goal, most behind.","study",""],
-  ["8:30 PM","30 min","Catch-up: AI security S2","Only if S1 is done and you're sharp.","study",""],
-  ["10:00 PM","10 min","Night B","11:30 PM = hard stop.","life","night"]]},
- {date:"2026-12-12", id:"sat", chip:"Sat", title:"YMCA + one study block", note:"Lift and study early, so the rest of the day is free. Diamond comes over.", items:[
-  ["8:30 AM","40 min","Lift: YMCA","Pull-ups · Lat pulldown · Row · Dips · Hamstrings. StairMaster after if you want it.","lift","sat"],
-  ["10:00 AM","","Shower + eat","","life",""],
-  ["11:00 AM","90 min","Blind 75 problem","Moved from Friday. Algorithm on iPad first, then VS Code, submit on LeetCode.","study",""],
-  ["Afternoon","","Free","Day with Diamond.","free",""],
+  ["6:30 PM","60 min","AWS Cloud Practitioner","Next lectures in the course. Notes on the iPad. Finish EC2.","study",""],
   ["10:00 PM","10 min","Night B","","life","night"]]},
- {date:"2026-12-13", id:"sun", chip:"Sun", title:"Big study morning · Rest from lifting", note:"Get your 2 hours in while Diamond sleeps. No lifting today.", items:[
-  ["8:00 AM","60 min","AI Security lab","Next S lesson: the bigger hands-on session of the week.","study",""],
-  ["9:00 AM","45 min","Python","Next P lesson. Write it cold.","study",""],
-  ["9:50 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Plan changes happen only here.","study",""],
-  ["10:10 AM","30 min","Baseline test + Flow session","Biweekly test first (Night tab), then the 22-min Flow session. Week 1 of 12 starts tomorrow.","lift","sun"],
+ {date:"2026-12-19", id:"sat", chip:"Sat", title:"YMCA + LeetCode #2 + Math", note:"Lift and study early, then the day is yours.", items:[
+  ["8:30 AM","40 min","Lift: YMCA","Pull-ups · Lat pulldown · Row · Dips · Hamstrings.","lift","sat"],
+  ["10:00 AM","","Shower + eat","","life",""],
+  ["11:00 AM","60 min","LeetCode: Best Time to Buy & Sell Stock","Same 5 steps as Two Sum. Algorithm on the iPad first, then VS Code, submit on LeetCode.","study",""],
+  ["12:10 PM","30 min","Math: decimals","Next Khan lesson after fractions.","study",""],
+  ["Afternoon","","Free","","free",""],
+  ["10:00 PM","10 min","Night B","","life","night"]]},
+ {date:"2026-12-20", id:"sun", chip:"Sun", title:"AI security lab · AWS review · Check-in", note:"Study in the morning, then rest. No lifting today.", items:[
+  ["8:00 AM","60 min","AI security lab","Next S lab: the bigger hands-on session of the week.","study",""],
+  ["9:05 AM","15 min","AWS review","Quiz yourself on this week's lectures: what is it, when would you use it?","study",""],
+  ["9:25 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Plan changes happen only here.","study",""],
+  ["10:00 AM","22 min","Flow session","Hips · Feet · Single-leg control.","lift","sun"],
   ["Optional","35 min","StairMaster (easy)","Level 6–7 if you feel like it.","cardio","stair"],
   ["Rest of day","","Free · recover","","free",""],
   ["10:00 PM","5 min","Night A","Tomorrow the next week starts.","life","night"]]}
@@ -1600,6 +1621,8 @@ function renderPlan(){
     next = day.items.findIndex((it,i)=>{ if(mine[i]||it[4]==="free") return false; const st=plMins(it[0]); return st===null ? false : st+Math.max(plDur(it[1]),20) >= nm; }); }
   const dt = new Date(planSel+"T12:00:00");
   let h = `<div class="pl-note"><b>NOTE TO SELF</b><strong>${esc(PLAN_NOTE[0])}</strong><span>${esc(PLAN_NOTE[1])}</span></div>`;
+  const gAll = local.get("hy1-goals")||{}, gMine = gAll[PLAN_WEEK]||{}, gDone = WEEK_GOALS.filter((g,i)=>gMine[i]).length;
+  h += `<div class="pl-goals"><div class="pl-goals-h"><b>THIS WEEK'S GOALS</b><span>${gDone}/${WEEK_GOALS.length}</span></div>` + WEEK_GOALS.map(([g,d],i)=>`<label class="pl-goal${gMine[i]?" done":""}"><input type="checkbox" class="pl-chk" data-gi="${i}"${gMine[i]?" checked":""}><span><strong>${esc(g)}</strong><small>${esc(d)}</small></span></label>`).join("") + `</div>`;
   h += `<div class="dayhead"><div class="kicker">${esc(PLAN_WEEK)} · ${dt.toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})}</div><h2>${esc(day.title)}</h2><p>${esc(day.note)}</p></div>`;
   h += `<div class="pl-days" role="tablist">` + PLAN.map(d=>{ const x=new Date(d.date+"T12:00:00"), c=(done[d.date]||{}), tot=d.items.filter(it=>it[4]!=="free").length, dn=d.items.filter((it,i)=>it[4]!=="free"&&c[i]).length;
     return `<button type="button" class="pl-day${d.date===today?" today":""}" data-pl="${d.date}" aria-pressed="${d.date===planSel}">${esc(d.chip)}<b>${x.getDate()}</b><i>${dn}/${tot}</i></button>`; }).join("") + `</div>`;
@@ -1613,6 +1636,7 @@ function renderPlan(){
   app.innerHTML = h;
   app.querySelectorAll("[data-pl]").forEach(b=>b.addEventListener("click",()=>{ planSel=b.dataset.pl; renderPlan(); }));
   app.querySelectorAll("[data-plgo]").forEach(l=>l.addEventListener("click",e=>{ e.preventDefault(); go(l.dataset.plgo); }));
+  app.querySelectorAll("[data-gi]").forEach(c=>c.addEventListener("change",()=>{ const all=local.get("hy1-goals")||{}; const m=all[PLAN_WEEK]||{}; if(c.checked) m[c.dataset.gi]=1; else delete m[c.dataset.gi]; all[PLAN_WEEK]=m; local.set("hy1-goals",all); renderPlan(); }));
   app.querySelectorAll("[data-pi]").forEach(c=>c.addEventListener("change",()=>{ const all=local.get("hy1-plan")||{}; const m=all[planSel]||{}; if(c.checked) m[c.dataset.pi]=1; else delete m[c.dataset.pi]; all[planSel]=m; local.set("hy1-plan",all); renderPlan(); }));
 }
 const TABS = [...DAYS.map(d=>({id:d.id, chip:d.chip})), {id:"plan",chip:"Plan"}, {id:"morning",chip:"Morning"}, {id:"night",chip:"Night"}, {id:"stair",chip:"Stair"}, {id:"cali",chip:"Calisthenics"}, {id:"ideas",chip:"Ideas"}, {id:"photos",chip:"Photos"}];
