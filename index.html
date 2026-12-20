@@ -618,7 +618,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-13-reset.7";
+const APP_VERSION = "2026-12-21-full.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1543,66 +1543,68 @@ function renderAM(){
 /* ---------- tabs ---------- */
 /* ---------- PLAN: this week's schedule. One list per day: what to do and when ----------
    Each item: [start time, small note, what, details, tag, tab to open]
-   tag: lift · cardio · study · life · free.  Week runs Mon Dec 14 to Sun Dec 20, 2026.
-   Reset week: one study focus per day, 15 minutes is the floor. Add more once the flow is in. */
-const PLAN_WEEK = "Week of Dec 14";
-const PLAN_NOTE = ["DO SOMETHING.","Discipline gets you your goals. One thing a day. 15 minutes counts. Never miss twice."];
+   tag: lift · cardio · study · life · free.  Week runs Mon Dec 21 to Sun Dec 27, 2026.
+   Full rhythm (set at the Dec 20 check-in). 90-min cap a night, 11:30 stop. 15-min floor only on Dec 24-25. */
+const PLAN_WEEK = "Week of Dec 21";
+const PLAN_NOTE = ["FULL RHYTHM.","More nights, not later nights. No make-up sessions: just the next lesson. Never miss twice."];
 /* Weekly goals: hit these and the week is a win. Checkmarks save per week on this phone. */
 const WEEK_GOALS = [
- ["Two Sum, locked in","Algorithm by hand on the iPad, code it from memory, explain it out loud."],
- ["Best Time to Buy & Sell Stock","Same method. Builds on min/max: track the lowest price so far."],
- ["2 AI security lessons","Wednesday lesson + Sunday lab."],
- ["Math: dividing fractions → decimals","Thursday + Saturday. Short and clean."],
- ["AWS: finish the EC2 section","Friday block + Sunday review."],
- ["AI from the Ground Up: 1 lesson","Thursday, 30 min. y′ = b + w·x, deep. Monday bonus is optional."],
- ["Lift 4 days + Sunday flow","Wed Upper A · Thu Legs · Fri Squat · Sat YMCA."],
- ["Never miss twice","Every study day gets at least 15 minutes. Check it off."]
+ ["LeetCode: 2 deep","Mon Best Time to Buy & Sell Stock · Sat Contains Duplicate. Algorithm on the iPad first."],
+ ["Math: 3 warm-ups","Mon dividing fractions · Wed decimals · Sat next Khan lesson."],
+ ["2 AI security lessons","Tuesday lesson + Sunday lab."],
+ ["AI from the Ground Up: 2 lessons","Wed A3 (training + gradient descent) · Thu next A lesson."],
+ ["Build piece #1 shipped","Saturday: predict(x) = b + w·x in Python, README + one test, pushed to GitHub."],
+ ["Python: 1 lesson","Tuesday, next P lesson."],
+ ["AWS: keep it moving","Christmas floor (15 min) + Sunday review. Exam gets booked by Jan 31."],
+ ["Never miss twice","Dec 24-25 are floor days: 15 minutes still counts. Sunday Dec 27 = first monthly cold evaluation."]
 ];
 const PLAN = [
- {date:"2026-12-14", id:"mon", chip:"Mon", title:"Reset day · LeetCode #1", note:"Office day. The week starts here: one study block, then done. No lifting today.", items:[
-  ["6:00 AM","30 min","StairMaster","30-min max burn before work. Get the body moving again.","cardio","stair"],
+ {date:"2026-12-21", id:"mon", chip:"Mon", title:"LeetCode #1 + Math", note:"Full rhythm starts today. Eat, desk, no nap.", items:[
+  ["6:00 AM","30 min","StairMaster","30-min max burn before work.","cardio","stair"],
   ["4:15 PM","~28 min","Drive home","Eat, then straight to the desk. No nap.","life",""],
-  ["7:00 PM","60 min","LeetCode: Two Sum (redo)","1) Say the problem in plain English. 2) Brute force on the iPad and why it's slow. 3) Watch NeetCode's Two Sum. 4) Code it cold in VS Code. 5) Explain it out loud to Claude.","study",""],
-  ["8:15 PM","30 min","AI from the Ground Up (optional)","Only after Two Sum is done. Next A lesson. Timer on, hard stop at 30.","study",""],
+  ["7:00 PM","60 min","LeetCode: Best Time to Buy & Sell Stock","1) Plain English. 2) Algorithm + memory table on the iPad. 3) Code it in VS Code, submit. 4) Watch NeetCode after. 5) Explain it out loud to Claude.","study",""],
+  ["8:05 PM","25 min","Math warm-up: dividing fractions","Khan on the iPad. Flip the second fraction and multiply, and know why it works.","study",""],
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
- {date:"2026-12-15", id:"tue", chip:"Tue", title:"Off day · Diamond", note:"Swapped: Diamond came over tonight, so Tuesday is this week's off day. The AI security lesson moved to Wednesday.", items:[
-  ["Evening","","Off day","Time with Diamond. Thursday is a work day now.","free",""],
+ {date:"2026-12-22", id:"tue", chip:"Tue", title:"AI security + Python", note:"Two blocks, timer on each. 90 minutes max.", items:[
+  ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
+  ["4:15 PM","~28 min","Drive home","No nap.","life",""],
+  ["7:00 PM","60 min","AI security lesson","Next S lesson: recall, watch, then the hands-on part with Claude. End on doing.","study",""],
+  ["8:05 PM","30 min","Python","Next P lesson. Type it yourself in VS Code.","study",""],
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
- {date:"2026-12-16", id:"wed", chip:"Wed", title:"Office day · Upper A + AI security", note:"Never miss twice. Lift first, then the AI security lesson moved from Tuesday. Math moved to Thursday.", items:[
+ {date:"2026-12-23", id:"wed", chip:"Wed", title:"Upper A + Math + AI from the Ground Up", note:"Lift first, then two short study blocks.", items:[
   ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
   ["4:15 PM","~28 min","Drive home","Clothes on, straight to the weights.","life",""],
   ["7:10 PM","40 min","Lift: Upper A","Incline · Pull-ups · Handstand · V-Taper.","lift","wed"],
   ["8:00 PM","","Shower + eat","No nap. Straight to the desk after.","life",""],
-  ["9:00 PM","60 min","AI security lesson","Next S lesson: watch first, then the hands-on part with Claude.","study",""],
+  ["8:30 PM","20 min","Math warm-up: decimals","Next Khan lesson after fractions.","study",""],
+  ["8:55 PM","45 min","AI from the Ground Up: A3","Training + gradient descent. Builds on y′ = b + w·x and the neuron. End by working one step by hand.","study",""],
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
- {date:"2026-12-17", id:"thu", chip:"Thu", title:"Remote · Legs + Math + AI from the Ground Up", note:"Work day now (Tuesday was the off day). Legs, then math, then the short AI block.", items:[
-  ["6:00 AM","35 min","StairMaster (easy)","Keep it light: legs are the main event.","cardio","stair"],
-  ["4:30 PM","40 min","Lift: Legs (home)","Vertical jump · Squat · Bulgarians · Core.","lift","thu"],
-  ["5:30 PM","","Shower + eat","No nap.","life",""],
-  ["6:30 PM","45 min","Math: dividing fractions","Moved from Wednesday. Khan on the iPad. Flip the second fraction and multiply, and know why it works.","study",""],
-  ["7:30 PM","30 min","AI from the Ground Up","Next A lesson: y′ = b + w·x. What w and b do, how the model learns them. Timer on, hard stop at 30.","study",""],
+ {date:"2026-12-24", id:"thu", chip:"Thu", title:"Christmas Eve · Legs + AI (floor day)", note:"Floor day: 15 minutes minimum, 30 if you can. Then enjoy the night.", items:[
+  ["Morning","40 min","Lift: Legs (home)","Vertical jump · Squat · Bulgarians · Core.","lift","thu"],
+  ["Afternoon","15-30 min","AI from the Ground Up","Next A lesson after A3. Floor = redraw the neuron + one gradient step from memory.","study",""],
+  ["Evening","","Christmas Eve","Family. Phone down.","free",""],
   ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"]]},
- {date:"2026-12-18", id:"fri", chip:"Fri", title:"Remote · Squat Day + AWS", note:"AWS is tonight's block, on your own time. Work downtime is a bonus, not the plan.", items:[
-  ["6:00 AM","40 min","StairMaster","40-min steady sweat.","cardio","stair"],
-  ["4:30 PM","40 min","Lift: Squat Day (home)","Squat · Split squat · Handstand · Curls.","lift","fri"],
-  ["5:15 PM","","Shower + eat","No nap.","life",""],
-  ["6:30 PM","60 min","AWS Cloud Practitioner","Next lectures in the course. Notes on the iPad. Finish EC2.","study",""],
+ {date:"2026-12-25", id:"fri", chip:"Fri", title:"Christmas · AWS floor", note:"Merry Christmas. 15 minutes of AWS keeps the streak alive. That's it.", items:[
+  ["Morning","15 min","AWS floor","Quiz yourself on EC2: what is it, when would you use it? Or one short lecture.","study",""],
+  ["Optional","40 min","Lift: Squat Day (home)","Squat · Split squat · Handstand · Curls. Only if the day allows.","lift","fri"],
+  ["Rest of day","","Christmas","Family.","free",""],
   ["10:00 PM","10 min","Night B","","life","night"]]},
- {date:"2026-12-19", id:"sat", chip:"Sat", title:"YMCA + LeetCode #2 + Math", note:"Lift and study early, then the day is yours.", items:[
+ {date:"2026-12-26", id:"sat", chip:"Sat", title:"Build day · LeetCode #2 + Math", note:"Morning: LeetCode + math. Afternoon: build piece #1. Ship it.", items:[
   ["8:30 AM","40 min","Lift: YMCA","Pull-ups · Lat pulldown · Row · Dips · Hamstrings.","lift","sat"],
   ["10:00 AM","","Shower + eat","","life",""],
-  ["11:00 AM","60 min","LeetCode: Best Time to Buy & Sell Stock","Same 5 steps as Two Sum. Algorithm on the iPad first, then VS Code, submit on LeetCode.","study",""],
-  ["12:10 PM","30 min","Math: decimals","Next Khan lesson after fractions.","study",""],
-  ["Afternoon","","Free","","free",""],
+  ["10:30 AM","60 min","LeetCode: Contains Duplicate","Same 5 steps. Same tool as Two Sum (hash set). Also type Two Sum cold first, 5 min.","study",""],
+  ["11:35 AM","20 min","Math warm-up","Next Khan lesson.","study",""],
+  ["2:00 PM","90 min","Build piece #1: predict(x)","Design first on the iPad (problem, inputs, outputs, what can break). Then predict(x) = b + w·x in Python, a README and one test. Push to GitHub.","study",""],
+  ["Evening","","Free","","free",""],
   ["10:00 PM","10 min","Night B","","life","night"]]},
- {date:"2026-12-20", id:"sun", chip:"Sun", title:"AI security lab · AWS review · Check-in", note:"Study in the morning, then rest. No lifting today.", items:[
+ {date:"2026-12-27", id:"sun", chip:"Sun", title:"AI security lab · Cold eval · Check-in", note:"Last Sunday of the month: first monthly cold evaluation. No notes, no AI.", items:[
   ["8:00 AM","60 min","AI security lab","Next S lab: the bigger hands-on session of the week.","study",""],
-  ["9:05 AM","15 min","AWS review","Quiz yourself on this week's lectures: what is it, when would you use it?","study",""],
-  ["9:25 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Answer: did this week move me toward the AI engineer / AI security job descriptions, and what's the gap? Plan changes happen only here.","study",""],
-  ["10:00 AM","22 min","Flow session","Hips · Feet · Single-leg control.","lift","sun"],
-  ["Optional","35 min","StairMaster (easy)","Level 6–7 if you feel like it.","cardio","stair"],
+  ["9:05 AM","20 min","AWS review","Quiz yourself on this week's lectures.","study",""],
+  ["9:30 AM","45 min","Monthly cold evaluation","1 LeetCode problem cold · explain one AI concept by hand · one AI security task · one small debug. Graded ✅/🟡/❌.","study",""],
+  ["10:20 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Did this week move me toward the job descriptions? Did build piece #1 ship? Set the trip-week plan.","study",""],
+  ["10:45 AM","22 min","Flow session","Hips · Feet · Single-leg control.","lift","sun"],
   ["Rest of day","","Free · recover","","free",""],
-  ["10:00 PM","5 min","Night A","Tomorrow the next week starts.","life","night"]]}
+  ["10:00 PM","5 min","Night A","Trip week next. Bank the reps.","life","night"]]}
 ];
 const PL_TAG = {lift:"Lift", cardio:"Cardio", study:"Study", life:"", free:""};
 let planSel = null;
