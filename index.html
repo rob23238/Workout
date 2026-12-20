@@ -618,7 +618,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-21-full.1";
+const APP_VERSION = "2026-12-21-full.2";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1562,49 +1562,62 @@ const PLAN = [
  {date:"2026-12-21", id:"mon", chip:"Mon", title:"LeetCode #1 + Math", note:"Full rhythm starts today. Eat, desk, no nap.", items:[
   ["6:00 AM","30 min","StairMaster","30-min max burn before work.","cardio","stair"],
   ["4:15 PM","~28 min","Drive home","Eat, then straight to the desk. No nap.","life",""],
+  ["6:55 PM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["7:00 PM","60 min","LeetCode: Best Time to Buy & Sell Stock","1) Plain English. 2) Algorithm + memory table on the iPad. 3) Code it in VS Code, submit. 4) Watch NeetCode after. 5) Explain it out loud to Claude.","study",""],
   ["8:05 PM","25 min","Math warm-up: dividing fractions","Khan on the iPad. Flip the second fraction and multiply, and know why it works.","study",""],
-  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
+  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
+  ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-22", id:"tue", chip:"Tue", title:"AI security + Python", note:"Two blocks, timer on each. 90 minutes max.", items:[
   ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
   ["4:15 PM","~28 min","Drive home","No nap.","life",""],
+  ["6:55 PM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["7:00 PM","60 min","AI security lesson","Next S lesson: recall, watch, then the hands-on part with Claude. End on doing.","study",""],
   ["8:05 PM","30 min","Python","Next P lesson. Type it yourself in VS Code.","study",""],
-  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
+  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
+  ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-23", id:"wed", chip:"Wed", title:"Upper A + Math + AI from the Ground Up", note:"Lift first, then two short study blocks.", items:[
   ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
   ["4:15 PM","~28 min","Drive home","Clothes on, straight to the weights.","life",""],
   ["7:10 PM","40 min","Lift: Upper A","Incline · Pull-ups · Handstand · V-Taper.","lift","wed"],
   ["8:00 PM","","Shower + eat","No nap. Straight to the desk after.","life",""],
+  ["8:25 PM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["8:30 PM","20 min","Math warm-up: decimals","Next Khan lesson after fractions.","study",""],
   ["8:55 PM","45 min","AI from the Ground Up: A3","Training + gradient descent. Builds on y′ = b + w·x and the neuron. End by working one step by hand.","study",""],
-  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"]]},
+  ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
+  ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-24", id:"thu", chip:"Thu", title:"Christmas Eve · Legs + AI (floor day)", note:"Floor day: 15 minutes minimum, 30 if you can. Then enjoy the night.", items:[
   ["Morning","40 min","Lift: Legs (home)","Vertical jump · Squat · Bulgarians · Core.","lift","thu"],
   ["Afternoon","15-30 min","AI from the Ground Up","Next A lesson after A3. Floor = redraw the neuron + one gradient step from memory.","study",""],
   ["Evening","","Christmas Eve","Family. Phone down.","free",""],
-  ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"]]},
+  ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"],,
+  ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-25", id:"fri", chip:"Fri", title:"Christmas · AWS floor", note:"Merry Christmas. 15 minutes of AWS keeps the streak alive. That's it.", items:[
   ["Morning","15 min","AWS floor","Quiz yourself on EC2: what is it, when would you use it? Or one short lecture.","study",""],
   ["Optional","40 min","Lift: Squat Day (home)","Squat · Split squat · Handstand · Curls. Only if the day allows.","lift","fri"],
   ["Rest of day","","Christmas","Family.","free",""],
-  ["10:00 PM","10 min","Night B","","life","night"]]},
+  ["10:00 PM","10 min","Night B","","life","night"],,
+  ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-26", id:"sat", chip:"Sat", title:"Build day · LeetCode #2 + Math", note:"Morning: LeetCode + math. Afternoon: build piece #1. Ship it.", items:[
   ["8:30 AM","40 min","Lift: YMCA","Pull-ups · Lat pulldown · Row · Dips · Hamstrings.","lift","sat"],
   ["10:00 AM","","Shower + eat","","life",""],
+  ["10:25 AM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["10:30 AM","60 min","LeetCode: Contains Duplicate","Same 5 steps. Same tool as Two Sum (hash set). Also type Two Sum cold first, 5 min.","study",""],
   ["11:35 AM","20 min","Math warm-up","Next Khan lesson.","study",""],
+  ["1:55 PM","alarm","Alarm: build in 5","Phone alarm. iPad out for the design steps first.","life",""],
   ["2:00 PM","90 min","Build piece #1: predict(x)","Design first on the iPad (problem, inputs, outputs, what can break). Then predict(x) = b + w·x in Python, a README and one test. Push to GitHub.","study",""],
   ["Evening","","Free","","free",""],
-  ["10:00 PM","10 min","Night B","","life","night"]]},
+  ["10:00 PM","10 min","Night B","","life","night"],,
+  ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-27", id:"sun", chip:"Sun", title:"AI security lab · Cold eval · Check-in", note:"Last Sunday of the month: first monthly cold evaluation. No notes, no AI.", items:[
+  ["7:55 AM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["8:00 AM","60 min","AI security lab","Next S lab: the bigger hands-on session of the week.","study",""],
   ["9:05 AM","20 min","AWS review","Quiz yourself on this week's lectures.","study",""],
   ["9:30 AM","45 min","Monthly cold evaluation","1 LeetCode problem cold · explain one AI concept by hand · one AI security task · one small debug. Graded ✅/🟡/❌.","study",""],
   ["10:20 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Did this week move me toward the job descriptions? Did build piece #1 ship? Set the trip-week plan.","study",""],
   ["10:45 AM","22 min","Flow session","Hips · Feet · Single-leg control.","lift","sun"],
   ["Rest of day","","Free · recover","","free",""],
-  ["10:00 PM","5 min","Night A","Trip week next. Bank the reps.","life","night"]]}
+  ["10:00 PM","5 min","Night A","Trip week next. Bank the reps.","life","night"],
+  ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
 ];
 const PL_TAG = {lift:"Lift", cardio:"Cardio", study:"Study", life:"", free:""};
 let planSel = null;
