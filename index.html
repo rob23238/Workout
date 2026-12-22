@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-22-depth.2";
+const APP_VERSION = "2026-12-22-back.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -722,6 +722,15 @@ const HLR_GUIDE = ["Hanging leg raises: how to feel your abs", `
 <li><b>3 sec down</b> and stop before your low back arches.</li></ol>
 <p>Lost the curl? Bend your knees more. 6 bent-knee reps with a real curl beat 12 straight-leg swings.</p>`];
 const HLR = (tag) => ["Hanging leg raise, hip curl","2 × 6–8 · 1-sec squeeze, 3 sec down","Tuck your tailbone first, knees slightly bent, then curl your hips up toward the bar. The last few inches are the ab work. Feel your hip flexors instead? Bend your knees more. Open the guide above",MINE,S("hanging leg raise posterior pelvic tilt form"),tag];
+const BACK_GUIDE = ["Back: how to do it right", `
+<div class="big">Width comes from pulling down. Thickness comes from pulling back. You need both.</div>
+<ol>
+<li><b>Shoulders down first.</b> The pool move, before your elbows bend.</li>
+<li><b>Elbows do the work.</b> Hands are hooks. Pulldowns: elbow to your back pocket. Rows: elbow past your ribs.</li>
+<li><b>Full stretch every rep.</b> Let your lat go long at the top or front, without rounding your low back.</li>
+<li><b>Squeeze 1–2 sec, then 3 sec back.</b> That's how 50 lb feels like a lot more.</li></ol>
+<p><b>How to beat the 50 lb limit:</b> one arm at a time first, then slower lowering, then more reps up to 15, then a 2-sec pause. When all of that is easy, do your one-arm sets with 2 more sec of squeeze.</p>
+<div class="bad"><b>Feel it in your biceps or neck?</b> Drop 10 lb, loosen your grip a little and start again from shoulders down.</div>`];
 const DAYS = [
  {id:"mon", chip:"Mon", kicker:"Monday · StairMaster", title:"Mobility", time:"StairMaster", stair:["30-min max burn","base day 1 of 4"], night:"Night stretch",
   blocks:[
@@ -745,11 +754,11 @@ const DAYS = [
    {h:"Pull-Ups", m:"8 min", guide:true, note:"Pull-up day 1 of 2. 4 × 8 is owned, so the plateau breaker starts: one more rep per set, then slow negatives.", rows:[
     ["Bodyweight pull-ups","4 × 9 perfect · build to 4 × 10","Dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Rep 9 not clean? Stop at 8. After the last set only: 2 negatives, 5 sec down each",LW,S("strict pull up form"),"B1"],
     ["Between sets: bench shoulder opener, press + lift","3 rounds: press 5 sec, lift 5 sec","Kneel, elbows on the bench, hands together, chest sinks toward the floor. Drive your elbows into the bench 5 sec, then try to lift them off 5 sec. Ribs tucked. This opens the handstand line","",S("bench thoracic extension lat stretch elbows on bench"),"B2"]]},
-   {h:"Shoulders", m:"8 min", note:"Superset S, 3 rounds, rest 60 sec. The seated press is out. Cables keep the muscle working from bottom to top, so go light, go slow and stop 1–2 reps before your form breaks.", rows:[
+   {h:"Back + Shoulders", m:"9 min", info:BACK_GUIDE, note:"Superset S, 3 rounds, rest 30 sec. Back, shoulders and rear delts take turns, so short rest is fine. Light on the raises, heavy on the pulldown.", rows:[
     ["Crossed cable lateral raise (both arms)","3 × 12–15 @ 10–15 lb each side","Both pulleys at the bottom. Left hand grabs the right cable, right hand grabs the left. Raise out and slightly forward to shoulder height, lead with your elbows, 3 sec down. Last set: drop the weight in half and go 10 more with no rest. Shrugging? Too heavy",HAM,S("crossover cable lateral raise both arms form"),"S1"],
-    ["Cable Y-raise (both arms)","3 × 10–12 @ 5–10 lb each side","Same crossed cables. Thumbs up, raise into a Y overhead, shoulder blades down, ribs down. Shoulders plus the lower traps that pull you out of the slouch","",S("cable Y raise lower trap shoulders form"),"S2"],
+    ["Half-kneeling one-arm cable pulldown","3 × 10–12 each arm @ 40–50 lb","High pulley, knee down on the working side, glute squeezed. Reach up long, shoulder down, then drive your elbow to your back pocket. Squeeze 1 sec, 3 sec up. Right arm first",HAM,S("half kneeling single arm cable lat pulldown"),"S2"],
     ["Cable face pull","3 × 15 @ 30–40 lb (rope)","Rope at forehead height. Elbows high, thumbs back, 2-sec squeeze, chin slides straight back",HAM,S("cable face pull form"),"S3"]]},
-   {h:"Core", m:"4 min", info:HLR_GUIDE, note:"Superset D, 2 rounds, rest 45 sec.", rows:[
+   {h:"Core", m:"3 min", info:HLR_GUIDE, note:"Superset D, 2 rounds, rest 30 sec.", rows:[
     HLR("D1"),
     ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Hips turn first, then ribs, then arms. 1 sec across, 3 sec back. Let the back foot spin: never twist on a planted foot",AC,S("cable woodchop high to low form"),"D2"]]},
    {h:"Cool-Down", m:"1 min", rows:[
@@ -781,7 +790,7 @@ const DAYS = [
    {h:"Cool-Down", m:"2 min", rows:[
     ["Half split, both legs","45 sec each side","Back knee down, front leg straight, flat back. Rock in and out, then hold",FMF,S("half split hamstring stretch rocking")]]}
   ]},
- {id:"thu", chip:"Thu", kicker:"Thursday · Optional · Home", title:"Upper", time:"42 min", stair:["40-min climb","base day 3 of 4"], night:"Night stretch + 100 push-ups",
+ {id:"thu", chip:"Thu", kicker:"Thursday · Optional · Home", title:"Upper", time:"44 min", stair:["40-min climb","base day 3 of 4"], night:"Night stretch + 100 push-ups",
   blocks:[
    {h:"Set Up", m:"1 min", note:"The bonus day. StairMaster is the must-do; this is your hard shoulder session if you feel good. All home gear: bench, dumbbells, cables, wall. No legs, so you're fresh for Friday.", rows:[]},
    {h:"Warm-Up", m:"4 min", rows:[
@@ -794,8 +803,9 @@ const DAYS = [
     ["Deficit pike push-ups, feet on the bench","4 × 5–8 · 3 sec down, 1-sec pause","Hands on two dumbbells laid flat or two plates that won't roll, so your head goes below your hands. Hips high, elbows back about 45°, press up hard. Can't get 5? Take the deficit out, then finish on the floor",LW,S("deficit pike push up feet elevated form"),"A1"],
     ["Straight-arm cable pulldown","4 × 12–15 @ 40–50 lb · squeeze 1 sec","High pulley, arms long, hinge slightly. Pull to your thighs with only your lats, 3 sec up. Width without your biceps stealing it",HAM,S("straight arm cable pulldown lats form"),"A2"],
     ["Between sets: floor chest opener, press + lift","1 round each side","Face down, one arm straight out to the side, palm down. Roll your body away from that arm until your chest opens, press the palm into the floor 5 sec, then try to lift it 5 sec. Pinch in the front of the shoulder? Slide the arm a little lower","",S("prone pec stretch roll over floor chest opener"),"A3"]]},
-   {h:"One-Arm Press", m:"6 min", note:"3 sets, rest 30 sec. Right and left work alone, so the right side can't hide.", rows:[
-    ["Half-kneeling one-arm cable press","3 × 8–10 each arm @ 30–45 lb","Pulley low behind you, the knee on the working side is down, that glute squeezed, ribs down. Press up and slightly in, 3 sec down, 1-sec stop at your ear. No leaning back. Rest 30 sec",AC,S("half kneeling single arm cable shoulder press")]]},
+   {h:"Back + Press", m:"8 min", info:BACK_GUIDE, note:"Superset B, 3 rounds, rest 30 sec. Pull, then push.", rows:[
+    ["Bent-over cable row, both handles","3 × 12–15 @ up to 50 lb each side","Both pulleys low, a handle in each hand. Hips back, flat back, soft knees. Drive your elbows past your ribs, squeeze your shoulder blades 2 sec, 3 sec down",HAM,S("standing bent over cable row two handles low pulley"),"B1"],
+    ["Half-kneeling one-arm cable press","3 × 8–10 each arm @ 30–45 lb","Pulley low behind you, the knee on the working side is down, that glute squeezed, ribs down. Press up and slightly in, 3 sec down. No leaning back",AC,S("half kneeling single arm cable shoulder press"),"B2"]]},
    {h:"Drop Sets", m:"8 min", note:"Superset C, 3 rounds, rest 35 sec. This is the part you'll feel tomorrow. Light weight, strict form, no swinging.", rows:[
     ["Lateral raise drop set","3 × (10 @ 25 lb, 10 @ 15 lb, 10 @ 10 lb), no rest between drops","Line up three pairs. Lead with your elbows, stop at shoulder height. Form breaks? Drop early, that still counts",HAM,S("dumbbell lateral raise drop set"),"C1"],
     ["Crossed cable reverse fly (both arms)","3 × 12–15 @ 5–10 lb each side","Pulleys at shoulder height, grab the opposite cables, arms long. Open wide, squeeze your shoulder blades 2 sec, 3 sec back. Rear delts pull your shoulders out of the slouch",HAM,S("cable reverse fly crossover rear delt form"),"C2"],
@@ -845,7 +855,7 @@ const DAYS = [
     ["Bench press","200 × 10, 215 × 8, 235 × 6, 245 × 5, then 275 × 3","Top set is 3 perfect reps, never 5. Feet planted, shoulder blades pinched, 2 sec down to your lower chest, drive up fast. Stoppers, safety arms or a spotter every set",HAM,S("barbell bench press form"),"A1"],
     ["Bodyweight pull-ups","4 × 6 · stop 2 short of failure","Pull-up day 2 of 2. Easy, perfect, chest to the bar. These are practice reps, so your bench stays strong",LW,S("strict pull up form"),"A2"],
     ["Between sets: hands-and-knees rotation, hand behind head","4 each side · 2-sec hold open","Sit your hips back toward your heels so your low back stays out of it. Elbow to the floor, then open to the ceiling as far as you can and hold it there. Skip it before the 275","",S("quadruped thoracic rotation hand behind head hips back"),"A3"]]},
-   {h:"Back", m:"10 min", note:"Superset B, 3 rounds, rest 75 sec. Pull with your elbows, not your hands.", rows:[
+   {h:"Back", m:"10 min", info:BACK_GUIDE, note:"Superset B, 3 rounds, rest 75 sec. Pull with your elbows, not your hands.", rows:[
     ["Lat pulldown","3 × 8–10 · start around 140–160 lb","A little wider than your shoulders. Shoulders DOWN first, elbows to your back pockets, 1-sec squeeze, 3 sec up to a full stretch. Rest 75 sec",HAM,S("lat pulldown form lats"),"B1"],
     ["Seated cable row","3 × 10 · start around 120–140 lb","Pull to your belly button, squeeze your shoulder blades 1 sec, 3 sec forward. Rest 75 sec",HAM,S("seated cable row form"),"B2"],
     ["Between sets: prone around the world, light plates","5 slow reps @ 2.5 lb each hand","Hands off the floor the whole way from your low back to overhead. The plates make it hard again","",S("prone around the world shoulder mobility"),"B3"]]},
@@ -1699,7 +1709,7 @@ const PLAN = [
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-24", id:"thu", chip:"Thu", title:"Christmas Eve · Stairs + AI (floor day)", note:"Floor day: 15 minutes minimum, 30 if you can. Then enjoy the night.", items:[
   ["Morning","40 min","StairMaster","40-min climb.","cardio","stair"],
-  ["Optional","42 min","Upper","","lift","thu"],
+  ["Optional","44 min","Upper","","lift","thu"],
   ["Afternoon","15-30 min","AI from the Ground Up","Next A lesson after A3. Floor = redraw the neuron + one gradient step from memory.","study",""],
   ["Evening","","Christmas Eve","Family. Phone down.","free",""],
   ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"],,
