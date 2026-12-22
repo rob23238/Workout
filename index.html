@@ -232,7 +232,7 @@ section.block{margin-top:30px}
 .dock .l1{display:flex;justify-content:space-between;gap:10px;font-size:12.5px;font-weight:600;letter-spacing:0;text-transform:none;opacity:.75}
 .dock .l2{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .dock .main{font:700 30px var(--display);font-variant-numeric:tabular-nums;letter-spacing:-.03em;line-height:1}
-.dock .main.rest{color:#FFB37A}.dock .main.over{color:#FF7A6B}
+.dock .main.rest{color:#8FB4FF}.dock .main.over{color:#FF7A6B}
 .dock .ctl{display:flex;gap:6px}
 .dock button{border:0;background:rgba(255,255,255,.14);color:inherit;border-radius:999px;padding:9px 14px;font:600 14px var(--body);cursor:pointer}
 .dock button[data-act="stop"]{background:#fff;color:#1C2B33}
@@ -536,7 +536,7 @@ section.block:first-of-type::before{top:54px}
 .pl-day[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
 .pl-day[aria-pressed="true"] i{color:var(--accent-ink);opacity:.85}
 .pl-day.today:not([aria-pressed="true"]){border-color:var(--accent)}
-.pl-note{margin:4px 0 14px;padding:16px 16px 15px;border-radius:16px;border:1.5px solid #ffc850;background:linear-gradient(135deg,rgba(255,200,80,.22),rgba(255,90,60,.16));box-shadow:0 0 0 1px rgba(255,200,80,.15),0 6px 22px rgba(255,170,60,.22)}.pl-note b{display:block;font-size:10px;letter-spacing:.18em;color:#ffc850;margin-bottom:6px}.pl-note strong{display:block;font-size:26px;font-weight:900;letter-spacing:.02em;line-height:1.05;margin-bottom:6px}.pl-note span{display:block;font-size:15px;font-weight:700;line-height:1.35;opacity:.95}
+.pl-note{margin:4px 0 14px;padding:16px 16px 15px;border-radius:16px;border:1.5px solid var(--accent);background:linear-gradient(135deg,var(--accent-soft),var(--warm-soft));box-shadow:0 6px 22px rgba(20,90,220,.16)}.pl-note b{display:block;font-size:10px;letter-spacing:.18em;color:var(--accent);margin-bottom:6px}.pl-note strong{display:block;font-size:26px;font-weight:900;letter-spacing:.02em;line-height:1.05;margin-bottom:6px}.pl-note span{display:block;font-size:15px;font-weight:700;line-height:1.35;opacity:.95}
 .pl-goals{margin:0 0 14px;padding:14px 14px 6px;border-radius:16px;background:var(--surface);border:1px solid var(--line)}
 .pl-goals-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}.pl-goals-h b{font-size:10.5px;letter-spacing:.18em;color:var(--accent)}.pl-goals-h span{font:700 14px var(--display);color:var(--ink)}
 .pl-goal{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;padding:9px 0;border-top:1px solid var(--line);cursor:pointer}
@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-22-plain.2";
+const APP_VERSION = "2026-12-22-plain.3";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1297,13 +1297,19 @@ async function startWithAlarms(){
   renderStair();
   setTimeout(()=>{ location.href="shortcuts://run-shortcut?name="+encodeURIComponent(stairShortcut)+"&input=text&text="+encodeURIComponent(lines.join("\n")); },200);
 }
+const STAIR_WARM = [
+ ["Wall angels","1 × 8 slow","Head, ribs and low back on the wall, tailbone tucked. Slide your arms up and down. This is how tall you stand on the stairs","",S("wall angels low back flat posture")],
+ ["Half-kneeling hip flexor stretch, arm up","20 sec each side","Tuck your tailbone, squeeze the back glute, then shift forward a little",FMF,YT("JTvF34XZ-Cc")],
+ ["Knee drive + calf raise","1 × 10 each leg","Stand tall, drive one knee up as you rise onto the other toes, pause 1 sec, lower slow. Glutes, calves and ankles ready to climb","",S("standing knee drive calf raise warm up")]];
 function renderStair(){
+  const sw = docOf("stairwarm"), swDay = ymd(new Date()); if(sw.day!==swDay){ sw.day=swDay; sw.checks={}; }
   const def = PLAN_BY_DAY[todayId()] || "p40";
   if(!tState.plan) tState.plan = def;
   const lc = levelChanges(tState.plan);
   let h = `<div class="dayhead"><div class="kicker">StairMaster</div><h2>${esc(PLANS[tState.plan].h)}</h2><p>${esc(PLANS[tState.plan].desc)}</p><p style="margin-top:6px">Hands off the rails the whole time; if you grab them, drop one level for the rest of that interval.</p>
   <div class="seg">${Object.entries(PLANS).map(([k,p])=>`<button type="button" data-p="${k}" aria-pressed="${tState.plan===k}">${p.b||p.h.split(" ")[0]}</button>`).join("")}</div></div>
-  <div class="timer"><div class="kicker" style="font:600 14px var(--body);color:var(--muted)">${esc(PLANS[tState.plan].h)} · ${esc(PLANS[tState.plan].when)}</div><div class="big" id="tbig">Level ${PLANS[tState.plan].segs[0][1]}</div><div class="clock" id="tclock"></div><div class="next" id="tnext"></div>
+  <section class="block"><h3>Warm-Up <small>3 min</small></h3><div class="list">${STAIR_WARM.map(r=>rowHTML("stairwarm","s-"+slug(r[0]),r,sw,false)).join("")}</div></section>
+  <div class="timer" style="margin-top:22px"><div class="kicker" style="font:600 14px var(--body);color:var(--muted)">${esc(PLANS[tState.plan].h)} · ${esc(PLANS[tState.plan].when)}</div><div class="big" id="tbig">Level ${PLANS[tState.plan].segs[0][1]}</div><div class="clock" id="tclock"></div><div class="next" id="tnext"></div>
   <div class="ctl"><button class="btn" id="tgo" type="button">Start</button><button class="btn ghost" id="treset" type="button">Reset</button></div>
   <p class="restwhy" style="margin:8px 0 0">The tone plays at each level change while this app is open.</p></div>${NOSE_CARDIO}
   <section class="block"><h3>Plan</h3><div class="stairs">` + (()=>{let t=0;return PLANS[tState.plan].segs.map(s=>{const a=t;t+=s[0];return `<div class="lvl"><span class="min">min ${a}–${t}</span><span class="lv">${dot(s[1])} ${s[0]} min</span></div>`}).join("")})() + `</div></section>
@@ -1312,7 +1318,7 @@ function renderStair(){
   app.querySelectorAll("[data-p]").forEach(b=>b.addEventListener("click",()=>{ resetTimer(); tState.plan=b.dataset.p; saveStair(); renderStair(); }));
   document.getElementById("tgo").addEventListener("click",()=>{ if(tState.running) stopTimer(); else startTimer(); });
   document.getElementById("treset").addEventListener("click",resetTimer);
-  syncTimerBtns(); clearTimeout(tState.raf); tick();
+  wire("stairwarm",0); syncTimerBtns(); clearTimeout(tState.raf); tick();
 }
 
 /* ---------- Workout timer dock: total time, current block, rest ---------- */
