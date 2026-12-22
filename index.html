@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-22-back.1";
+const APP_VERSION = "2026-12-22-postures.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -722,6 +722,10 @@ const HLR_GUIDE = ["Hanging leg raises: how to feel your abs", `
 <li><b>3 sec down</b> and stop before your low back arches.</li></ol>
 <p>Lost the curl? Bend your knees more. 6 bent-knee reps with a real curl beat 12 straight-leg swings.</p>`];
 const HLR = (tag) => ["Hanging leg raise, hip curl","2 × 6–8 · 1-sec squeeze, 3 sec down","Tuck your tailbone first, knees slightly bent, then curl your hips up toward the bar. The last few inches are the ab work. Feel your hip flexors instead? Bend your knees more. Open the guide above",MINE,S("hanging leg raise posterior pelvic tilt form"),tag];
+const POSTURE_GUIDE = ["7 Postures", `
+<p>Based on Kadour Ziani's 7 Postures: same order, 10 seconds, 3 times each. These are adjusted versions that skip the deep knee bend, so they won't look exactly like his. Want to see the originals? <a class="vid" href="https://www.youtube.com/watch?v=6k9DhHKbsq4" target="_blank" rel="noopener">Watch him demo them ↗</a></p>
+<p>Stay relaxed, breathe through your nose, and build it from the big toe up.</p>
+<div class="bad"><b>Knees never go past about 90° under your weight.</b> Feel it in the foot, ankle, hip or spine. Anything in the knee means come out.</div>`];
 const BACK_GUIDE = ["Back: how to do it right", `
 <div class="big">Width comes from pulling down. Thickness comes from pulling back. You need both.</div>
 <ol>
@@ -869,9 +873,17 @@ const DAYS = [
    {h:"Cool-Down", m:"1 min", rows:[
     ["Dead hang, ribs tucked","1 × 45 sec","Arms straight, breathe into your lats and let them stretch. Knees slightly forward so your back doesn't arch","",S("dead hang lat stretch ribs down")]]}
   ]},
- {id:"sun", chip:"Sun", kicker:"Sunday · Home", title:"Mobility", time:"34 min", stair:["35-min climb","bonus 5th day, easy level 6–7"], night:"Night A · 5 min",
+ {id:"sun", chip:"Sun", kicker:"Sunday · Home", title:"Mobility", time:"40 min", stair:["35-min climb","bonus 5th day, easy level 6–7"], night:"Night A · 5 min",
   blocks:[
    {h:"Set Up", m:"1 min", note:"Barefoot, mat, bench, a 6-inch step. Weaker side first. Every other Sunday do the biweekly test first (Night tab).", rows:[]},
+   {rest:5, h:"7 Postures", m:"6 min", info:POSTURE_GUIDE, rows:[
+    ["Cat","3 × 10 sec each side","Sit on the edge of the bed or bench. Pull one thigh to your chest, holding behind the thigh. Chin tucked, back rounded, big toe and ankle pulled back","7 Postures",S("Kadour Ziani 7 postures cat")],
+    ["Cow","3 × 10 sec","Kneel with the tops of your feet down and sit back on a tall stack of pillows, not on your heels. Chest tall, feel the front of your ankles","7 Postures",S("Kadour Ziani 7 postures cow")],
+    ["Frog","3 × 10 sec","Knees wide on a pad, shins parallel, hips back only until your knees are at 90°. Low back flat","7 Postures",S("Kadour Ziani 7 postures frog")],
+    ["Camel","3 × 10 sec","Stand on your knees, toes tucked, hands on your hips. Tuck your tailbone, squeeze your glutes, lift your chest up. Open the front of your hips, don't dump into your low back","7 Postures",S("Kadour Ziani 7 postures camel")],
+    ["Grasshopper","3 × 10 sec each foot","Hold a wall, stand on one foot, soft knee. Rise up and push through your big toe, heel as high as it goes. Don't roll to the little toes","7 Postures",S("Kadour Ziani 7 postures grasshopper")],
+    ["Pigeon","3 × 10 sec each side","Shin across the bed, other foot on the floor, front foot flexed. Lean over it with a flat back","7 Postures",S("Kadour Ziani 7 postures pigeon")],
+    ["Gorilla","3 × 10 sec","Wide stance, hold a door frame, heels down, chest tall. Sit back to your depth line and stay there. Spread the floor with your feet","7 Postures",S("Kadour Ziani 7 postures gorilla")]]},
    {rest:30, h:"Hips", m:"5 min", rows:[
     ["Quadruped hip CARs","2 × 4 slow circles each way","Biggest circle you can with your back and pelvis still. Oils the joint first",FMF,YT("rqLtUosOs0U")],
     ["90/90 back-leg press + lift","30-sec hold, then 2 × (10 sec press, 10 sec lift) each side","Back leg at 90°. Press the shin and foot into the floor, then try to lift the foot while the knee stays down. It may barely move. That's the work",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg&t=29s"]]},
@@ -888,7 +900,7 @@ const DAYS = [
     ["Rotation with inner-thigh stretch","2 × 6 each side","One leg straight out to the side, hand behind your head, rotate open and hold 2 sec. Rotation and middle split in one",FMF,"https://www.youtube.com/watch?v=mnw_C0cWaIw&t=5s"],
     ["Slow boxer's turn, no weight","2 × 10 each side","Boxing stance, arms crossed on your chest. Pivot the back foot, hip turns, then ribs, then shoulders. Stop and hold 1 sec. Teach the order before you add speed. Let the back foot spin: never twist on a planted foot","",S("boxing hip rotation drill pivot back foot")]]},
    {rest:30, h:"Feet + Balance", m:"8 min", rows:[
-    ["Big-toe kneel + toe yoga","45 sec kneel, then 10 toe-yoga reps","Toes tucked, sit back toward your heels. Then lift only the big toe, then only the other four",GOATA,S("kneeling toe stretch big toe extension")],
+    ["Big-toe kneel + toe yoga","45 sec kneel, then 10 toe-yoga reps","Toes tucked, sit back on a tall stack of pillows, not your heels. Then lift only the big toe, then only the other four",GOATA,S("kneeling toe stretch big toe extension")],
     ["Short-foot holds","5 × 5 sec each foot","Pull the ball of your foot toward your heel to lift the arch. Toes long, no clawing",GOATA,S("short foot exercise")],
     ["Single-leg balance, tripod foot","2 × 30 sec each leg","Heel, big-toe ball, little-toe ball. Easy? Turn your head side to side, then close your eyes",GOATA,S("single leg balance tripod foot")],
     ["Step-down, 3 sec down","2 × 6 each leg","Knee over your second toe, hips level, heel taps lightly",AD,S("step down exercise knee control")]]}
@@ -1408,8 +1420,16 @@ document.addEventListener("visibilitychange",()=>{ if(!document.hidden && tState
 
 /* ---------- Calisthenics: skill ladders. Check off a step when you hit its target. ---------- */
 const SKILLS = [
- {id:"pos", name:"The 8 positions", why:"", on:[], steps:[
-  ["Big toe","Toes tucked, sit back on your heels 60 sec, hands off"],
+ {id:"post", name:"7 Postures", why:"", on:["Sun: all seven"], steps:[
+  ["Cat","60 sec each side, relaxed"],
+  ["Cow","60 sec on the pillows, feet flat behind you, no ankle pain"],
+  ["Frog","60 sec, hips level with your knees"],
+  ["Camel","60 sec, glutes on, no low-back pinch"],
+  ["Grasshopper","30 sec on one big toe, each foot, no wall"],
+  ["Pigeon","60 sec each side, shin flat and square on the bed"],
+  ["Gorilla","60 sec at your depth line, no hands"]]},
+ {id:"pos", name:"Flexibility goals", why:"", on:[], steps:[
+  ["Big toe","Toes tucked, sit back on a pillow stack 60 sec, hands off"],
   ["Ankle","Knee touches the wall, big toe 12 cm (about 5 in) away, heel down, both sides"],
   ["Hip turned in","90/90: lift the back foot, knee stays down, hold 5 sec"],
   ["Hip turned out","90/90: lift the front ankle, no leaning, hold 5 sec. Then fire log sits square"],
@@ -1738,7 +1758,7 @@ const PLAN = [
   ["9:05 AM","20 min","AWS review","Quiz yourself on this week's lectures.","study",""],
   ["9:30 AM","45 min","Monthly cold evaluation","1 LeetCode problem cold · explain one AI concept by hand · one AI security task · one small debug. Graded ✅/🟡/❌.","study",""],
   ["10:20 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Did this week move me toward the job descriptions? Did build piece #1 ship? Set the trip-week plan.","study",""],
-  ["10:45 AM","34 min","Mobility","","lift","sun"],
+  ["10:45 AM","40 min","Mobility","","lift","sun"],
   ["Rest of day","","Free · recover","","free",""],
   ["10:00 PM","5 min","Night A","Trip week next. Bank the reps.","life","night"],
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
