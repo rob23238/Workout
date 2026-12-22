@@ -618,7 +618,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-22-base.1";
+const APP_VERSION = "2026-12-22-base.2";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -663,14 +663,15 @@ const PULL_GUIDE = `
 const SS = "Superset: do the 1 then the 2 back to back, rest, repeat for all rounds.";
 const YT = id => "https://www.youtube.com/watch?v=" + id;
 /* Ladders: one step per session. Move up only when every rep was clean. They open from the block they belong to. */
-const BENCH_GUIDE = ["Road to 315: the bench ladder", `
-<div class="big">One step per Saturday. Every rep clean? Take the next step. If not, repeat it.</div>
-<p>Built from your 275 × 4 on the Smith (about a 300 max). A free bar has to be balanced, so it can feel heavier than the Smith. That's why step 1 starts light. If the YMCA bar moves fast, skip to step 2.</p>
+const BENCH_GUIDE = ["Road to 315: your pyramid, one top set at a time", `
+<div class="big">Same pyramid every Saturday. Only the top set changes.</div>
+<p><b>Sets 1–4:</b> 200 × 10, 215 × 8, 235 × 6, 245 × 5. <b>Set 5</b> is the ladder. You hit 275 × 4 easy on Nov 27, so step 1 is one more rep.</p>
 <ol>
-<li><b>4 × 5 @ 225</b></li><li><b>4 × 5 @ 235</b></li><li><b>5 × 3 @ 250</b></li><li><b>3 × 5 @ 205</b> · easy week, let your body catch up</li>
-<li><b>4 × 4 @ 250</b></li><li><b>5 × 3 @ 260</b></li><li><b>4 × 2 @ 275</b></li><li><b>3 × 3 @ 225</b> · easy week</li>
-<li><b>Test day:</b> 225 × 3, 275 × 1, 295 × 1, then 305–315. Spotter only.</li></ol>
-<div class="bad"><b>Free bar rule:</b> use a spotter or the safety arms, every heavy set. No spotter and no arms? Bench on a Smith machine that day.</div>`];
+<li><b>275 × 5</b></li><li><b>285 × 3</b></li><li><b>290 × 3</b></li><li><b>Easy week:</b> stop at 245 × 5</li>
+<li><b>295 × 2</b></li><li><b>300 × 2</b></li><li><b>Easy week:</b> stop at 235 × 6</li>
+<li><b>Test:</b> 245 × 2, 275 × 1, 295 × 1, then <b>315</b>. Spotter only.</li></ol>
+<p>Clean top set = next step. Missed it or had to grind? Same top set next week.</p>
+<div class="bad"><b>These are your Smith numbers.</b> On a free bar you also have to balance it, so let set 4 decide: if 245 × 5 is fast, take the 275. If it's slow, do 255 × 3. Spotter or safety arms either way.</div>`];
 const SQUAT_GUIDE = ["The squat ladder: exact sets and reps", `
 <div class="big">Same idea as a football off-season: 5s build it, 4s and 3s make it strong, then an easy week.</div>
 <p>Weights come from your squat max of about 315. One step per leg day A.</p>
@@ -777,8 +778,8 @@ const DAYS = [
     ["Dead bug, low back glued down","1 × 6 each side","Flatten your back into the floor before anything moves. Long breath out as you reach",FMF,YT("usyHTY9uNw0")]]},
    {h:"Shoulders · V-Taper", m:"12 min", info:HSPU_GUIDE, note:"Superset A, 3 rounds, rest 60 sec.", rows:[
     ["Pike push-ups, feet on the bench","3 × 6–8 · 3 sec down","Hips high over your hands, head goes in front of your hands to make a triangle, press back up. The press you'll actually feel. Rest 60 sec",LW,S("feet elevated pike push up form"),"A1"],
-    ["Dumbbell lateral raise","3 × 12–15 @ 15–20 lb","Lead with your elbows, stop at shoulder height, 3 sec down. On the last set, finish with 8 small half reps at the bottom",HAM,S("dumbbell lateral raise form side delts"),"A2"],
-    ["Straight-arm cable pulldown","3 × 12–15 · squeeze 1 sec","High pulley, arms long, hinge slightly. Pull the bar or rope to your thighs using only your lats, 3 sec up. Lat width without your biceps stealing it",HAM,S("straight arm cable pulldown lats form"),"A3"]]},
+    ["Dumbbell lateral raise","3 × 12–15 @ 20–30 lb","Lead with your elbows, stop at shoulder height, 3 sec down. On the last set, finish with 8 small half reps at the bottom",HAM,S("dumbbell lateral raise form side delts"),"A2"],
+    ["Straight-arm cable pulldown","3 × 12–15 @ 40–50 lb · squeeze 1 sec","High pulley, arms long, hinge slightly. Pull the bar or rope to your thighs using only your lats, 3 sec up. Lat width without your biceps stealing it",HAM,S("straight arm cable pulldown lats form"),"A3"]]},
    {h:"One-Arm Press", m:"6 min", note:"2 rounds, rest 45 sec. Right and left work alone, so the right side can't hide.", rows:[
     ["Half-kneeling one-arm cable press","2 × 10 each arm @ 25–40 lb","Pulley low behind you. The knee on the working side is down, that glute squeezed, ribs down. Press up and slightly in, 3 sec down. No leaning back. Rest 45 sec",AC,S("half kneeling single arm cable shoulder press")]]},
    {h:"Abs", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec.", rows:[
@@ -799,8 +800,8 @@ const DAYS = [
     ["Pause squat jump","3 × 3 · bodyweight","Sit into a half squat, hold 2 sec, then explode. No dip, no bounce. All leg drive. Rest 60 sec",AD,S("pause squat jump concentric")]]},
    {h:"Skill · Handstand", m:"3 min", rows:[
     ["Wall handstand hold, chest to wall","2 × 45 sec","You own 45. Both clean? Next week, peel one foot off the wall for the last 10 sec. Rest 45 sec",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"]]},
-   {h:"Strength · Zercher Squat", m:"12 min", note:"Superset A, 3 rounds, rest 2 min. Warm up: 95 × 5, 135 × 3.", rows:[
-    ["Smith Zercher squat","3 × 6 @ 155","Bar in the crook of your elbows, fists up, elbows tight. Chest tall, sit down between your heels, 3 sec down. You should finish with 2 reps left. All 3 × 6 clean? Add 10 lb. Trains the strength to pick up a person",HAM,S("smith machine zercher squat form"),"A1"],
+   {h:"Strength · Zercher Squat", m:"12 min", note:"Superset A, 3 rounds, rest 2 min. Warm up: 135 × 5, 165 × 3.", rows:[
+    ["Smith Zercher squat","3 × 6 @ 200","Bar in the crook of your elbows, fists up, elbows tight. Chest tall, sit down between your heels, 3 sec down. Finish each set with 1–2 reps left. All 3 × 6 clean? 210 next time. Trains the strength to pick up a person",HAM,S("smith machine zercher squat form"),"A1"],
     ["Between sets: 90/90 front-leg press + lift","2 rounds each side: press 5 sec, lift 5 sec","External rotation strength. Sit in 90/90, lean over the front shin. Drive the shin down 5 sec, then try to lift the front ankle 5 sec without leaning away. Hands-off is the goal",FMF,YT("JykbSjWBLbY"),"A2"]]},
    {h:"Pistols + Split Squats", m:"9 min", note:"Superset B, 3 rounds, rest 60 sec. Weaker leg first.", rows:[
     ["Pistol squat to the bench","3 × 5 each leg · bodyweight","3 sec down, touch, don't plop, stand on that one leg. All 15 smooth each leg? Next week go lower than the bench, with a small plate under your heel. Flow Motion's slow pistols start at 4:34 in the video",FMF,"https://www.youtube.com/watch?v=2qlVWNEdYqk&t=274s","B1"],
@@ -814,7 +815,7 @@ const DAYS = [
    {h:"Cool-Down", m:"2 min", rows:[
     ["Couch stretch","45 sec each side","Back shin up the wall or bench, tailbone tucked, glute squeezed. Too much? Slide the knee farther from the wall",FMF,S("couch stretch hip flexor beginner")]]}
   ]},
- {id:"sat", chip:"Sat", kicker:"Saturday · Upper B · YMCA", title:"Bench Press · Pull-Ups · V-Taper", time:"45 min", stair:["Off","no stairs today"], night:"Night stretch",
+ {id:"sat", chip:"Sat", kicker:"Saturday · Upper B · YMCA", title:"Bench Press · Pull-Ups · V-Taper", time:"47 min", stair:["Off","no stairs today"], night:"Night stretch",
   blocks:[
    {h:"Set Up First", m:"1 min", note:"Bench press is back, and it goes first. Grab a bench near a pull-up bar, and find a spotter or set the safety arms.", rows:[]},
    {h:"Warm-Up · Posture", m:"4 min", rows:[
@@ -822,8 +823,8 @@ const DAYS = [
     ["Wall slides","1 × 8","Slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
     ["Dead bug, low back glued down","1 × 6 each side","Pelvic tilt fix. Back flat before anything moves",FMF,YT("usyHTY9uNw0")],
     ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, shoulders down",LW,S("scapular pull ups form")]]},
-   {h:"Bench Press + Pull-Ups", m:"15 min", info:BENCH_GUIDE, guide:true, note:"Superset A, 4 rounds, rest 2 min. Push then pull: your back works while your chest rests. Warm up bench: 135 × 8, 185 × 4.", rows:[
-    ["Bench press (flat, free bar)","4 × 5 @ 225","Ladder step 1. Feet planted, shoulder blades pinched, 2 sec down to your lower chest, drive up fast. Spotter or safety arms every set",HAM,S("barbell bench press form"),"A1"],
+   {h:"Bench Press + Pull-Ups", m:"17 min", info:BENCH_GUIDE, guide:true, note:"Superset A, rest 2 min. Pull-ups go after bench sets 1–4, so your back works while your chest rests. The top set gets nothing after it. Warm up: 135 × 8, 185 × 4.", rows:[
+    ["Bench press (your pyramid)","200 × 10, 215 × 8, 235 × 6, 245 × 5, then 275 × 5","Last time was 275 × 4 easy, so today you go for 5. Feet planted, shoulder blades pinched, 2 sec down to your lower chest, drive up fast. Stoppers, safety arms or a spotter every set",HAM,S("barbell bench press form"),"A1"],
     ["Bodyweight pull-ups","4 × 6 · stop 2 short of failure","Pull-up day 2 of 2. Easy, perfect, chest to the bar. These are practice reps, so your bench stays strong",LW,S("strict pull up form"),"A2"]]},
    {h:"Back · V-Taper", m:"10 min", note:"Superset B, 3 rounds, rest 75 sec. Pull with your elbows, not your hands.", rows:[
     ["Lat pulldown","3 × 8–10 · start around 140–160 lb","A little wider than your shoulders. Shoulders DOWN first, elbows to your back pockets, 1-sec squeeze, 3 sec up to a full stretch. Rest 75 sec",HAM,S("lat pulldown form lats"),"B1"],
@@ -1670,7 +1671,7 @@ const PLAN = [
   ["10:00 PM","10 min","Night B","","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-26", id:"sat", chip:"Sat", title:"Build day · LeetCode #2 + Math", note:"Morning: LeetCode + math. Afternoon: build piece #1. Ship it.", items:[
-  ["8:30 AM","45 min","Lift: Upper B (YMCA)","Bench press · Pull-ups · V-Taper · Dips.","lift","sat"],
+  ["8:30 AM","47 min","Lift: Upper B (YMCA)","Bench press · Pull-ups · V-Taper · Dips.","lift","sat"],
   ["10:00 AM","","Shower + eat","","life",""],
   ["10:25 AM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["10:30 AM","60 min","LeetCode: Contains Duplicate","Same 5 steps. Same tool as Two Sum (hash set). Also type Two Sum cold first, 5 min.","study",""],
