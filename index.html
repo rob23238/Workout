@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-23-clock.1";
+const APP_VERSION = "2026-12-23-hspu.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -702,15 +702,15 @@ const JUMP_GUIDE = ["The vertical plan (goal: your 34 back)", `
 <p><b>A good landing:</b> quiet, both feet at once, same weight on each leg, knees over your second toe, hips back.</p>
 <div class="bad"><b>Stop the jumps when:</b> a landing is loud, a knee caves in, you favor one leg, or you feel pain or wobble. <b>Knee puffy the next day?</b> No jumps until it's normal.</div>`];
 const HSPU_GUIDE = ["Handstand push-up: the ladder from here", `
-<div class="big">You already hold 45 seconds. Now teach your shoulders the way down.</div>
+<div class="big">Down and back up, every rep. The pad sets how deep you go.</div>
 <ol>
-<li><b>Negatives to a tall stack, 3 × 3:</b> pillows or pads under your head. 4–5 sec down, touch soft, come down, reset.</li>
-<li><b>Same, one pad lower.</b> Take a pad out whenever all 9 are slow.</li>
-<li><b>Push-ups off the stack, 3 × 3:</b> now press back up. Short range counts.</li>
-<li><b>Take pads out</b> one at a time until your head touches the floor.</li>
-<li><b>First full one,</b> then build to 3 × 5.</li></ol>
+<li><b>Find your height:</b> stack firm pads under your head until you can press up 3 clean reps.</li>
+<li><b>Build it, 3 × 3–5:</b> 2 sec down, touch soft, press to locked arms.</li>
+<li><b>All 3 sets hit 5?</b> Take one pad out and start back at 3 reps.</li>
+<li><b>Head to the floor:</b> your first full one. Keep a thin mat down.</li>
+<li><b>Build the full ones</b> to 3 × 5.</li></ol>
 <p><b>Set-up:</b> kick up with your heels on the wall, hands about 6–8 inches from it, a little wider than your shoulders. Your head goes slightly in front of your hands, like a triangle. Elbows point back about 45°, not straight out. Ribs down, glutes tight.</p>
-<div class="bad"><b>Never drop onto your head.</b> If you can't take at least 3 seconds going down, add a pad. Neck pain or a pinch in the shoulder ends the set.</div>`];
+<div class="bad"><b>Never drop onto your head.</b> If you can't control the way down, or can't press back up, add a pad. Leave 1 rep in the tank. Neck pain or a pinch in the shoulder ends the set.</div>`];
 const HLR_GUIDE = ["Hanging leg raises: how to feel your abs", `
 <div class="big">Your legs aren't the lift. Your hips curling up is the lift.</div>
 <p>If you feel it in the front of your hips, your hip flexors are doing it. Abs only take over when your pelvis tips up, like showing the wall in front of you your belt buckle.</p>
@@ -750,7 +750,7 @@ const DAYS = [
     ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, pull your shoulders down (the pool move), hold 2 sec",LW,S("scapular pull ups form")]]},
    {h:"Handstand Push-Up", m:"6 min", info:HSPU_GUIDE, note:"Fresh shoulders first. This is also your heaviest shoulder press of the week.", rows:[
     ["Wall handstand hold","1 × 30 sec","Wakes up the line: arms locked, push the floor away, ribs down, glutes tight. Rest 45 sec",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"],
-    ["Handstand push-up negatives, to a pad stack","3 × 3 · 4–5 sec down","Heels on the wall, pillows under your head. Lower slowly until your head touches softly, come down, reset. Never drop. All 9 slow? Take one pad out next week. Rest 75 sec",LW,S("wall handstand push up negatives progression pad")]]},
+    ["Wall handstand push-up","3 × 3–5 · 2 sec down, press all the way up","Heels on the wall, a firm pad under your head. Lower under control, touch soft, press back up until your arms lock. Stay up between reps. Can't press back up? Add a pad so the rep is shorter. All 3 sets hit 5? Take one pad out next week, until it's just the floor. Rest 75 sec",LW,S("wall handstand push up form heels on wall")]]},
    {h:"Incline Bench", m:"13 min", note:"Superset A, 4 rounds: incline bench, straight into push-ups, then rest 2 min. Swimmers happen inside the rest. Warm up 135 × 8, 160 × 4.", rows:[
     ["Incline bench press","4 × 8 @ 185","175 is getting easy, so you moved up. Shoulder blades pinched and down, 2–3 sec down, press up and slightly back. If a set drops under 7, finish at 175. All 4 × 8 clean? 190 next time",HAM,S("incline barbell bench press form"),"A1"],
     ["Incline push-ups (feet on the bench)","4 × 25 · bodyweight","Body straight, chest to the floor. When all 4 sets go unbroken 2 weeks in a row, move to 4 × 30",LW,S("feet elevated push up form"),"A2"],
@@ -1533,14 +1533,14 @@ const SKILLS = [
   ["Slow negative muscle-ups 3 × 3","Jump to the top, lower in 5 sec"],
   ["First muscle-up",""],
   ["3 × 3 clean muscle-ups","No kicking"]]},
- {id:"hspu", name:"Handstand push-up", why:"Your incline push-ups are step 1: they put more weight on your shoulders. Each step tips more of your body over your hands until you're upside down.", on:["Tue: slow negatives","Thu: deep pike push-ups + wall holds"], steps:[
+ {id:"hspu", name:"Handstand push-up", why:"Your incline push-ups are step 1: they put more weight on your shoulders. Each step tips more of your body over your hands until you're upside down.", on:["Tue: wall handstand push-ups 3 × 3–5","Thu: deep pike push-ups + wall holds"], steps:[
   ["Incline push-ups 4 × 25","Your daily 100. Foundation",true],
   ["Pike push-ups 3 × 6 + wall hold 30 sec","Hips high, head in front of your hands"],
   ["Wall handstand hold 60 sec","Chest to wall, body straight"],
   ["Feet-elevated pike push-ups 3 × 5","Feet on the bench, hips over hands"],
   ["Deficit pike push-ups 3 × 3","Hands on plates, head goes below them"],
-  ["Wall handstand push-up negatives 3 × 3","Lower in 3–5 sec"],
-  ["First wall handstand push-up","Then build to 3 × 5"],
+  ["Wall handstand push-up to a pad 3 × 5","Down and back up, take pads out as you get stronger"],
+  ["First full wall handstand push-up","Head to the floor, then build to 3 × 5"],
   ["Freestanding handstand 10 sec","Kick up, hold, no wall"]]},
  {id:"oap", name:"One-arm push-up", why:"Same push-up, half the arms. You shift more weight to one side a step at a time.", on:["Push + Pull days: push-ups","Add archers once pike step 2 is done"], steps:[
   ["100 push-ups a day in 4 × 25","Volume base",true],
