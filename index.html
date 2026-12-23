@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-22-flow12.2";
+const APP_VERSION = "2026-12-23-shift.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1267,7 +1267,7 @@ function renderDay(day){
   if(rowCount) h += `<div class="progress"><div class="bar"><i id="barfill"></i></div><b id="count">0 / ${rowCount}</b></div>`;
   h += `<div class="after"><div class="pill" style="background:var(--accent-soft)"><strong style="color:var(--accent)">Morning</strong><span><a href="#morning" data-go="morning" style="color:var(--accent);font-weight:700">open</a></span></div><div class="pill"><strong>Tonight</strong><span>${night?(night==="a"?"Night A · 5 min":"Night B · 10 min"):"Rest night"}${PUSH_BY_DAY[day.id]?" + 100 push-ups":""} + breathing · <a href="#night" data-go="night" style="color:var(--warm);font-weight:700">open</a></span></div></div></div>`;
   if((plan&&PLANS[plan]) || d.am || d.cal){ const am=d.am||"", pl=plan&&PLANS[plan]; h += `<section class="block"><h3>StairMaster${pl?` <small>${esc(pl.h)}</small>`:""}</h3>${pl?`<p class="note">${esc(day.stair[1]?day.stair[1].charAt(0).toUpperCase()+day.stair[1].slice(1)+". ":"")}Plan and level timer are in the Stair tab.</p>`:""}<div class="seg"><button type="button" data-am="went" aria-pressed="${am==="went"}">Went ✓</button><button type="button" data-am="skip" aria-pressed="${am==="skip"}">Didn't go</button></div><div class="field" style="margin-top:8px"><label for="cal">Calories</label><input id="cal" inputmode="numeric" placeholder="from the machine" value="${esc(d.cal||"")}"></div></section>`; }
-  if(day.id==="thu"||day.id==="fri"){ const sw=isSwapped(); h += `<section class="block"><h3>Thursday ↔ Friday</h3><p class="note">${sw?"Swapped this week: Lower is Thursday, the optional Upper is Friday. Lower days run back to back, so take 10–20 lb off the Zerchers and skip the pause jumps if you're sore. If you do the shoulder day Friday, do 1 round of drop sets, because bench is Saturday.":"Need Friday light? Swap them. It resets by itself on Monday."}</p><button class="btn" type="button" id="swapbtn">${sw?"Put them back":"Swap Thu and Fri this week"}</button></section>`; }
+  if(!isShifted() && (day.id==="thu"||day.id==="fri")){ const sw=isSwapped(); h += `<section class="block"><h3>Thursday ↔ Friday</h3><p class="note">${sw?"Swapped this week: Lower is Thursday, the optional Upper is Friday. Lower days run back to back, so take 10–20 lb off the Zerchers and skip the pause jumps if you're sore. If you do the shoulder day Friday, do 1 round of drop sets, because bench is Saturday.":"Need Friday light? Swap them. It resets by itself on Monday."}</p><button class="btn" type="button" id="swapbtn">${sw?"Put them back":"Swap Thu and Fri this week"}</button></section>`; }
   day.blocks.forEach((b,bi)=>{
     const rpl = restPlan(b), bm = mins(b.m);
     h += `<section class="block"><h3>${esc(b.h)}${b.m?` <small>${esc(b.m)}</small>`:""}</h3>`;
@@ -1740,40 +1740,41 @@ const PLAN = [
   ["8:05 PM","25 min","Math warm-up: dividing fractions","Khan on the iPad. Flip the second fraction and multiply, and know why it works.","study",""],
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
- {date:"2026-12-22", id:"tue", chip:"Tue", title:"Upper + AI security + Python", note:"Lift right when you get home, then two blocks with a timer on each.", items:[
-  ["6:00 AM","35 min","StairMaster","35-min climb before work.","cardio","stair"],
+ {date:"2026-12-22", id:"tue", chip:"Tue", title:"Rest day + AI security + Python", note:"Lift and stairs moved to Wednesday.", items:[
+  ["","","Rest day","Stairs moved to Wednesday.","free",""],
   ["4:15 PM","~28 min","Drive home","No nap.","life",""],
-  ["5:00 PM","45 min","Upper","","lift","tue"],
+  ["","","Rest day","Upper moved to Wednesday.","free",""],
   ["6:55 PM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["7:00 PM","60 min","AI security lesson","Next S lesson: recall, watch, then the hands-on part with Claude. End on doing.","study",""],
   ["8:05 PM","30 min","Python","Next P lesson. Type it yourself in VS Code.","study",""],
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
- {date:"2026-12-23", id:"wed", chip:"Wed", title:"Lower + Math + AI from the Ground Up", note:"Lift first, then two short study blocks.", items:[
-  ["4:15 PM","~28 min","Drive home","Clothes on, straight to the weights.","life",""],
-  ["7:10 PM","45 min","Lower","","lift","wed"],
+ {date:"2026-12-23", id:"wed", chip:"Wed", title:"Upper + Math + AI from the Ground Up", note:"Lift this morning, stairs tonight, then two short study blocks.", items:[
+  ["Morning","45 min","Upper","Tuesday's workout.","lift","wed"],
+  ["4:15 PM","~28 min","Drive home","No nap.","life",""],
+  ["7:10 PM","35 min","StairMaster","35-min climb.","cardio","stair"],
   ["8:00 PM","","Shower + eat","No nap. Straight to the desk after.","life",""],
   ["8:25 PM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["8:30 PM","20 min","Math warm-up: decimals","Next Khan lesson after fractions.","study",""],
   ["8:55 PM","45 min","AI from the Ground Up: A3","Training + gradient descent. Builds on y′ = b + w·x and the neuron. End by working one step by hand.","study",""],
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
- {date:"2026-12-24", id:"thu", chip:"Thu", title:"Christmas Eve · Stairs + AI (floor day)", note:"Floor day: 15 minutes minimum, 30 if you can. Then enjoy the night.", items:[
-  ["Morning","40 min","StairMaster","40-min climb.","cardio","stair"],
-  ["Optional","44 min","Upper","","lift","thu"],
+ {date:"2026-12-24", id:"thu", chip:"Thu", title:"Christmas Eve · Lower + AI (floor day)", note:"Floor day: 15 minutes minimum, 30 if you can. Then enjoy the night.", items:[
+  ["Morning","45 min","Lower","Wednesday's workout. No stairs: legs come first.","lift","thu"],
   ["Afternoon","15-30 min","AI from the Ground Up","Next A lesson after A3. Floor = redraw the neuron + one gradient step from memory.","study",""],
   ["Evening","","Christmas Eve","Family. Phone down.","free",""],
   ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-25", id:"fri", chip:"Fri", title:"Christmas · AWS floor", note:"Merry Christmas. 15 minutes of AWS keeps the streak alive. That's it.", items:[
   ["Morning","15 min","AWS floor","Quiz yourself on EC2: what is it, when would you use it? Or one short lecture.","study",""],
-  ["Optional","45 min","Lower","Want Christmas light? Swap Thu and Fri.","lift","fri"],
-  ["Optional","40 min","StairMaster","Steady sweat, if the day allows.","cardio","stair"],
+  ["Optional","44 min","Upper","The bonus shoulder day. Skip it guilt-free.","lift","fri"],
+  ["Optional","40 min","StairMaster","40-min climb, if the day allows.","cardio","stair"],
   ["Rest of day","","Christmas","Family.","free",""],
   ["10:00 PM","10 min","Night B","","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-26", id:"sat", chip:"Sat", title:"Build day · LeetCode #2 + Math", note:"Morning: LeetCode + math. Afternoon: build piece #1. Ship it.", items:[
-  ["8:30 AM","45 min","Upper","YMCA","lift","sat"],
+  ["8:30 AM","45 min","Lower","Home","lift","sat"],
+  ["9:20 AM","40 min","StairMaster","40-min steady sweat, right after you lift.","cardio","stair"],
   ["10:00 AM","","Shower + eat","","life",""],
   ["10:25 AM","alarm","Alarm: study in 5","Phone alarm. Desk, timer on, phone away.","life",""],
   ["10:30 AM","60 min","LeetCode: Contains Duplicate","Same 5 steps. Same tool as Two Sum (hash set). Also type Two Sum cold first, 5 min.","study",""],
@@ -1789,7 +1790,7 @@ const PLAN = [
   ["9:05 AM","20 min","AWS review","Quiz yourself on this week's lectures.","study",""],
   ["9:30 AM","45 min","Monthly cold evaluation","1 LeetCode problem cold · explain one AI concept by hand · one AI security task · one small debug. Graded ✅/🟡/❌.","study",""],
   ["10:20 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Did this week move me toward the job descriptions? Did build piece #1 ship? Set the trip-week plan.","study",""],
-  ["10:45 AM","40 min","Mobility","","lift","sun"],
+  ["10:45 AM","45 min","Upper","YMCA. Check the Sunday hours first.","lift","sun"],
   ["Rest of day","","Free · recover","","free",""],
   ["10:00 PM","5 min","Night A","Trip week next. Bank the reps.","life","night"],
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
@@ -1838,6 +1839,27 @@ function swapDays(){ const a=DAYS.find(d=>d.id==="thu"), b=DAYS.find(d=>d.id==="
 function swapDocs(){ const a=docOf("thu"), b=docOf("fri"); ["checks","logs","extra"].forEach(k=>{ const x=a[k], y=b[k]; a[k]=y||(k==="extra"?[]:{}); b[k]=x||(k==="extra"?[]:{}); }); save("thu"); save("fri"); }
 function toggleSwap(){ const on=!isSwapped(); swapDays(); swapDocs(); local.set("hy1-swap", on?weekKey():null); }
 { const sw=local.get("hy1-swap"); if(sw){ if(sw===weekKey()) swapDays(); else { swapDocs(); local.set("hy1-swap",null); } } }
+/* New base week (Dec 22): lifts moved a day earlier, so last week's logged weights move with them. Backed up first. */
+(function moveDays(){ const tag="2026-12-22-base"; if(local.get("hy1-move")===tag) return; if(new Date() >= new Date(2026,11,24)){ local.set("hy1-move",tag); return; }
+  archiveWeek("before day move "+tag); const cp=o=>JSON.parse(JSON.stringify(o||{})), W0=cp(docOf("wed").logs), T0=cp(docOf("thu").logs), tu=docOf("tue"), we=docOf("wed"), th=docOf("thu");
+  tu.logs=Object.assign({},W0,tu.logs); we.logs=T0; th.logs={}; const t=(new Date().getDay()+6)%7;
+  ["mon","tue","wed","thu","fri","sat","sun"].forEach((w,i)=>{ if(i>t) docOf(w).checks={}; }); ["tue","wed","thu","fri","sat","sun"].forEach(save);
+  local.set("hy1-move",tag); if(DAYS.some(d=>d.id===current)) render(current); })();
+/* ---------- One-week shift: rest day taken Tue Dec 22, so every workout that week lands one day later. ----------
+   Checks and logged weights travel with the workout. The normal week comes back by itself on Monday. */
+const SHIFT_WEEK = "2026-12-21", SHIFT_IDS = ["tue","wed","thu","fri","sat","sun"];
+const isShifted = () => weekKey()===SHIFT_WEEK;
+function shiftDocs(back){ const n=SHIFT_IDS.length, old=SHIFT_IDS.map(i=>{ const d=docOf(i); return {checks:d.checks||{}, logs:d.logs||{}, extra:d.extra||[]}; });
+  SHIFT_IDS.forEach((id,i)=>{ Object.assign(docOf(id), old[(i+(back?1:n-1))%n]); save(id); }); }
+{ const on=isShifted(), was=local.get("hy1-shift")===SHIFT_WEEK;
+  if(on && isSwapped()) toggleSwap();
+  if(on && !was){ archiveWeek("before shift "+SHIFT_WEEK); shiftDocs(false); local.set("hy1-shift",SHIFT_WEEK); }
+  if(!on && was){ shiftDocs(true); local.set("hy1-shift",null); }
+  if(on){ const old=SHIFT_IDS.map(i=>{ const d=DAYS.find(x=>x.id===i); return {title:d.title,time:d.time,blocks:d.blocks,stair:d.stair,tail:d.kicker.split(" · ").slice(1),plan:PLAN_BY_DAY[i]}; });
+    SHIFT_IDS.forEach((id,i)=>{ const d=DAYS.find(x=>x.id===id), name=d.kicker.split(" · ")[0], o=i?old[i-1]:{title:"Rest",time:"Rest day",stair:["Off",""],tail:["Rest day"],plan:null,blocks:[{h:"Today",m:"",note:"Rest day taken. Every workout moved down one day.",rows:[]}]};
+      Object.assign(d,{title:o.title,time:o.time,blocks:o.blocks,stair:o.stair,kicker:[name,...o.tail].join(" · ")}); PLAN_BY_DAY[id]=o.plan; }); }
+  /* Sunday's mobility session slides to Monday, Dec 28 */
+  if(weekKey()==="2026-12-28"){ const m=DAYS.find(d=>d.id==="mon"), u=DAYS.find(d=>d.id==="sun"); m.blocks=u.blocks; m.time=u.time; m.kicker="Monday · Home"; } }
 const TABS = [...DAYS.map(d=>({id:d.id, chip:d.chip})), {id:"plan",chip:"Plan"}, {id:"morning",chip:"Morning"}, {id:"night",chip:"Night"}, {id:"stair",chip:"Stair"}, {id:"cali",chip:"Calisthenics"}, {id:"ideas",chip:"Ideas"}, {id:"photos",chip:"Photos"}];
 function todayId(){ return ["sun","mon","tue","wed","thu","fri","sat"][new Date().getDay()]; }
 let lastDay = todayId();
@@ -1898,12 +1920,6 @@ dockTick();
 (function freshStart(){ const tag="2026-12-13"; if(local.get("hy1-fresh")===tag) return; if(new Date() < new Date(2026,11,13)) return; archiveWeek("before reset "+tag);
   ["mon","tue","wed","thu","fri","sat","sun"].forEach(w=>{ ["", "night-", "morning-"].forEach(pre=>{ const id=pre+w, d=docOf(id); d.checks={}; d.logs={}; d.cal=""; d.am=""; d.push=false; delete d.legacyNight; save(id); }); });
   stopAll(); local.set("hy1-fresh",tag); if(DAYS.some(d=>d.id===current)) render(current); })();
-/* New base week (Dec 22): lifts moved a day earlier, so last week's logged weights move with them. Backed up first. */
-(function moveDays(){ const tag="2026-12-22-base"; if(local.get("hy1-move")===tag) return; if(new Date() >= new Date(2026,11,24)){ local.set("hy1-move",tag); return; }
-  archiveWeek("before day move "+tag); const cp=o=>JSON.parse(JSON.stringify(o||{})), W0=cp(docOf("wed").logs), T0=cp(docOf("thu").logs), tu=docOf("tue"), we=docOf("wed"), th=docOf("thu");
-  tu.logs=Object.assign({},W0,tu.logs); we.logs=T0; th.logs={}; const t=(new Date().getDay()+6)%7;
-  ["mon","tue","wed","thu","fri","sat","sun"].forEach((w,i)=>{ if(i>t) docOf(w).checks={}; }); ["tue","wed","thu","fri","sat","sun"].forEach(save);
-  local.set("hy1-move",tag); if(DAYS.some(d=>d.id===current)) render(current); })();
 (function markMondayWent(){ const tag="2026-10-26-mon"; if(local.get("hy1-monwent")===tag) return; if(new Date() < new Date(2026,9,26)) return; const d=docOf("mon"); if(!d.am){ d.am="went"; save("mon"); } local.set("hy1-monwent",tag); })();
 
 /* ---------- Auto-update: if GitHub has a newer version, reload into it ---------- */
