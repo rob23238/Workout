@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-23-shift.1";
+const APP_VERSION = "2026-12-23-clock.1";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -751,22 +751,22 @@ const DAYS = [
    {h:"Handstand Push-Up", m:"6 min", info:HSPU_GUIDE, note:"Fresh shoulders first. This is also your heaviest shoulder press of the week.", rows:[
     ["Wall handstand hold","1 × 30 sec","Wakes up the line: arms locked, push the floor away, ribs down, glutes tight. Rest 45 sec",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"],
     ["Handstand push-up negatives, to a pad stack","3 × 3 · 4–5 sec down","Heels on the wall, pillows under your head. Lower slowly until your head touches softly, come down, reset. Never drop. All 9 slow? Take one pad out next week. Rest 75 sec",LW,S("wall handstand push up negatives progression pad")]]},
-   {h:"Incline Bench", m:"13 min", note:"Superset A, 4 rounds: incline bench, straight into push-ups, then swimmers, rest 2 min. Warm up 135 × 8, 160 × 4.", rows:[
+   {h:"Incline Bench", m:"13 min", note:"Superset A, 4 rounds: incline bench, straight into push-ups, then rest 2 min. Swimmers happen inside the rest. Warm up 135 × 8, 160 × 4.", rows:[
     ["Incline bench press","4 × 8 @ 185","175 is getting easy, so you moved up. Shoulder blades pinched and down, 2–3 sec down, press up and slightly back. If a set drops under 7, finish at 175. All 4 × 8 clean? 190 next time",HAM,S("incline barbell bench press form"),"A1"],
     ["Incline push-ups (feet on the bench)","4 × 25 · bodyweight","Body straight, chest to the floor. When all 4 sets go unbroken 2 weeks in a row, move to 4 × 30",LW,S("feet elevated push up form"),"A2"],
     ["Between sets: prone swimmers","5 slow reps · hands never touch the floor","Shoulder mobility, the hard way. Face down, arms overhead, sweep them wide all the way to your low back, turn your palms up, then sweep back. Chest low, arms high","",S("prone swimmers shoulder mobility hands off floor"),"A3"]]},
    {h:"Pull-Ups", m:"8 min", guide:true, note:"Pull-up day 1 of 2. 4 × 8 is owned, so the plateau breaker starts: one more rep per set, then slow negatives.", rows:[
     ["Bodyweight pull-ups","4 × 9 perfect · build to 4 × 10","Dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Rep 9 not clean? Stop at 8. After the last set only: 2 negatives, 5 sec down each",LW,S("strict pull up form"),"B1"],
     ["Between sets: bench shoulder opener, press + lift","3 rounds: press 5 sec, lift 5 sec","Kneel, elbows on the bench, hands together, chest sinks toward the floor. Drive your elbows into the bench 5 sec, then try to lift them off 5 sec. Ribs tucked. This opens the handstand line","",S("bench thoracic extension lat stretch elbows on bench"),"B2"]]},
-   {h:"Back + Shoulders", m:"9 min", info:BACK_GUIDE, note:"Superset S, 3 rounds, rest 30 sec. Back, shoulders and rear delts take turns, so short rest is fine. Light on the raises, heavy on the pulldown.", rows:[
+   {h:"Shoulders", m:"9 min", info:BACK_GUIDE, note:"Superset S, 3 rounds, rest 30 sec. Side delts, then rear delts, so short rest is fine.", rows:[
     ["Crossed cable lateral raise (both arms)","3 × 12–15 @ 10–15 lb each side","Both pulleys at the bottom. Left hand grabs the right cable, right hand grabs the left. Raise out and slightly forward to shoulder height, lead with your elbows, 3 sec down. Last set: drop the weight in half and go 10 more with no rest. Shrugging? Too heavy",HAM,S("crossover cable lateral raise both arms form"),"S1"],
-    ["Half-kneeling one-arm cable pulldown","3 × 10–12 each arm @ 40–50 lb","High pulley, knee down on the working side, glute squeezed. Reach up long, shoulder down, then drive your elbow to your back pocket. Squeeze 1 sec, 3 sec up. Right arm first",HAM,S("half kneeling single arm cable lat pulldown"),"S2"],
-    ["Cable face pull","3 × 15 @ 30–40 lb (rope)","Rope at forehead height. Elbows high, thumbs back, 2-sec squeeze, chin slides straight back",HAM,S("cable face pull form"),"S3"]]},
-   {h:"Core", m:"3 min", info:HLR_GUIDE, note:"Superset D, 2 rounds, rest 30 sec.", rows:[
-    HLR("D1"),
-    ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Hips turn first, then ribs, then arms. 1 sec across, 3 sec back. Let the back foot spin: never twist on a planted foot",AC,S("cable woodchop high to low form"),"D2"]]},
+    ["Cable face pull","3 × 15 @ 30–40 lb (rope)","Rope at forehead height. Elbows high, thumbs back, 2-sec squeeze, chin slides straight back",HAM,S("cable face pull form"),"S2"]]},
    {h:"Cool-Down", m:"1 min", rows:[
-    ["Doorway pec stretch, elbow high","30 sec each side","Elbow above shoulder height, step through and turn away. Opens the chest after pressing","",S("doorway pec minor stretch elbow high")]]}
+    ["Doorway pec stretch, elbow high","30 sec each side","Elbow above shoulder height, step through and turn away. Opens the chest after pressing","",S("doorway pec minor stretch elbow high")]]},
+   {opt:true, h:"Extra Time", m:"", note:"Only if the clock says you have it. The workout above is the full 45. 2 rounds, rest 30 sec.", rows:[
+    ["Half-kneeling one-arm cable pulldown","2 × 10–12 each arm @ 40–50 lb","High pulley, knee down on the working side, glute squeezed. Reach up long, shoulder down, then drive your elbow to your back pocket. Squeeze 1 sec, 3 sec up. Right arm first",HAM,S("half kneeling single arm cable lat pulldown"),"E1"],
+    HLR("E2"),
+    ["Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","Hips turn first, then ribs, then arms. 1 sec across, 3 sec back. Let the back foot spin: never twist on a planted foot",AC,S("cable woodchop high to low form"),"E3"]]}
   ]},
  {id:"wed", chip:"Wed", kicker:"Wednesday · Home", title:"Lower", time:"45 min", stair:["Off","no stairs today: legs come first"], night:"Night stretch",
   blocks:[
@@ -780,49 +780,50 @@ const DAYS = [
    {h:"Jumps", m:"8 min", info:JUMP_GUIDE, note:"Two moves with a job each: spring, then height. Full rest is part of the training. If you rush it, it turns into cardio.", rows:[
     ["Pogo hops","2 × 15 · bodyweight","Stiff ankles, legs almost straight. Get off the floor as fast as you can, like it's hot. Rest 45 sec",AD,S("pogo hops plyometric ankle stiffness")],
     ["Jump and reach","4 × 3 at about 80%","Reach high, land on two feet, hold the landing 2 sec before the next rep. Landing loud or uneven? Jump lower. Full effort starts in week 4. Rest 90 sec",AD,S("vertical jump and reach technique arm swing")]]},
-   {h:"Squat", m:"14 min", info:SQUAT_GUIDE, note:"Superset A, 3 rounds, rest 2 min. Warm up first: 135 × 5, 185 × 3.", rows:[
+   {h:"Squat", m:"14 min", info:SQUAT_GUIDE, note:"Superset A, 3 rounds, rest 2 min. The rotations happen inside the rest. Warm up first: 135 × 5, 185 × 3.", rows:[
     ["Smith back squat","3 × 5 @ 225 · to your depth line","Depth line: stop when your thighs are just above level with the floor, knees bent about 90°. Tap a bench or box set at that height, drive up strong. 3 sec down, knees never cave in",HAM,S("box squat above parallel smith machine form"),"A1"],
     ["Copenhagen side plank, knee on the bench","3 × 20–25 sec each side","Rest your KNEE on the bench, not your foot, so your groin does the work and not the inside of your knee. Hips in a straight line",AD,S("copenhagen plank short lever knee"),"A2"],
     ["Between sets: half-frog internal rotations","8 each side · 2-sec hold at the top","On your stomach, one knee out to the side at 90°. Keep the knee down and lift your FOOT toward the ceiling. Small range, deep burn. That's internal rotation strength",FMF,YT("5_d27KFUqu0"),"A3"]]},
-   {h:"Single-Leg", m:"10 min", note:"Superset B, 3 rounds, rest 30 sec (the rotation is part of your rest). Weaker leg first.", rows:[
+   {h:"Single-Leg", m:"10 min", note:"Superset B, 3 rounds, rest 45 sec (the rotation happens inside it). Weaker leg first.", rows:[
     ["Single-leg dumbbell RDL","3 × 8 each leg @ 40–50 lb","Dumbbell in the opposite hand, soft knee, flat back, hips square. 3 sec down, squeeze your glute to stand",HAM,S("single leg dumbbell romanian deadlift form"),"B1"],
     ["Bulgarian split squat (back foot on the bench)","3 × 8 each leg @ 30–40 lb","Front foot far enough out that your shin stays close to straight up. Stop at a 90° front knee, drive through the whole foot. Tailbone tucked",FMF,S("dumbbell bulgarian split squat form"),"B2"],
     ["Between sets: deep lunge rotation, hand floating","3 each side, 2-sec reach","Deep lunge, turn toward the front leg and reach up. Then float the bottom hand off the floor and hold it with your own strength",FMF,YT("AvTcVCZmuQc"),"B3"]]},
-   {h:"Core", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec.", rows:[
-    ["Cable Pallof press","2 × 10 each side · 2-sec hold","Press straight out and don't let it twist you. Ribs down, glutes tight",AC,S("cable pallof press form"),"D1"],
-    ["Cable crunch, heavy","2 × 12–15 @ up to 50 lb","Your home stack stops at 50, so make 50 feel heavy: ribs toward hips, 3-sec squeeze, 3 sec up, hips still",MINE,S("cable crunch form"),"D2"]]},
+   {h:"Core", m:"5 min", note:"2 sets, rest 45 sec.", rows:[
+    ["Cable crunch, heavy","2 × 12–15 @ up to 50 lb","Your home stack stops at 50, so make 50 feel heavy: ribs toward hips, 3-sec squeeze, 3 sec up, hips still",MINE,S("cable crunch form")]]},
    {h:"Cool-Down", m:"2 min", rows:[
-    ["Half split, both legs","45 sec each side","Back knee down, front leg straight, flat back. Rock in and out, then hold",FMF,S("half split hamstring stretch rocking")]]}
+    ["Half split, both legs","45 sec each side","Back knee down, front leg straight, flat back. Rock in and out, then hold",FMF,S("half split hamstring stretch rocking")]]},
+   {opt:true, h:"Extra Time", m:"", note:"Only if the clock says you have it. Rest 45 sec.", rows:[
+    ["Cable Pallof press","2 × 10 each side · 2-sec hold","Press straight out and don't let it twist you. Ribs down, glutes tight",AC,S("cable pallof press form")]]}
   ]},
  {id:"thu", chip:"Thu", kicker:"Thursday · Optional · Home", title:"Upper", time:"44 min", stair:["40-min climb","base day 3 of 4"], night:"Night stretch + 100 push-ups",
   blocks:[
-   {h:"Set Up", m:"1 min", note:"The bonus day. StairMaster is the must-do; this is your hard shoulder session if you feel good. All home gear: bench, dumbbells, cables, wall. No legs, so you're fresh for Friday.", rows:[]},
+   {h:"Set Up", m:"1 min", note:"The bonus day. StairMaster is the must-do; this is your hard shoulder session if you feel good. All home gear: bench, dumbbells, cables, wall. No legs, so you're fresh for leg day.", rows:[]},
    {h:"Warm-Up", m:"4 min", rows:[
     ["Wall angels, low back flat","1 × 8 · 3 sec each way","Back, head and ribs on the wall, tailbone tucked. Slide your arms up and down without anything lifting off. Fixes both: rounded shoulders and pelvic tilt","",S("wall angels low back flat posture")],
     ["Band external rotation, elbows in","1 × 15 · 2-sec squeeze","Elbows pinned to your sides, pull the band apart, shoulder blades back and down","",S("band external rotation both arms posture")],
     ["Dead bug, low back glued down","1 × 6 each side","Flatten your back into the floor before anything moves. Long breath out as you reach",FMF,YT("usyHTY9uNw0")]]},
    {h:"Handstand", m:"3 min", info:HSPU_GUIDE, rows:[
     ["Wall handstand hold, chest to wall","2 × 45 sec","You own 45. Both clean? Next week, peel one foot off the wall for the last 10 sec. Rest 45 sec",LW,"https://www.tiktok.com/t/ZPLSuXqwY/"]]},
-   {h:"Pike Press", m:"12 min", note:"Superset A, 4 rounds, rest 40 sec (the chest opener is part of your rest). Your own bodyweight is heavier than your 50s, so this is your overhead press.", rows:[
+   {h:"Pike Press", m:"12 min", note:"Superset A, 4 rounds, rest 60 sec (the chest opener happens inside it). Your own bodyweight is heavier than your 50s, so this is your overhead press.", rows:[
     ["Deficit pike push-ups, feet on the bench","4 × 5–8 · 3 sec down, 1-sec pause","Hands on two dumbbells laid flat or two plates that won't roll, so your head goes below your hands. Hips high, elbows back about 45°, press up hard. Can't get 5? Take the deficit out, then finish on the floor",LW,S("deficit pike push up feet elevated form"),"A1"],
     ["Straight-arm cable pulldown","4 × 12–15 @ 40–50 lb · squeeze 1 sec","High pulley, arms long, hinge slightly. Pull to your thighs with only your lats, 3 sec up. Width without your biceps stealing it",HAM,S("straight arm cable pulldown lats form"),"A2"],
     ["Between sets: floor chest opener, press + lift","1 round each side","Face down, one arm straight out to the side, palm down. Roll your body away from that arm until your chest opens, press the palm into the floor 5 sec, then try to lift it 5 sec. Pinch in the front of the shoulder? Slide the arm a little lower","",S("prone pec stretch roll over floor chest opener"),"A3"]]},
    {h:"Back + Press", m:"8 min", info:BACK_GUIDE, note:"Superset B, 3 rounds, rest 30 sec. Pull, then push.", rows:[
     ["Bent-over cable row, both handles","3 × 12–15 @ up to 50 lb each side","Both pulleys low, a handle in each hand. Hips back, flat back, soft knees. Drive your elbows past your ribs, squeeze your shoulder blades 2 sec, 3 sec down",HAM,S("standing bent over cable row two handles low pulley"),"B1"],
     ["Half-kneeling one-arm cable press","3 × 8–10 each arm @ 30–45 lb","Pulley low behind you, the knee on the working side is down, that glute squeezed, ribs down. Press up and slightly in, 3 sec down. No leaning back",AC,S("half kneeling single arm cable shoulder press"),"B2"]]},
-   {h:"Drop Sets", m:"8 min", note:"Superset C, 3 rounds, rest 35 sec. This is the part you'll feel tomorrow. Light weight, strict form, no swinging.", rows:[
+   {h:"Drop Sets", m:"8 min", note:"Superset C, 3 rounds, rest 45 sec (the shoulder circles happen inside it). This is the part you'll feel tomorrow. Light weight, strict form, no swinging.", rows:[
     ["Lateral raise drop set","3 × (10 @ 25 lb, 10 @ 15 lb, 10 @ 10 lb), no rest between drops","Line up three pairs. Lead with your elbows, stop at shoulder height. Form breaks? Drop early, that still counts",HAM,S("dumbbell lateral raise drop set"),"C1"],
     ["Crossed cable reverse fly (both arms)","3 × 12–15 @ 5–10 lb each side","Pulleys at shoulder height, grab the opposite cables, arms long. Open wide, squeeze your shoulder blades 2 sec, 3 sec back. Rear delts pull your shoulders out of the slouch",HAM,S("cable reverse fly crossover rear delt form"),"C2"],
     ["Between sets: slow shoulder circles, full tension","1 each way, each arm · 6 sec per circle","Make a fist, squeeze everything, and draw the biggest circle your shoulder can make while your ribs stay still. Slow down at the sticky spots","",S("shoulder CARs controlled articular rotations standing"),"C3"]]},
-   {h:"Abs", m:"6 min", note:"Superset D, 2 rounds, rest 45 sec.", rows:[
-    ["Incline sit-up, weight on your chest","2 × 10–12 @ 10–25 lb","Curl up one bone at a time, squeeze 1 sec, 3 sec down. Both sets hit 12? Add 5 lb. Abs grow like any other muscle: more weight over time",MINE,S("weighted decline sit up form slow"),"D1"],
-    ["Cable woodchop, low to high","2 × 10 each side @ 15–25 lb","Start low, push off the back foot, hips turn first, finish at the opposite shoulder. 1 sec up, 3 sec back. Let the back foot spin: never twist on a planted foot",AC,S("cable woodchop low to high form"),"D2"]]},
    {h:"Cool-Down", m:"2 min", rows:[
-    ["Bench lat + T-spine stretch","2 × 30 sec","Kneel, elbows on the bench, hands behind your head. Sink your chest between your arms, ribs tucked. Hard shoulder opener for handstands","",S("bench thoracic extension lat stretch elbows on bench")]]}
+    ["Bench lat + T-spine stretch","2 × 30 sec","Kneel, elbows on the bench, hands behind your head. Sink your chest between your arms, ribs tucked. Hard shoulder opener for handstands","",S("bench thoracic extension lat stretch elbows on bench")]]},
+   {opt:true, h:"Extra Time", m:"", note:"Only if the clock says you have it. 2 rounds, rest 45 sec.", rows:[
+    ["Incline sit-up, weight on your chest","2 × 10–12 @ 10–25 lb","Curl up one bone at a time, squeeze 1 sec, 3 sec down. Both sets hit 12? Add 5 lb. Abs grow like any other muscle: more weight over time",MINE,S("weighted decline sit up form slow"),"E1"],
+    ["Cable woodchop, low to high","2 × 10 each side @ 15–25 lb","Start low, push off the back foot, hips turn first, finish at the opposite shoulder. 1 sec up, 3 sec back. Let the back foot spin: never twist on a planted foot",AC,S("cable woodchop low to high form"),"E2"]]}
   ]},
  {id:"fri", chip:"Fri", kicker:"Friday · Home", title:"Lower", time:"45 min", stair:["40-min steady sweat","base day 4 of 4, after you lift"], night:"Night stretch",
   blocks:[
-   {h:"Set Up", m:"1 min", note:"Smith bar at belly-button height with a towel or pad on it, your dumbbells, a clear wall. Short on time? Cut the core block. The Zerchers keep all their sets.", rows:[]},
+   {h:"Set Up", m:"1 min", note:"Smith bar at belly-button height with a towel or pad on it, your dumbbells, a clear wall. Running late? Cut a round of curls. The Zerchers keep all their sets.", rows:[]},
    {h:"Warm-Up", m:"5 min", rows:[
     ["Jump rope","2 × 30 sec · light bounce","Balls of your feet, quiet and quick, nose breathing","",S("jump rope basic bounce beginner")],
     ["Glute bridge march","1 × 6 each side","Bridge up, tailbone tucked, then march one knee at a time. Hips stay level",AD,"https://youtu.be/RvfMT6VOqxQ"],
@@ -831,16 +832,16 @@ const DAYS = [
     ["Build-up jumps","3 at 40%, then 3 at 60%","Two feet, hold every landing 2 sec",AD,S("snap down landing mechanics jump")]]},
    {h:"Jumps", m:"4 min", info:JUMP_GUIDE, note:"Small on purpose: 9 jumps. Quality landings only.", rows:[
     ["Pause squat jump","3 × 3 · bodyweight","Sit into a half squat, hold 2 sec, jump at about 80%, land on two feet and hold it. Rest 60 sec",AD,S("pause squat jump concentric")]]},
-   {h:"Zercher Squat", m:"12 min", info:SQUAT_GUIDE, note:"Superset A, 3 rounds, rest 2 min. Warm up: 135 × 5, 165 × 3.", rows:[
-    ["Smith Zercher squat","3 × 6 @ 200 · to your depth line","Depth line: stop when your thighs are just above level with the floor, knees bent about 90°. Same tap target as Wednesday. Bar in your elbow crease, chest tall, 3 sec down, 1–2 reps left. All 3 × 6 clean and your knee feels normal tomorrow? 205 next time",HAM,S("zercher box squat form"),"A1"],
+   {h:"Zercher Squat", m:"12 min", info:SQUAT_GUIDE, note:"3 sets, rest 2:30. The press + lift happens inside the rest. Warm up: 135 × 5, 165 × 3.", rows:[
+    ["Smith Zercher squat","3 × 6 @ 200 · to your depth line","Depth line: stop when your thighs are just above level with the floor, knees bent about 90°. Same tap target as your back squat. Bar in your elbow crease, chest tall, 3 sec down, 1–2 reps left. All 3 × 6 clean and your knee feels normal tomorrow? 205 next time",HAM,S("zercher box squat form"),"A1"],
     ["Between sets: 90/90 front-leg press + lift","2 rounds each side: press 5 sec, lift 5 sec","External rotation strength. Sit in 90/90, lean over the front shin. Drive the shin down 5 sec, then try to lift the front ankle 5 sec without leaning away. Hands-off is the goal",FMF,YT("JykbSjWBLbY"),"A2"]]},
-   {h:"One-Leg Squats", m:"9 min", note:"Superset B, 3 rounds, rest 30 sec (the windmill is part of your rest). Weaker leg first.", rows:[
+   {h:"One-Leg Squats", m:"9 min", note:"Superset B, 3 rounds, rest 45 sec (the windmill happens inside it). Weaker leg first.", rows:[
     ["One-leg squat to a high seat","3 × 5 each leg · bodyweight","Bench plus pads, so your knee stops at about 90°. 3 sec down, tap, stand up on that one leg, knee over your second toe. Too easy? Hold a dumbbell. Don't go lower",LW,S("single leg box squat high box form"),"B1"],
     ["Dumbbell split squat (both feet on the floor)","3 × 8 each leg @ 40–50 lb","Long stance, front shin close to straight up, stop at a 90° front knee. Back glute squeezed",FMF,YT("7Zba-7TvRM0"),"B2"],
     ["Between sets: half-kneeling windmill","3 each side · slow","One knee down, one arm straight up, eyes on that hand. Slide the other hand down to the floor, turn your chest open, come back up with control. No weight yet",FMF,"https://www.youtube.com/watch?v=uJvyRwHdFsg&t=13s","B3"]]},
-   {h:"Curls", m:"8 min", note:"Superset C, 4 rounds, rest 20 sec (the chest opener is part of your rest).", rows:[
-    ["Seated dumbbell curl","4 × 10–12 each arm @ 20–25 lb","Your best biceps move. Turn your palm up as you finish, squeeze 1 sec, 3 sec down to straight arms. All 4 sets hit 12 at 25? Go to 30",HAM,S("seated dumbbell curl supination form"),"C1"],
-    ["Seated hammer curl","4 × 8–10 @ 35 lb","Palms face each other, elbows pinned, no swinging. Forearms and grip for pull-ups",HAM,S("dumbbell hammer curl form"),"C2"],
+   {h:"Curls", m:"8 min", note:"Superset C, 3 rounds, rest 45 sec (the chest opener happens inside it).", rows:[
+    ["Seated dumbbell curl","3 × 10–12 each arm @ 20–25 lb","Your best biceps move. Turn your palm up as you finish, squeeze 1 sec, 3 sec down to straight arms. All 3 sets hit 12 at 25? Go to 30",HAM,S("seated dumbbell curl supination form"),"C1"],
+    ["Seated hammer curl","3 × 8–10 @ 35 lb","Palms face each other, elbows pinned, no swinging. Forearms and grip for pull-ups",HAM,S("dumbbell hammer curl form"),"C2"],
     ["Between sets: floor chest opener, press + lift","1 round, one side per set","Face down, one arm straight out to the side, palm down. Roll your body away from that arm until your chest opens, press the palm into the floor 5 sec, then try to lift it 5 sec. Pinch in the front of the shoulder? Slide the arm a little lower","",S("prone pec stretch roll over floor chest opener"),"C3"]]},
    {h:"Core", m:"4 min", info:HLR_GUIDE, note:"Superset D, 2 rounds, rest 30 sec.", rows:[
     HLR("D1"),
@@ -855,23 +856,23 @@ const DAYS = [
     ["Band pull-aparts + chin tuck","1 × 15","Light cable or band. Pull to your chest, chin straight back",HAM,S("band pull apart chin tuck posture")],
     ["Wall slides","1 × 8","Slide up into a V while you push the wall away. Ribs down","",S("wall slide lift off serratus lower trap")],
     ["Scapular pull-ups, 2-sec hold","1 × 8","Hang, crush the bar, shoulders down",LW,S("scapular pull ups form")]]},
-   {h:"Bench", m:"17 min", info:BENCH_GUIDE, guide:true, note:"Superset A, rest 105 sec (the rotation is the start of your rest). Pull-ups go after bench sets 1–4, so your back works while your chest rests. The top set gets nothing after it. Warm up: 135 × 8, 185 × 4.", rows:[
+   {h:"Bench", m:"17 min", info:BENCH_GUIDE, guide:true, note:"Superset A, rest 2 min, and a full 3 min before the 275. The rotation and the plate change both happen inside the rest. Pull-ups go after bench sets 1–4, so your back works while your chest rests. The top set gets nothing after it. Warm up: 135 × 8, 185 × 4.", rows:[
     ["Bench press","200 × 10, 215 × 8, 235 × 6, 245 × 5, then 275 × 3","Top set is 3 perfect reps, never 5. Feet planted, shoulder blades pinched, 2 sec down to your lower chest, drive up fast. Stoppers, safety arms or a spotter every set",HAM,S("barbell bench press form"),"A1"],
-    ["Bodyweight pull-ups","4 × 6 · stop 2 short of failure","Pull-up day 2 of 2. Easy, perfect, chest to the bar. These are practice reps, so your bench stays strong",LW,S("strict pull up form"),"A2"],
+    ["Bodyweight pull-ups","4 × 6 · after bench sets 1–4","Pull-up day 2 of 2. Easy, perfect, chest to the bar. These are practice reps, so your bench stays strong",LW,S("strict pull up form"),"A2"],
     ["Between sets: hands-and-knees rotation, hand behind head","4 each side · 2-sec hold open","Shift your hips back a few inches so your low back stays out of it. Elbow to the floor, then open to the ceiling as far as you can and hold it there. Skip it before the 275","",S("quadruped thoracic rotation hand behind head hips back"),"A3"]]},
-   {h:"Back", m:"10 min", info:BACK_GUIDE, note:"Superset B, 3 rounds, rest 75 sec. Pull with your elbows, not your hands.", rows:[
-    ["Lat pulldown","3 × 8–10 · start around 140–160 lb","A little wider than your shoulders. Shoulders DOWN first, elbows to your back pockets, 1-sec squeeze, 3 sec up to a full stretch. Rest 75 sec",HAM,S("lat pulldown form lats"),"B1"],
-    ["Seated cable row","3 × 10 · start around 120–140 lb","Pull to your belly button, squeeze your shoulder blades 1 sec, 3 sec forward. Rest 75 sec",HAM,S("seated cable row form"),"B2"],
+   {h:"Back", m:"10 min", info:BACK_GUIDE, note:"Superset B, 3 rounds, rest 75 sec (around the world happens inside it). Pull with your elbows, not your hands.", rows:[
+    ["Lat pulldown","3 × 8–10 · start around 140–160 lb","A little wider than your shoulders. Shoulders DOWN first, elbows to your back pockets, 1-sec squeeze, 3 sec up to a full stretch.",HAM,S("lat pulldown form lats"),"B1"],
+    ["Seated cable row","3 × 10 · start around 120–140 lb","Pull to your belly button, squeeze your shoulder blades 1 sec, 3 sec forward.",HAM,S("seated cable row form"),"B2"],
     ["Between sets: prone around the world, light plates","5 slow reps @ 2.5 lb each hand","Hands off the floor the whole way from your low back to overhead. The plates make it hard again","",S("prone around the world shoulder mobility"),"B3"]]},
    {h:"Shoulders", m:"8 min", note:"Superset C, 3 rounds, rest 45 sec.", rows:[
     ["Cable lateral raise, cable behind you","3 × 12 each arm @ 10–15 lb","Pulley at the bottom, cable runs behind your back. Start with your hand by the opposite hip for a full stretch, raise to shoulder height, 3 sec down. Rest 45 sec",HAM,S("behind the back cable lateral raise form"),"C1"],
-    ["Dips, bodyweight","3 × 10","Upright, elbows tucked, stop at about 90°, lock out. Shoulders away from your ears. Rest 45 sec",LW,S("triceps dips upright form"),"C2"],
-    ["Cable face pull","3 × 15 · rope","Elbows high, thumbs back, 2-sec squeeze. Balances all the pressing",HAM,S("cable face pull form"),"C3"]]},
-   {h:"Hamstrings", m:"5 min", note:"Superset D, 2 rounds, rest 45 sec.", rows:[
-    ["Hamstring curl machine","2 × 10–12 @ 60–70 lb","Hips pressed down, 3 sec back to a full stretch. Rest 45 sec",HAM,S("lying hamstring curl machine form"),"D1"],
-    ["Cable crunch, heavy","2 × 12","Ribs toward hips, 2-sec squeeze",MINE,S("cable crunch form"),"D2"]]},
+    ["Dips, bodyweight","3 × 10","Upright, elbows tucked, stop at about 90°, lock out. Shoulders away from your ears. Rest 45 sec",LW,S("triceps dips upright form"),"C2"]]},
    {h:"Cool-Down", m:"1 min", rows:[
-    ["Dead hang, ribs tucked","1 × 45 sec","Arms straight, breathe into your lats and let them stretch. Knees slightly forward so your back doesn't arch","",S("dead hang lat stretch ribs down")]]}
+    ["Dead hang, ribs tucked","1 × 45 sec","Arms straight, breathe into your lats and let them stretch. Knees slightly forward so your back doesn't arch","",S("dead hang lat stretch ribs down")]]},
+   {opt:true, h:"Extra Time", m:"", note:"Only if the clock says you have it. 2 rounds, rest 45 sec.", rows:[
+    ["Cable face pull","2 × 15 · rope","Elbows high, thumbs back, 2-sec squeeze. Balances all the pressing",HAM,S("cable face pull form"),"E1"],
+    ["Hamstring curl machine","2 × 10–12 @ 60–70 lb","Hips pressed down, 3 sec back to a full stretch. Rest 45 sec",HAM,S("lying hamstring curl machine form"),"E2"],
+    ["Cable crunch, heavy","2 × 12","Ribs toward hips, 2-sec squeeze",MINE,S("cable crunch form"),"E3"]]}
   ]},
  {id:"sun", chip:"Sun", kicker:"Sunday · Home", title:"Mobility", time:"40 min", stair:["35-min climb","bonus 5th day, easy level 6–7"], night:"Night A · 5 min",
   blocks:[
@@ -884,58 +885,89 @@ const DAYS = [
     ["Grasshopper","3 × 10 sec each foot","Hold a wall, stand on one foot, soft knee. Rise up and push through your big toe, heel as high as it goes. Don't roll to the little toes","7 Postures",S("Kadour Ziani 7 postures grasshopper")],
     ["Pigeon","3 × 10 sec each side","Shin across the bed, other foot on the floor, front foot flexed. Lean over it with a flat back","7 Postures",S("Kadour Ziani 7 postures pigeon")],
     ["Gorilla","3 × 10 sec","Wide stance, hold a door frame, heels down, chest tall. Sit back to your depth line and stay there. Spread the floor with your feet","7 Postures",S("Kadour Ziani 7 postures gorilla")]]},
-   {rest:30, h:"Hips", m:"5 min", rows:[
+   {rest:15, h:"Hips", m:"5 min", rows:[
     ["Quadruped hip CARs","2 × 4 slow circles each way","Biggest circle you can with your back and pelvis still. Oils the joint first",FMF,YT("rqLtUosOs0U")],
     ["90/90 back-leg press + lift","30-sec hold, then 2 × (10 sec press, 10 sec lift) each side","Back leg at 90°. Press the shin and foot into the floor, then try to lift the foot while the knee stays down. It may barely move. That's the work",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg&t=29s"]]},
-   {rest:30, h:"Hips 2", m:"4 min", rows:[
+   {rest:15, h:"Hips 2", m:"4 min", rows:[
     ["90/90 front-leg press + lift","30-sec hold, then 2 × (10 sec press, 10 sec lift) each side","Chest tall, lean over the front shin. Press the shin down, then try to lift the ankle. The road to fire log",FMF,"https://www.youtube.com/watch?v=JykbSjWBLbY&t=24s"],
     ["Butterfly press + pull-down","30-sec hold, then 2 × (10 sec up, 10 sec down)","Knees push UP into your hands, then use your hips to pull them DOWN with no hands",FMF,YT("ml5kqS6LZWc")]]},
-   {rest:30, h:"Hip Strength", m:"7 min", rows:[
+   {rest:15, h:"Hip Strength", m:"7 min", rows:[
     ["Cossack squats","2 × 8 each side","Wide stance, sit back into one hip, other leg straight. Stop at a 90° knee, hold a door frame. Nothing in the knee",FMF,"https://www.youtube.com/watch?v=nNJb8fIqTTo&t=20s"],
     ["Side-lying hip abduction","2 × (10 straight leg + 5 bent leg) each side","Hips stacked, top leg slightly behind you",FMF,YT("C4bQSvhSGZA")],
     ["Psoas march, 5-sec hold","2 × 6 each leg","Band on your feet, low back flat, drive one knee up and hold. Strong hip flexors stop feeling so tight",FMF,YT("5eAqwdWW2Ik")]]},
-   {rest:30, h:"Shoulders + Chest", m:"9 min", rows:[
+   {rest:15, h:"Shoulders + Chest", m:"9 min", rows:[
     ["Floor chest opener, press + lift","2 × (20 sec hold, 10 sec press, 10 sec lift) each side","Face down, arm straight out, roll away until your chest opens. Press the palm down, then try to lift it. Pinch in front? Slide the arm lower","",S("prone pec stretch roll over floor chest opener")],
-    ["Half-kneeling windmill","2 × 5 each side","Arm straight up, eyes on it, slide down, open your chest, come up slow. Easy? Hold a light dumbbell up top",FMF,"https://www.youtube.com/watch?v=uJvyRwHdFsg&t=13s"],
-    ["Rotation with inner-thigh stretch","2 × 6 each side","One leg straight out to the side, hand behind your head, rotate open and hold 2 sec. Rotation and middle split in one",FMF,"https://www.youtube.com/watch?v=mnw_C0cWaIw&t=5s"],
-    ["Slow boxer's turn, no weight","2 × 10 each side","Boxing stance, arms crossed on your chest. Pivot the back foot, hip turns, then ribs, then shoulders. Stop and hold 1 sec. Teach the order before you add speed. Let the back foot spin: never twist on a planted foot","",S("boxing hip rotation drill pivot back foot")]]},
-   {rest:30, h:"Feet + Balance", m:"8 min", rows:[
+    ["Rotation with inner-thigh stretch","2 × 6 each side","One leg straight out to the side, hand behind your head, rotate open and hold 2 sec. Rotation and middle split in one",FMF,"https://www.youtube.com/watch?v=mnw_C0cWaIw&t=5s"]]},
+   {rest:15, h:"Feet + Balance", m:"8 min", rows:[
     ["Big-toe kneel + toe yoga","45 sec kneel, then 10 toe-yoga reps","Toes tucked, sit back on a tall stack of pillows, not your heels. Then lift only the big toe, then only the other four",GOATA,S("kneeling toe stretch big toe extension")],
     ["Big-toe calf raise","2 × 10 · 3 sec down","Hold a wall. Rise up through your big toe, not your little toes, heels straight. Both feet first, one foot when 10 is easy","7 Postures",S("big toe calf raise first ray push off")],
+    ["Step-down, 3 sec down","2 × 6 each leg","Knee over your second toe, hips level, heel taps lightly",AD,S("step down exercise knee control")]]},
+   {opt:true, h:"Extra Time", m:"", note:"Only if the clock says you have it.", rows:[
     ["Slight squat plate press, 3-sec hold","2 × 5 each leg","Stand on one leg with a small bend, press a light plate straight out and hold 3 sec. Knee and hips stay still",AD,"https://youtube.com/shorts/A6edtaVdf4M"],
-    ["Step-down, 3 sec down","2 × 6 each leg","Knee over your second toe, hips level, heel taps lightly",AD,S("step down exercise knee control")]]}
+    ["Half-kneeling windmill","2 × 5 each side","Arm straight up, eyes on it, slide down, open your chest, come up slow. Easy? Hold a light dumbbell up top",FMF,"https://www.youtube.com/watch?v=uJvyRwHdFsg&t=13s"],
+    ["Slow boxer's turn, no weight","2 × 10 each side","Boxing stance, arms crossed on your chest. Pivot the back foot, hip turns, then ribs, then shoulders. Stop and hold 1 sec. Teach the order before you add speed. Let the back foot spin: never twist on a planted foot","",S("boxing hip rotation drill pivot back foot")]]}
   ]},
 ];
+/* ---------- The clock: how long each block REALLY takes ----------
+   Each exercise = [seconds of work, seconds to walk over / set up / unrack, sets (only if it isn't in a superset)].
+   Work covers BOTH sides, at the speed written in the exercise (3 sec down = about 4–5 sec a rep).
+   n = rounds, rest = rest after the last hard set, pre = warm-up sets with their plate changes, more = anything extra once.
+   Weight changes and "between sets" moves happen INSIDE the rest, so they add nothing.
+   Block minutes, day minutes and the finish time are all added up from here. Change a number, everything follows. */
+const WALK = 30; /* seconds to get to the next station */
+const CLOCK = {
+ tue:{"Set Up":{sec:60}, "Warm-Up":{r:[[54,8],[32,6],[48,10],[32,10]]}, "Handstand Push-Up":{r:[[30,10,1],[24,12,3]]},
+  "Incline Bench":{n:4,rest:120,pre:150,r:[[32,8],[42,10],[30,6]]}, "Pull-Ups":{n:4,rest:90,more:15,r:[[36,6],[30,8]]},
+  "Shoulders":{n:3,rest:30,more:20,r:[[56,10],[58,12]]}, "Cool-Down":{r:[[60,5]]}, "Extra Time":{n:2,rest:30,r:[[116,25],[35,10],[90,20]]}},
+ wed:{"Set Up":{sec:60}, "Warm-Up":{r:[[75,5],[30,8],[50,8],[56,6],[36,8]]}, "Jumps":{r:[[15,5,2],[15,5,4]]},
+  "Squat":{n:3,rest:120,pre:150,r:[[25,10],[45,20],[64,10]]}, "Single-Leg":{n:3,rest:45,r:[[72,18],[64,22],[30,6]]},
+  "Core":{r:[[78,10,2]]}, "Cool-Down":{r:[[90,8]]}, "Extra Time":{r:[[80,20,2]]}},
+ thu:{"Set Up":{sec:60}, "Warm-Up":{r:[[48,8],[52,8],[60,8]]}, "Handstand":{r:[[45,10,2]]},
+  "Pike Press":{n:4,rest:60,r:[[33,10],[65,22],[40,8]]}, "Back + Press":{n:3,rest:30,r:[[78,12],[81,34]]},
+  "Drop Sets":{n:3,rest:45,r:[[75,15],[70,25],[24,2]]}, "Cool-Down":{r:[[60,12]]}, "Extra Time":{n:2,rest:45,r:[[60,15],[90,20]]}},
+ fri:{"Set Up":{sec:60}, "Warm-Up":{r:[[75,5],[36,6],[50,8],[32,10],[36,6]]}, "Jumps":{r:[[21,4,3]]},
+  "Zercher Squat":{n:3,rest:150,pre:155,r:[[30,12],[40,15]]}, "One-Leg Squats":{n:3,rest:45,r:[[50,18],[72,18],[30,8]]},
+  "Curls":{n:3,rest:45,r:[[55,8],[36,10],[15,8]]}, "Core":{n:2,rest:30,r:[[35,10],[72,24]]}, "Cool-Down":{r:[[90,8]]}},
+ sat:{"Set Up":{sec:60}, "Warm-Up":{r:[[30,8],[32,6],[32,10]]}, "Bench":{sec:178+116+40+4*(24+24)+3*120+180+30, n:5,rest:120,r:[[25,8],[24,24],[40,8]]},
+  "Back":{n:3,rest:75,r:[[54,14],[60,18],[32,10]]}, "Shoulders":{n:3,rest:45,r:[[108,14],[35,14]]},
+  "Cool-Down":{r:[[45,8]]}, "Extra Time":{n:2,rest:45,r:[[60,18],[50,22],[60,20]]}},
+ sun:{"Set Up":{sec:60}, "7 Postures":{r:[[25,0,3],[10,0,3],[10,0,3],[10,0,3],[25,0,3],[25,0,3],[10,0,3]]},
+  "Hips":{r:[[80,3,2],[140,12,1]]}, "Hips 2":{r:[[140,12,1],[70,8,1]]}, "Hip Strength":{r:[[64,6,2],[60,6,2],[84,6,2]]},
+  "Shoulders + Chest":{r:[[80,8,2],[60,8,2]]}, "Feet + Balance":{r:[[75,8,1],[50,5,2],[54,6,2]]}, "Extra Time":{r:[[45,8,2],[60,5,2],[60,6,2]]}},
+ flow1:{"Hips":{r:[[75,6,2],[180,12,1]]}, "Hips 2":{r:[[140,12,1],[45,8,2]]}, "Hip Strength":{r:[[15,5,3],[64,8,2],[40,5,2],[35,5,2]]}},
+ flow2:{"Hips":{r:[[90,6,2],[220,12,1]]}, "Hips 2":{r:[[180,12,1],[40,5,2]]}, "Hip Strength":{r:[[15,5,4],[45,8,1],[64,8,2],[56,6,2]]}}
+};
+DAYS.forEach(d=>d.blocks.forEach(b=>{ b.t=(CLOCK[d.id]||{})[b.h]; }));
 /* Sunday hips follow Flow Motion Fitness's own 12 weeks. The app moves to the next part by date. */
 const FLOW = [
  {name:"Weeks 1–4", from:"2026-12-14"},
  {name:"Weeks 5–8", from:"2027-01-11", blocks:[
-  {rest:30, h:"Hips", m:"5 min", rows:[
+  {rest:15, h:"Hips", m:"5 min", rows:[
    ["Half-frog internal rotations","2 × 15 each side","On your stomach, knee out to the side at 90°. Knee stays down, lift the foot",FMF,YT("5_d27KFUqu0")],
    ["90/90 back-leg press + lift","30-sec hold, then 3 × (10 sec press, 10 sec lift) each side","Press the foot down, then lift it. Knee stays down",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg&t=29s"]]},
-  {rest:30, h:"Hips 2", m:"4 min", rows:[
+  {rest:15, h:"Hips 2", m:"4 min", rows:[
    ["90/90 front-leg press + lift","30-sec hold, then 2 × (10 sec press, 10 sec lift) each side","Chest tall over the front shin. Press down, then lift the ankle",FMF,"https://www.youtube.com/watch?v=JykbSjWBLbY&t=24s"],
    ["Butterfly reps, light weight","2 × 15","Hands or a 5 lb plate on each knee. Let the knees drop slowly, then lift them against the weight",FMF,"https://www.youtube.com/watch?v=v6flg-oCNNc&t=3s"]]},
-  {rest:30, h:"Hip Strength", m:"7 min", rows:[
+  {rest:15, h:"Hip Strength", m:"7 min", rows:[
    ["Middle split hold","3 × 10 sec squeezes","Hands down, feet wide. Squeeze the floor together, relax, slide a little wider. Starts at 3:05",FMF,"https://www.youtube.com/watch?v=0NiV7JjiGy4&t=185s"],
    ["Cossack squats, light weight","2 × 8 each side @ 10–20 lb","Hold it at your chest. Stop at a 90° knee",FMF,"https://www.youtube.com/watch?v=nNJb8fIqTTo&t=20s"],
    ["Doggies, 3-sec hold","2 × 5 each side","Hands and knees, lift the bent leg out to the side, hips level, hold",AH,"https://youtu.be/lwxlCzVtjWk"],
    ["Side leg raise hold","2 × 10 sec each side, then 5 reps","Lie on your side, top leg straight and slightly behind you, hold it high",FMF,YT("bnNGmOAPKYU")]]}]},
  {name:"Weeks 9–12", from:"2027-02-08", blocks:[
-  {rest:30, h:"Hips", m:"5 min", rows:[
+  {rest:15, h:"Hips", m:"5 min", rows:[
    ["Half-frog internal rotations + hold","2 × 12 each side, then a 15-sec hold","Knee down, foot high. Hold the last rep",FMF,YT("5_d27KFUqu0")],
    ["90/90 back-leg press + lift","30-sec hold, then 4 × (10 sec press, 10 sec lift) each side","No hands on the floor if you can",FMF,"https://www.youtube.com/watch?v=RqjzWBqXYSg&t=29s"]]},
-  {rest:30, h:"Hips 2", m:"4 min", rows:[
+  {rest:15, h:"Hips 2", m:"4 min", rows:[
    ["90/90 front-leg press + lift","30-sec hold, then 3 × (10 sec press, 10 sec lift) each side","Lift the ankle without leaning away",FMF,"https://www.youtube.com/watch?v=JykbSjWBLbY&t=24s"],
    ["L hip stretch","2 × 4 each way","Slow, no bouncing",AH,"https://youtu.be/Nt_c2GZ27YQ"]]},
-  {rest:30, h:"Hip Strength", m:"7 min", rows:[
+  {rest:15, h:"Hip Strength", m:"7 min", rows:[
    ["Middle split hold","4 × 10 sec squeezes","A little wider each round. Starts at 3:05",FMF,"https://www.youtube.com/watch?v=0NiV7JjiGy4&t=185s"],
    ["Straddle lift-offs + circles","2 × 5 lifts, then 2 circles each way","Sit with your legs wide, hands in front, lift your heels an inch",FMF,YT("DP41s_O63AA")],
    ["Hip extension slides","2 × 6–8 each side","Slow slide back, hips square, pull yourself back up with the front leg. Stop at a 90° front knee",FMF,YT("P6_Zhm8WHBQ")],
    ["Inner-thigh + hamstring active stretch","2 × 8 each side","Slow and controlled, flat back",FMF,YT("OWXpiQugLds")]]}]}];
 { const now=new Date(), today=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0")+"-"+String(now.getDate()).padStart(2,"0");
   const f=[...FLOW].reverse().find(x=>today>=x.from)||FLOW[0], sun=DAYS.find(d=>d.id==="sun"); sun.kicker="Sunday · Home · "+f.name;
-  if(f.blocks) f.blocks.forEach(b=>{ const i=sun.blocks.findIndex(x=>x.h===b.h); if(i>=0) sun.blocks[i]=b; }); }
+  if(f.blocks) f.blocks.forEach(b=>{ b.t=CLOCK["flow"+FLOW.indexOf(f)][b.h]; const i=sun.blocks.findIndex(x=>x.h===b.h); if(i>=0) sun.blocks[i]=b; }); }
 /* Saved for later: exercises Big RPJ wants to add in the future. Not on any day yet. */
 const SAVED_EXERCISES = [
  ["Lateral ankle pops","2 × 10 each ankle · bodyweight","Functional Training jump primer (saved for the next leg day). Quick and springy, small bounces off the ball of the foot, side to side. The bounce comes from your ankle",AD,"https://youtube.com/shorts/KlBF-L7wmhE"],
@@ -1103,9 +1135,9 @@ function exRest(b, r){
   const base = REST_RULES.find(x=>x[0].test(b.h))[1];
   if(base===0) return 0;
   const m = String(r[2]||"").match(/rest (\d+) sec/i); if(m) return +m[1];
+  if(b.rest) return b.rest;
   if(/functional/i.test(b.h)) return 30;
   if(/hip strength/i.test(b.h)) return 30;
-  if(b.rest) return b.rest;
   const n = r[0];
   if(/jump|bound|hop/i.test(n)) return 60;
   if(/bench press|back squat|zercher|weighted pull|^set \d|hip thrust|slow pull/i.test(n)) return 120;
@@ -1119,12 +1151,25 @@ function restPlan(b){
   return b.rows.map((r,i)=>{
     const t=r[5];
     if(!t) return {sec:exRest(b,r)};
-    const idx=groups[t[0]], last=idx.reduce((a,j)=>(+b.rows[j][5].slice(1)>=+b.rows[a][5].slice(1)?j:a), idx[0]);
+    const all=groups[t[0]], inside=/^Between sets/.test(r[0]), hard=all.filter(j=>!/^Between sets/.test(b.rows[j][0])), idx=hard.length?hard:all;
+    if(inside && hard.length) return {sec:0, inside:true};
+    const after=all.map(j=>b.rows[j]).find(x=>/^Between sets/.test(x[0])), fill=after?rowName(after[0]):"";
+    const last=idx.reduce((a,j)=>(+b.rows[j][5].slice(1)>=+b.rows[a][5].slice(1)?j:a), idx[0]);
     if(b.rows[i][5]!==b.rows[last][5]){ const nt=t[0]+(+t.slice(1)+1), nx=b.rows.find(x=>x&&x[5]===nt); return {sec:0, next:nx?nx[0].replace(/^Between sets: /,"").replace(/^./,c=>c.toUpperCase()):nt}; }
-    const nm=String(b.note||"").match(/rest (\d+) (sec|min)/); if(nm) return {sec:+nm[1]*(nm[2]==="min"?60:1)};
-    return {sec:Math.max(...idx.map(j=>exRest(b,b.rows[j])))};
+    if(b.t && b.t.rest) return {sec:b.t.rest, fill};
+    const nm=String(b.note||"").match(/rest (\d+) (sec|min)/); if(nm) return {fill, sec:+nm[1]*(nm[2]==="min"?60:1)};
+    return {fill, sec:Math.max(...idx.map(j=>exRest(b,b.rows[j])))};
   });
 }
+/* Add up one block in seconds. Nothing in CLOCK? Falls back to the written minutes. */
+const roundWork = b => b.rows.reduce((a,r,i)=>a+(/^Between sets/.test(r[0])?0:b.t.r[i][0]+b.t.r[i][1]),0);
+function blockSec(b){ const t=b.t; if(!t) return mins(b.m)*60; if(t.sec) return t.sec; let x=(t.pre||0)+(t.more||0);
+  if(t.n) x += t.n*roundWork(b)+(t.n-1)*t.rest;
+  else { let lastRest=0; b.rows.forEach((r,i)=>{ const [w,mv,sets=1]=t.r[i]; lastRest=exRest(b,r); x+=sets*(w+mv+lastRest); }); x-=lastRest; }
+  return x+(/cool-down/i.test(b.h)?0:WALK); }
+const mmss = s => Math.floor(s/60)+":"+String(Math.round(s%60)).padStart(2,"0");
+function clockLine(b){ const t=b.t; if(!t||!t.n) return ""; if(b.h==="Bench") return "Bench to bench: about 2:45. Rest is 2:00 after the pull-ups, 3:00 before the 275.";
+  const w=roundWork(b); return `${t.n} rounds: about ${mmss(w)} working + ${mmss(t.rest)} rest${t.pre?`, after ${mmss(t.pre)} of warm-up sets`:""}`; }
 const restFor = b => { const r = REST_RULES.find(x=>x[0].test(b.h)); return {sec: b.rest ?? r[1], why: r[2]}; };
 const mins = t => { const m = String(t||"").match(/(\d+)/); return m ? +m[1] : 0; };
 /* ---------- storage: db when available, this phone otherwise ---------- */
@@ -1151,6 +1196,8 @@ const PREF_KEYS=/^hy1-(mode|theme|palette|pal-v3|upd)$/;
   if(has){ backupSoon(); return; }
   try{ const b=await HYDB.get(); if(b && b.data && Object.keys(b.data).some(k=>!PREF_KEYS.test(k))){ Object.entries(b.data).forEach(([k,v])=>{ try{ localStorage.setItem(k,v); }catch(e){} }); location.reload(); } }catch(e){}
 })();
+/* Fill in the real minutes: every block, then the whole day (Extra Time is not counted). */
+DAYS.forEach(d=>{ if(!CLOCK[d.id]||!d.blocks.some(b=>b.t)) return; let x=0; d.blocks.forEach(b=>{ const q=blockSec(b); b.m=Math.max(1,Math.round(q/60))+" min"; if(!b.opt) x+=q; }); d.sec=x; d.time=Math.round(x/60)+" min"; });
 const local = { get(k){try{return JSON.parse(localStorage.getItem(k)||"null")}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v)); backupSoon();}catch(e){}} };
 function weekKey(d){ d=d||new Date(); const m=new Date(d.getFullYear(),d.getMonth(),d.getDate()-((d.getDay()+6)%7)); return m.getFullYear()+"-"+String(m.getMonth()+1).padStart(2,"0")+"-"+String(m.getDate()).padStart(2,"0"); }
 function weekLabel(k){ const [y,mo,da]=k.split("-").map(Number); return "Week of "+new Date(y,mo-1,da).toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}); }
@@ -1231,9 +1278,9 @@ function rowHTML(prefix, key, r, d, loggable, rp){
   const logv = logList((d.logs||{})[key]);
   const lead = r[5] && /1$/.test(r[5]), link = rp && rp.next;
   const media = (r[3]||r[4]) ? `<div class="meta">${r[4]?`<a class="vid" href="${esc(r[4])}" target="_blank" rel="noopener">${r[4].includes("results?search")?"Find video":"Watch video"}</a>`:""}${r[3]?`<span class="src">${esc(r[3])}</span>`:""}</div>` : "";
-  const ssEnd = r[5] && rp && rp.sec;
+  const ssEnd = r[5] && rp && rp.sec, fill = rp && rp.fill ? rp.fill.replace(/[:,].*$/,"") : "";
   const rest = rp&&rp.sec ? `<div class="meta">${tpair("rest", rp.sec, (ssEnd?"Round done · Rest ":"Rest ")+fmt(rp.sec))}</div>` : link ? `<div class="flow">No rest. Straight into ${esc(rp.next)}</div>` : "";
-  const cue = link ? `<span class="cue go">No rest → straight into ${esc(rp.next)}</span>` : ssEnd ? `<span class="cue rest">Rest ${fmt(rp.sec)} now, then next round</span>` : "";
+  const cue = link ? `<span class="cue go">No rest → straight into ${esc(rp.next)}</span>` : ssEnd ? `<span class="cue rest">Rest ${fmt(rp.sec)} starts now${fill?` · ${esc(fill)} inside it`:""}</span>` : rp&&rp.inside ? `<span class="cue rest">Inside the rest, then set up your next set</span>` : "";
   const detail = `${r[2]?`<div class="how">${esc(r[2])}</div>`:""}${loggable?logHTML(prefix,key,logv):""}${media}${rest}`;
   return `<div class="row${on?" is-done":""}${link?" link":""}${r[5]?" in-ss":""}${openRows.has(cid)?" open":""}${detail?"":" bare"}"><input type="checkbox" id="${cid}" data-k="${key}"${on?" checked":""} aria-label="Done: ${esc(rowName(r[0]))}"><div class="t"><button type="button" class="rowhead" data-row="${cid}" aria-label="${esc(rowName(r[0]))}, show details">${lead?`<span class="sslbl">Superset</span>`:""}<span class="name">${esc(rowName(r[0]))}</span><span class="dose">${esc(r[1])}</span>${cue}</button>${detail?`<div class="detail">${detail}</div>`:""}</div></div>`;
 }
@@ -1246,7 +1293,7 @@ function refocus(scroll){
 }
 function wire(id, total){
   const d = docOf(id);
-  const upd = ()=>{ const n=Object.values(d.checks||{}).filter(Boolean).length; const f=document.getElementById("barfill"); if(f){ f.style.width=(total?Math.min(100,n/total*100):0)+"%"; document.getElementById("count").textContent=n+" / "+total; } };
+  const upd = ()=>{ const n=Object.values(d.checks||{}).filter(Boolean).length; const f=document.getElementById("barfill"); if(f){ f.style.width=(total?Math.min(100,n/total*100):0)+"%"; document.getElementById("count").textContent=Math.min(n,total)+" / "+total; } };
   app.querySelectorAll('.row input[type=checkbox]').forEach(cb=>cb.addEventListener("change",()=>{
     d.checks = d.checks||{}; d.checks[cb.dataset.k]=cb.checked; cb.closest(".row").classList.toggle("is-done",cb.checked); upd(); save(id); refocus(cb.checked);
   }));
@@ -1259,11 +1306,12 @@ function wire(id, total){
 
 function renderDay(day){
   const d = docOf(day.id);
-  const rowCount = day.blocks.reduce((a,b)=>a+b.rows.length,0);
+  const rowCount = day.blocks.reduce((a,b)=>a+(b.opt?0:b.rows.length),0);
   const plan = PLAN_BY_DAY[day.id], night = NIGHT_BY_DAY[day.id], K = keysFor(day.blocks);
   const valid = new Set(K.flat()); Object.keys(d.checks||{}).forEach(k=>{ if(!valid.has(k)) delete d.checks[k]; });
-  let h = `<div class="dayhead"><div class="kicker">${esc(day.kicker)}</div><h2 class="type"><span class="ty ${day.title.toLowerCase()}">${esc(day.title)}</span></h2>${rowCount?`<div class="spec"><div><b>${mins(day.time)||"–"}</b><span>min</span></div><div><b>${rowCount}</b><span>moves</span></div><div><b>${day.blocks.filter(b=>b.rows.length).length}</b><span>blocks</span></div></div>`:`<p>${esc(day.time)}</p>`}`;
+  let h = `<div class="dayhead"><div class="kicker">${esc(day.kicker)}</div><h2 class="type"><span class="ty ${day.title.toLowerCase()}">${esc(day.title)}</span></h2>${rowCount?`<div class="spec"><div><b>${mins(day.time)||"–"}</b><span>min</span></div><div><b>${rowCount}</b><span>moves</span></div><div><b>${day.blocks.filter(b=>b.rows.length&&!b.opt).length}</b><span>blocks</span></div></div>`:`<p>${esc(day.time)}</p>`}`;
   if(rowCount){ const on = W.finish && W.dayId===day.id; h += on ? `<button class="btn startw" id="startw" type="button" style="margin-top:12px;width:100%">Workout running · finish by ${clock(new Date(W.finish))} · tap to end</button>` : `<div class="startpair"><button class="btn" id="startw" type="button">▶ Start · finish by ${clock(new Date(Date.now()+mins(day.time)*60000))}</button><button class="btn" id="startios" type="button" aria-label="iPhone finish alarm only">${IC_PHONE}</button></div>`; }
+  if(d.took && rowCount) h += `<p class="note">Last time: ${d.took.actual} min real, ${d.took.planned} planned.</p>`;
   if(rowCount) h += `<div class="progress"><div class="bar"><i id="barfill"></i></div><b id="count">0 / ${rowCount}</b></div>`;
   h += `<div class="after"><div class="pill" style="background:var(--accent-soft)"><strong style="color:var(--accent)">Morning</strong><span><a href="#morning" data-go="morning" style="color:var(--accent);font-weight:700">open</a></span></div><div class="pill"><strong>Tonight</strong><span>${night?(night==="a"?"Night A · 5 min":"Night B · 10 min"):"Rest night"}${PUSH_BY_DAY[day.id]?" + 100 push-ups":""} + breathing · <a href="#night" data-go="night" style="color:var(--warm);font-weight:700">open</a></span></div></div></div>`;
   if((plan&&PLANS[plan]) || d.am || d.cal){ const am=d.am||"", pl=plan&&PLANS[plan]; h += `<section class="block"><h3>StairMaster${pl?` <small>${esc(pl.h)}</small>`:""}</h3>${pl?`<p class="note">${esc(day.stair[1]?day.stair[1].charAt(0).toUpperCase()+day.stair[1].slice(1)+". ":"")}Plan and level timer are in the Stair tab.</p>`:""}<div class="seg"><button type="button" data-am="went" aria-pressed="${am==="went"}">Went ✓</button><button type="button" data-am="skip" aria-pressed="${am==="skip"}">Didn't go</button></div><div class="field" style="margin-top:8px"><label for="cal">Calories</label><input id="cal" inputmode="numeric" placeholder="from the machine" value="${esc(d.cal||"")}"></div></section>`; }
@@ -1272,6 +1320,7 @@ function renderDay(day){
     const rpl = restPlan(b), bm = mins(b.m);
     h += `<section class="block"><h3>${esc(b.h)}${b.m?` <small>${esc(b.m)}</small>`:""}</h3>`;
     if(bm) h += `<div class="tbar">${tpair("block", bm*60, bm+":00 block", b.h)}</div>`;
+    const cl = clockLine(b); if(cl) h += `<p class="note">${esc(cl)}</p>`;
     const pull = b.guide || b.rows.some(r=>r && /pull-ups?\b/i.test(r[0]) && !/scapular/i.test(r[0]));
     if(!b.rows.length) h += b.note?`<p class="note">${esc(flowNote(b.note))}</p>`:"";
     else if(b.note||b.info||pull) h += `<details class="guide more"><summary>Details</summary>${b.note?`<p>${esc(flowNote(b.note))}</p>`:""}${b.info?`<h4>${esc(b.info[0])}</h4>${b.info[1]}`:""}${pull?`<h4>Pull-ups</h4>${PULL_GUIDE}`:""}</details>`;
@@ -1285,7 +1334,7 @@ function renderDay(day){
   const xi=document.getElementById("xname"), xadd=()=>{ const v=xi.value.trim(); if(!v) return; d.extra=d.extra||[]; d.extra.push({id:String(Date.now()), name:v}); save(day.id); const y=scrollY; renderDay(day); scrollTo(0,y); setTimeout(()=>{ const t=app.querySelector(`input[data-log="x-${d.extra[d.extra.length-1].id}"]`); t?.focus(); },50); };
   document.getElementById("xadd")?.addEventListener("click",xadd); xi?.addEventListener("keydown",e=>{ if(e.key==="Enter"){ e.preventDefault(); xadd(); } });
   app.querySelectorAll("[data-rmx]").forEach(b=>b.addEventListener("click",()=>{ if(!confirm("Remove this exercise and its log?")) return; d.extra=(d.extra||[]).filter(x=>x.id!==b.dataset.rmx); delete d.logs["x-"+b.dataset.rmx]; save(day.id); const y=scrollY; renderDay(day); scrollTo(0,y); }));
-  document.getElementById("startw")?.addEventListener("click",()=>{ if(W.finish && W.dayId===day.id){ if(confirm("End this workout?")) stopAll(); } else startWorkout(day, false); renderDay(day); });
+  document.getElementById("startw")?.addEventListener("click",()=>{ if(W.finish && W.dayId===day.id){ if(confirm("End this workout?")){ saveTook(); stopAll(); } } else startWorkout(day, false); renderDay(day); });
   document.getElementById("startios")?.addEventListener("click",()=>{ const fin=new Date(Date.now()+mins(day.time)*60000); location.href="shortcuts://run-shortcut?name="+encodeURIComponent(finishShortcut)+"&input=text&text="+encodeURIComponent(`${clock(fin)} · ${day.chip} workout done`); });
   document.getElementById("swapbtn")?.addEventListener("click",()=>{ toggleSwap(); render(day.id); });
   wireTimers();
@@ -1422,7 +1471,9 @@ function startBlock(name, sec, ios){ unlockAudio(); W.block={name, end:Date.now(
 function stopAll(){ W.block=null; W.rest=null; W.finish=0; W.dayId=null; saveW(); try{ wlock?.release(); }catch(e){} wlock=null; dockTick(); }
 function startRest(sec, ios){ unlockAudio(); W.rest={end:Date.now()+sec*1000, len:sec, warned:false}; W.lastRest=sec; saveW(); keepAwake(); dockTick(); if(ios) setTimeout(()=>phoneTimer(sec), 150); }
 let finishShortcut = local.get("hy1-finish-shortcut") || "Stair Timer";
-function startWorkout(day, ios){ unlockAudio(); W.finish=Date.now()+mins(day.time)*60000; W.dayId=day.id; W.finishWarned=false; saveW(); keepAwake(); dockTick();
+/* End saves how long the workout really took, so the clock can be corrected with your own numbers. Goes out with Copy this week. */
+function saveTook(){ const day=DAYS.find(d=>d.id===W.dayId); if(!day||!W.began) return; const m=Math.round((Date.now()-W.began)/60000); if(m<10||m>150) return; const d=docOf(day.id); d.took={day:day.title, date:ymd(new Date()), planned:mins(day.time), actual:m}; save(day.id); }
+function startWorkout(day, ios){ unlockAudio(); W.began=Date.now(); W.finish=Date.now()+mins(day.time)*60000; W.dayId=day.id; W.finishWarned=false; saveW(); keepAwake(); dockTick();
   if(ios) setTimeout(()=>{ location.href="shortcuts://run-shortcut?name="+encodeURIComponent(finishShortcut)+"&input=text&text="+encodeURIComponent(`${clock(new Date(W.finish))} · ${day.chip} workout done`); },150); }
 /* Two buttons per timer: 🔔 runs in the app, ⏰ also starts your iPhone Clock timer through the Start Timer shortcut. */
 const IC_TIMER = `<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9.5 2.5h5"/></svg>`;
@@ -1437,7 +1488,7 @@ function dockTick(){
   if(W.finish && W.finish<=now && !W.finishWarned){ W.finishWarned=true; saveW(); alarm(4); }
   if(!W.block && !W.rest && !W.finish){ if(el) el.remove(); document.body.classList.remove("docked"); return; }
   if(!el){ el=document.createElement("div"); el.id="dock"; el.className="dock"; el.setAttribute("role","timer"); document.body.appendChild(el); document.body.classList.add("docked");
-    el.addEventListener("click",e=>{ const a=e.target.dataset.act; if(!a) return; if(a==="rest") startRest(W.lastRest||60, false); if(a==="skip"){ W.rest=null; saveW(); dockTick(); } if(a==="stop"){ if(!W.finish || confirm("End this workout?")){ stopAll(); if(DAYS.some(d=>d.id===current)) render(current); } } }); }
+    el.addEventListener("click",e=>{ const a=e.target.dataset.act; if(!a) return; if(a==="rest") startRest(W.lastRest||60, false); if(a==="skip"){ W.rest=null; saveW(); dockTick(); } if(a==="stop"){ if(!W.finish || confirm("End this workout?")){ saveTook(); stopAll(); if(DAYS.some(d=>d.id===current)) render(current); } } }); }
   let main, cls="", label;
   const fin = W.finish ? (W.finish>now ? `Finish by ${clock(new Date(W.finish))} · ${fmt((W.finish-now)/1000)} left` : `Past finish time · +${fmt((now-W.finish)/1000)}`) : "";
   if(W.rest){ main=fmt((W.rest.end-now)/1000); cls="rest"; label="Rest · go at 0"; }
@@ -1750,7 +1801,7 @@ const PLAN = [
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-23", id:"wed", chip:"Wed", title:"Upper + Math + AI from the Ground Up", note:"Lift this morning, stairs tonight, then two short study blocks.", items:[
-  ["Morning","45 min","Upper","Tuesday's workout.","lift","wed"],
+  ["Morning","44 min","Upper","Tuesday's workout.","lift","wed"],
   ["4:15 PM","~28 min","Drive home","No nap.","life",""],
   ["7:10 PM","35 min","StairMaster","35-min climb.","cardio","stair"],
   ["8:00 PM","","Shower + eat","No nap. Straight to the desk after.","life",""],
@@ -1760,7 +1811,7 @@ const PLAN = [
   ["10:00 PM","10 min","Night B","Lights out by 11:30.","life","night"],,
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
  {date:"2026-12-24", id:"thu", chip:"Thu", title:"Christmas Eve · Lower + AI (floor day)", note:"Floor day: 15 minutes minimum, 30 if you can. Then enjoy the night.", items:[
-  ["Morning","45 min","Lower","Wednesday's workout. No stairs: legs come first.","lift","thu"],
+  ["Morning","43 min","Lower","Wednesday's workout. No stairs: legs come first.","lift","thu"],
   ["Afternoon","15-30 min","AI from the Ground Up","Next A lesson after A3. Floor = redraw the neuron + one gradient step from memory.","study",""],
   ["Evening","","Christmas Eve","Family. Phone down.","free",""],
   ["10:00 PM","~12 min","Night A + 100 push-ups","5-min routine, then 4 × 25 incline push-ups.","life","night"],,
@@ -1790,7 +1841,7 @@ const PLAN = [
   ["9:05 AM","20 min","AWS review","Quiz yourself on this week's lectures.","study",""],
   ["9:30 AM","45 min","Monthly cold evaluation","1 LeetCode problem cold · explain one AI concept by hand · one AI security task · one small debug. Graded ✅/🟡/❌.","study",""],
   ["10:20 AM","15 min","Weekly check-in","More → Copy this week, paste to Claude. Did this week move me toward the job descriptions? Did build piece #1 ship? Set the trip-week plan.","study",""],
-  ["10:45 AM","45 min","Upper","YMCA. Check the Sunday hours first.","lift","sun"],
+  ["10:45 AM","43 min","Upper","YMCA. Check the Sunday hours first.","lift","sun"],
   ["Rest of day","","Free · recover","","free",""],
   ["10:00 PM","5 min","Night A","Trip week next. Bank the reps.","life","night"],
   ["11:30 PM","alarm","Alarm: hard stop","Laptop closed. Lights out. Sleep is part of the plan.","life",""]]},
@@ -1836,7 +1887,7 @@ function renderPlan(){
 const isSwapped = () => local.get("hy1-swap")===weekKey();
 function swapDays(){ const a=DAYS.find(d=>d.id==="thu"), b=DAYS.find(d=>d.id==="fri"); ["title","sub","time","blocks"].forEach(k=>{ [a[k],b[k]]=[b[k],a[k]]; });
   const ta=a.kicker.split(" · ").slice(1), tb=b.kicker.split(" · ").slice(1); a.kicker=["Thursday",...tb].join(" · "); b.kicker=["Friday",...ta].join(" · "); }
-function swapDocs(){ const a=docOf("thu"), b=docOf("fri"); ["checks","logs","extra"].forEach(k=>{ const x=a[k], y=b[k]; a[k]=y||(k==="extra"?[]:{}); b[k]=x||(k==="extra"?[]:{}); }); save("thu"); save("fri"); }
+function swapDocs(){ const a=docOf("thu"), b=docOf("fri"); ["checks","logs","extra","took"].forEach(k=>{ const e=k==="extra"?[]:k==="took"?null:{}, x=a[k], y=b[k]; a[k]=y||e; b[k]=x||e; }); save("thu"); save("fri"); }
 function toggleSwap(){ const on=!isSwapped(); swapDays(); swapDocs(); local.set("hy1-swap", on?weekKey():null); }
 { const sw=local.get("hy1-swap"); if(sw){ if(sw===weekKey()) swapDays(); else { swapDocs(); local.set("hy1-swap",null); } } }
 /* New base week (Dec 22): lifts moved a day earlier, so last week's logged weights move with them. Backed up first. */
@@ -1849,7 +1900,7 @@ function toggleSwap(){ const on=!isSwapped(); swapDays(); swapDocs(); local.set(
    Checks and logged weights travel with the workout. The normal week comes back by itself on Monday. */
 const SHIFT_WEEK = "2026-12-21", SHIFT_IDS = ["tue","wed","thu","fri","sat","sun"];
 const isShifted = () => weekKey()===SHIFT_WEEK;
-function shiftDocs(back){ const n=SHIFT_IDS.length, old=SHIFT_IDS.map(i=>{ const d=docOf(i); return {checks:d.checks||{}, logs:d.logs||{}, extra:d.extra||[]}; });
+function shiftDocs(back){ const n=SHIFT_IDS.length, old=SHIFT_IDS.map(i=>{ const d=docOf(i); return {checks:d.checks||{}, logs:d.logs||{}, extra:d.extra||[], took:d.took||null}; });
   SHIFT_IDS.forEach((id,i)=>{ Object.assign(docOf(id), old[(i+(back?1:n-1))%n]); save(id); }); }
 { const on=isShifted(), was=local.get("hy1-shift")===SHIFT_WEEK;
   if(on && isSwapped()) toggleSwap();
