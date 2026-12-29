@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-28-trip.1";
+const APP_VERSION = "2026-12-28-trip.2";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1920,12 +1920,12 @@ if(isTrip()){
   /* Reuse an exercise already in the app: name, new sets, superset tag, new how-to (optional) */
   const R = (name, dose, tag, how) => { const r=pool.find(x=>x[0]===name).slice(); r[1]=dose; r[5]=tag; if(how) r[2]=how; return r; };
   const mon = [
-   {h:"Pull-Ups", guide:true, t:{n:4,rest:120,r:[[36,6]]}, note:"4 sets, rest 2 min. Your first set of 9 from a dead hang counts. The slow lowering starts on set 2.", rows:[
-    R("Bodyweight pull-ups","Set 1: 9 done · then 3 × 7–8, 2 sec down","A1","Dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Stop 1 rep before your form breaks")]},
+   {h:"Pull-Ups", guide:true, t:{n:4,rest:120,r:[[36,6]]}, note:"4 sets, rest 2 min. Done: first set 9 from a dead hang, last set 10.", rows:[
+    R("Bodyweight pull-ups","4 sets done · first 9, last 10","A1","Dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Stop 1 rep before your form breaks")]},
    {h:"Leg Warm-Up", t:{r:[[30,8],[36,6],[50,8]]}, note:"You're already warm up top. This wakes up your shins, glutes and hips.", rows:[
     R("Tibialis raise","1 × 15"), R("Glute bridge march","1 × 6 each side"), R("Half-kneeling hip flexor stretch, tucked","25 sec each side")]},
-   {h:"Squat", info:SQUAT_GUIDE, t:{n:3,rest:120,pre:150,r:[[25,10],[64,10]]}, note:"3 sets, rest 2 min. The rotations happen inside the rest. Warm up first: 135 × 5, 185 × 3.", rows:[
-    R("Smith back squat","3 × 5 @ 225 · to your depth line","A1"), R("Between sets: half-frog internal rotations","8 each side · 2-sec hold at the top","A2")]},
+   {h:"Zercher Squat", info:SQUAT_GUIDE, t:{n:3,rest:150,pre:155,r:[[30,12],[40,15]]}, note:"3 sets, rest 2:30. The press + lift happens inside the rest. Warm up first: 135 × 5, 165 × 3.", rows:[
+    R("Smith Zercher squat","3 × 6 @ 200 · to your depth line","A1"), R("Between sets: 90/90 front-leg press + lift","2 rounds each side: press 5 sec, lift 5 sec","A2")]},
    {h:"Single-Leg", t:{n:2,rest:45,r:[[72,18],[64,22]]}, note:"Superset B, 2 rounds, rest 45 sec. Weaker leg first. Two rounds on purpose, so your legs are fresh for the trip.", rows:[
     R("Single-leg dumbbell RDL","2 × 8 each leg @ 40–50 lb","B1"), R("Bulgarian split squat (back foot on the bench)","2 × 8 each leg @ 30–40 lb","B2")]},
    {h:"Arms", t:{n:3,rest:45,r:[[55,8],[45,12]]}, note:"Superset C, 3 rounds, rest 45 sec.", rows:[
@@ -1961,6 +1961,9 @@ if(isTrip()){
     ["mon","tue","wed","thu","fri","sat","sun"].forEach((id,i)=>{ if(i>t){ const d=docOf(id); d.checks={}; d.am=""; d.cal=""; d.push=false; save(id); } });
     if(t===0){ const d=docOf("mon"), k="bodyweight-pull-ups"; d.logs=d.logs||{}; if(!logList(d.logs[k]).length){ d.logs[k]=["Bodyweight × 9 (dead hang)"]; save("mon"); } }
     local.set("hy1-trip",TRIP_WEEK); }
+  if(todayId()==="mon" && local.get("hy1-trip-pull")!==TRIP_WEEK){ const d=docOf("mon"), k="bodyweight-pull-ups", l=logList((d.logs||{})[k]);
+    if(l.length===1 && l[0]==="Bodyweight × 9 (dead hang)"){ d.logs[k]=[...l,"Last set: bodyweight × 10"]; d.checks=d.checks||{}; d.checks[k]=true; save("mon"); }
+    local.set("hy1-trip-pull",TRIP_WEEK); }
 }
 const TABS = [...DAYS.map(d=>({id:d.id, chip:d.chip})), {id:"plan",chip:"Plan"}, {id:"morning",chip:"Morning"}, {id:"night",chip:"Night"}, {id:"stair",chip:"Stair"}, {id:"cali",chip:"Calisthenics"}, {id:"ideas",chip:"Ideas"}, {id:"photos",chip:"Photos"}];
 function todayId(){ return ["sun","mon","tue","wed","thu","fri","sat"][new Date().getDay()]; }
