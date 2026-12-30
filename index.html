@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-28-trip.3";
+const APP_VERSION = "2026-12-29-trip.4";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1919,13 +1919,6 @@ if(isTrip()){
   const D = id => DAYS.find(d=>d.id===id), pool = DAYS.flatMap(d=>d.blocks.flatMap(b=>b.rows));
   /* Reuse an exercise already in the app: name, new sets, superset tag, new how-to (optional) */
   const R = (name, dose, tag, how) => { const r=pool.find(x=>x[0]===name).slice(); r[1]=dose; r[5]=tag; if(how) r[2]=how; return r; };
-  const arms = [
-   {h:"Arms", t:{n:3,rest:45,r:[[55,8],[45,12]]}, note:"Superset C, 3 rounds, rest 45 sec.", rows:[
-    R("Seated dumbbell curl","3 × 10–12 each arm @ 20–25 lb","C1"),
-    ["Cable rope pushdown","3 × 12–15 @ 40–50 lb","Elbows pinned to your ribs. Push down, spread the rope, lock out and squeeze 1 sec, 3 sec up",HAM,S("cable rope triceps pushdown form"),"C2"]]},
-   {h:"Arms Finisher", t:{n:2,rest:45,r:[[36,10],[45,14]]}, note:"Superset D, 2 rounds, rest 45 sec. Finish strong.", rows:[
-    R("Seated hammer curl","2 × 8–10 @ 35 lb","D1"),
-    ["Overhead cable triceps extension (rope)","2 × 12 @ 30–40 lb","Low pulley, face away, rope behind your head. Elbows point forward, ribs down. Full stretch, then lock out",HAM,S("overhead cable triceps extension rope form"),"D2"]]}];
   const mon = [
    {h:"Pull-Ups", guide:true, t:{n:4,rest:120,r:[[36,6]]}, note:"4 sets, rest 2 min. Done: first set 9 from a dead hang, last set 10.", rows:[
     R("Bodyweight pull-ups","4 sets done · first 9, last 10","A1","Dead hang, pool move, crush the bar, chest to the bar, 2 sec down. Stop 1 rep before your form breaks")]},
@@ -1939,8 +1932,22 @@ if(isTrip()){
    {h:"Single-Leg", t:{n:2,rest:45,r:[[72,18],[64,22]]}, note:"Superset B, 2 rounds, rest 45 sec. Weaker leg first. Two rounds on purpose, so your legs are fresh for the trip.", rows:[
     R("Single-leg dumbbell RDL","2 × 8 each leg @ 40–50 lb","B1"), R("Bulgarian split squat (back foot on the bench)","2 × 8 each leg @ 30–40 lb","B2")]},
    {h:"Cool-Down", t:{r:[[90,8]]}, rows:[R("Couch stretch","45 sec each side")]}];
-  const tue = D("tue").blocks.filter(b=>!b.opt).flatMap(b=>b.h==="Incline Bench" ? arms : b.h==="Set Up" ? {...b, note:"Bench and dumbbells out, cable rope ready. Pillows or pads by the wall for handstands. Water first."} : b.h==="Pull-Ups" ? {h:"Row", info:BACK_GUIDE, t:{n:3,rest:45,r:[[78,12]]}, note:"3 sets, rest 45 sec. Pull-ups were Monday and come back Wednesday, so your back gets a row today.", rows:[
-    R("Bent-over cable row, both handles","3 × 12–15 @ up to 50 lb each side","B1")]} : b);
+  const tue = [
+   {h:"Warm-Up", t:{r:[[36,6],[32,8]]}, note:"The StairMaster already warmed you up. This gets your glutes and shoulder blades working.", rows:[
+    R("Glute bridge march","1 × 6 each side"), R("Wall slides","1 × 8")]},
+   {h:"Zercher Squat", info:SQUAT_GUIDE, t:{n:3,rest:120,pre:80,r:[[30,12],[40,15]]}, note:"3 sets, rest 2 min. The press + lift happens inside the rest. Warm up first: 135 × 5.", rows:[
+    R("Smith Zercher squat","3 × 6 @ 165 · to your depth line","A1","Lighter on purpose: you just climbed, and it's the day after Monday's leg work. Skipped Zerchers Monday and feel good? Go 185–200. Bar in your elbow crease, chest tall, 3 sec down, stop above parallel"),
+    R("Between sets: 90/90 front-leg press + lift","2 rounds each side: press 5 sec, lift 5 sec","A2")]},
+   {h:"Single-Leg", t:{n:2,rest:45,r:[[72,18]]}, note:"2 sets, rest 45 sec. Weaker leg first.", rows:[
+    R("Single-leg dumbbell RDL","2 × 8 each leg @ 40 lb","B1")]},
+   {h:"Curls + Shoulders", t:{n:3,rest:30,r:[[55,8],[56,10],[45,12]]}, note:"Superset C, 3 rounds, rest 30 sec. Different muscles each move, so short rest is fine.", rows:[
+    R("Seated dumbbell curl","3 × 10–12 each arm @ 20–25 lb","C1"),
+    R("Crossed cable lateral raise (both arms)","3 × 12–15 @ 10–15 lb each side","C2"),
+    R("Cable face pull","3 × 15 @ 30–40 lb (rope)","C3")]},
+   {h:"Core", info:HLR_GUIDE, t:{n:2,rest:30,r:[[35,10],[90,20]]}, note:"Superset D, 2 rounds, rest 30 sec.", rows:[
+    R("Hanging leg raise, hip curl","2 × 6–8 · 1-sec squeeze, 3 sec down","D1"),
+    R("Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","D2")]},
+   {h:"Cool-Down", t:{r:[[90,8]]}, rows:[R("Couch stretch","45 sec each side")]}];
   const wed = [
    {h:"Set Up", t:{sec:60}, note:"Trip day. Short on purpose: back and core, no heavy legs, then get on the road. Single handle high on the cable.", rows:[]},
    {h:"Warm-Up", t:{r:[[32,6],[52,8],[60,8]]}, rows:[
@@ -1956,7 +1963,7 @@ if(isTrip()){
     R("Couch stretch","45 sec each side"), R("Half split, both legs","45 sec each side")]}];
   const put = (id, o) => { let x=0; o.blocks.forEach(b=>{ if(!b.t) return; const q=blockSec(b); b.m=Math.max(1,Math.round(q/60))+" min"; x+=q; }); if(x) o.time=Math.round(x/60)+" min"; Object.assign(D(id), o); };
   put("mon",{kicker:"Monday · Home", title:"Lower + Incline", blocks:mon, stair:["30-min max burn","only if your legs have it after the lift"]});
-  put("tue",{kicker:"Tuesday · Home", title:"Upper + Arms", blocks:tue});
+  put("tue",{kicker:"Tuesday · Home", title:"Lower + Arms", blocks:tue, stair:["35-min climb","first, then this workout"]});
   put("wed",{kicker:"Wednesday · Home · Trip day", title:"Upper", blocks:wed});
   [["thu","Thursday"],["fri","Friday"],["sat","Saturday"],["sun","Sunday"]].forEach(([id,n])=>{ PLAN_BY_DAY[id]=null; PUSH_BY_DAY[id]=false;
     put(id,{kicker:n+" · Trip", title:"Rest", time:"Rest day", stair:["Off",""], blocks:[{h:"Today",m:"",note:"The work is done. Enjoy the trip. The normal week starts Monday.",rows:[]}]}); });
