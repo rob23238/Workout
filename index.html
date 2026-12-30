@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-29-trip.4";
+const APP_VERSION = "2026-12-29-trip.5";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1949,18 +1949,18 @@ if(isTrip()){
     R("Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","D2")]},
    {h:"Cool-Down", t:{r:[[90,8]]}, rows:[R("Couch stretch","45 sec each side")]}];
   const wed = [
-   {h:"Set Up", t:{sec:60}, note:"Trip day. Short on purpose: back and core, no heavy legs, then get on the road. Single handle high on the cable.", rows:[]},
-   {h:"Warm-Up", t:{r:[[32,6],[52,8],[60,8]]}, rows:[
-    R("Wall slides","1 × 8"), R("Band external rotation, elbows in","1 × 15 · 2-sec squeeze"), R("Dead bug, low back glued down","1 × 6 each side")]},
-   {h:"Pull-Ups", guide:true, t:{n:4,rest:90,r:[[24,8],[40,8]]}, note:"4 sets, rest 90 sec. Easy and perfect. Leave 3 or more reps in the tank.", rows:[
-    R("Bodyweight pull-ups","4 × 6 · chest to the bar","A1","Dead hang, pool move, crush the bar, 2 sec down. Every rep looks the same"),
-    R("Between sets: hands-and-knees rotation, hand behind head","4 each side · 2-sec hold open","A2","Shift your hips back a few inches so your low back stays out of it. Elbow to the floor, then open to the ceiling as far as you can and hold it there")]},
-   {h:"Back + Abs", info:HLR_GUIDE, t:{n:3,rest:45,r:[[116,25],[35,10]]}, note:"Superset B, 3 rounds, rest 45 sec.", rows:[
-    R("Half-kneeling one-arm cable pulldown","3 × 10–12 each arm @ 40–50 lb","B1"), R("Hanging leg raise, hip curl","3 × 6–8 · 1-sec squeeze, 3 sec down","B2")]},
-   {h:"Core", t:{n:2,rest:30,r:[[78,10],[80,20]]}, note:"Superset C, 2 rounds, rest 30 sec.", rows:[
-    R("Cable crunch, heavy","2 × 12–15 @ up to 50 lb","C1","Your home stack stops at 50, so make 50 feel heavy: ribs toward hips, 3-sec squeeze, 3 sec up, hips still"), R("Cable Pallof press","2 × 10 each side · 2-sec hold","C2")]},
-   {h:"Cool-Down", t:{r:[[90,8],[90,8]]}, note:"Open your hips before you sit in the car.", rows:[
-    R("Couch stretch","45 sec each side"), R("Half split, both legs","45 sec each side")]}];
+   {h:"Warm-Up", t:{r:[[30,6],[32,6]]}, note:"Trip day. Get in, get out, get on the road.", rows:[
+    R("Band pull-aparts + chin tuck","1 × 15"), R("Wall slides","1 × 8")]},
+   {h:"Handstand", t:{r:[[30,10,2]]}, rows:[
+    R("Wall handstand hold","2 × 30 sec",undefined,"Arms locked, push the floor away, ribs down, glutes tight. Rest 30 sec")]},
+   {h:"Bench + Pull-Ups", info:BENCH_GUIDE, guide:true, t:{n:3,rest:90,pre:120,r:[[22,10],[24,12]]}, note:"Superset A, 3 rounds, rest 90 sec. Warm up first: 135 × 8, 185 × 4. No heavy top set today.", rows:[
+    ["Smith bench press","3 × 6 @ 225","Stoppers set. Shoulder blades pinched, 2 sec down to your lower chest, drive up fast. Leave 2 reps in the tank. Chest still sore from Monday? Use 205",HAM,S("smith machine bench press form"),"A1"],
+    R("Bodyweight pull-ups","3 × 6 · easy and clean","A2","Dead hang, pool move, crush the bar, 2 sec down. Every rep looks the same")]},
+   {h:"Core", t:{n:2,rest:30,r:[[50,10],[64,15],[42,8]]}, note:"Superset B, 2 rounds, rest 30 sec.", rows:[
+    R("Cable crunch, heavy","2 × 12 @ up to 50 lb","B1","Ribs toward hips, squeeze 1 sec, slow on the way up, hips still"),
+    R("Cable Pallof press","2 × 8 each side · 2-sec hold","B2"), R("Dead bug, low back glued down","2 × 6 each side","B3")]},
+   {h:"Cool-Down", t:{r:[[50,8]]}, note:"Open your hips before you sit in the car.", rows:[
+    R("Half-kneeling hip flexor stretch, tucked","25 sec each side")]}];
   const put = (id, o) => { let x=0; o.blocks.forEach(b=>{ if(!b.t) return; const q=blockSec(b); b.m=Math.max(1,Math.round(q/60))+" min"; x+=q; }); if(x) o.time=Math.round(x/60)+" min"; Object.assign(D(id), o); };
   put("mon",{kicker:"Monday · Home", title:"Lower + Incline", blocks:mon, stair:["30-min max burn","only if your legs have it after the lift"]});
   put("tue",{kicker:"Tuesday · Home", title:"Lower + Arms", blocks:tue, stair:["35-min climb","first, then this workout"]});
