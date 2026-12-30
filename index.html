@@ -625,7 +625,7 @@ section.block:first-of-type::before{top:54px}
   <p class="sheet-quote">“The will must be stronger than the skill.”<cite>Muhammad Ali</cite></p>
 </div>
 <script>
-const APP_VERSION = "2026-12-29-trip.5";
+const APP_VERSION = "2026-12-29-trip.6";
 const S = q => "https://www.youtube.com/results?search_query=" + encodeURIComponent(q);
 const GOATA = "GOATA-style foot work", AD = "Functional Training", AH = "Functional Training · Hips", AC = "Functional Training · Core", FMF = "Flow Motion Fitness", HAM = "Hampton football", LW = "LW Calisthenics", MINE = "Your routine", WD = "Your hip Word doc";
 const PULL_GUIDE = `
@@ -1131,7 +1131,7 @@ const REST_RULES = [
    Heavy compound 2 min · calisthenics 90 sec · accessories 60 sec · core 45 sec · drills 30 sec · warm-ups/mobility none.
    An explicit "rest N sec" in the how-to text wins. */
 function exRest(b, r){
-  if(/^Between sets/.test(r[0])) return 0;
+  if(b.free || /^Between sets/.test(r[0])) return 0;
   const base = REST_RULES.find(x=>x[0].test(b.h))[1];
   if(base===0) return 0;
   const m = String(r[2]||"").match(/rest (\d+) sec/i); if(m) return +m[1];
@@ -1911,12 +1911,12 @@ function shiftDocs(back){ const n=SHIFT_IDS.length, old=SHIFT_IDS.map(i=>{ const
       Object.assign(d,{title:o.title,time:o.time,blocks:o.blocks,stair:o.stair,kicker:[name,...o.tail].join(" · ")}); PLAN_BY_DAY[id]=o.plan; }); }
   /* Sunday's mobility session slides to Monday, Dec 28 */
   if(weekKey()==="2026-12-28"){ const m=DAYS.find(d=>d.id==="mon"), u=DAYS.find(d=>d.id==="sun"); m.blocks=u.blocks; m.time=u.time; m.kicker="Monday · Home"; } }
-/* ---------- Trip week (Dec 28 – Jan 3): lift Mon, Tue, Wed, then rest Thu–Sun. ----------
+/* ---------- Trip week (Dec 28 – Jan 3): lift Mon, Tue, Wed, cabin push-ups + abs Thu–Sat, rest Sun. ----------
    Only this week changes. The normal week comes back by itself on Monday, Jan 4. */
 const TRIP_WEEK = "2026-12-28";
 const isTrip = () => weekKey()===TRIP_WEEK;
 if(isTrip()){
-  const D = id => DAYS.find(d=>d.id===id), pool = DAYS.flatMap(d=>d.blocks.flatMap(b=>b.rows));
+  const D = id => DAYS.find(d=>d.id===id), pool = [...DAYS, ...SPARE_DAYS].flatMap(d=>d.blocks.flatMap(b=>b.rows));
   /* Reuse an exercise already in the app: name, new sets, superset tag, new how-to (optional) */
   const R = (name, dose, tag, how) => { const r=pool.find(x=>x[0]===name).slice(); r[1]=dose; r[5]=tag; if(how) r[2]=how; return r; };
   const mon = [
@@ -1935,38 +1935,47 @@ if(isTrip()){
   const tue = [
    {h:"Warm-Up", t:{r:[[36,6],[32,8]]}, note:"The StairMaster already warmed you up. This gets your glutes and shoulder blades working.", rows:[
     R("Glute bridge march","1 × 6 each side"), R("Wall slides","1 × 8")]},
-   {h:"Zercher Squat", info:SQUAT_GUIDE, t:{n:3,rest:120,pre:80,r:[[30,12],[40,15]]}, note:"3 sets, rest 2 min. The press + lift happens inside the rest. Warm up first: 135 × 5.", rows:[
-    R("Smith Zercher squat","3 × 6 @ 165 · to your depth line","A1","Lighter on purpose: you just climbed, and it's the day after Monday's leg work. Skipped Zerchers Monday and feel good? Go 185–200. Bar in your elbow crease, chest tall, 3 sec down, stop above parallel"),
-    R("Between sets: 90/90 front-leg press + lift","2 rounds each side: press 5 sec, lift 5 sec","A2")]},
-   {h:"Single-Leg", t:{n:2,rest:45,r:[[72,18]]}, note:"2 sets, rest 45 sec. Weaker leg first.", rows:[
-    R("Single-leg dumbbell RDL","2 × 8 each leg @ 40 lb","B1")]},
-   {h:"Curls + Shoulders", t:{n:3,rest:30,r:[[55,8],[56,10],[45,12]]}, note:"Superset C, 3 rounds, rest 30 sec. Different muscles each move, so short rest is fine.", rows:[
-    R("Seated dumbbell curl","3 × 10–12 each arm @ 20–25 lb","C1"),
-    R("Crossed cable lateral raise (both arms)","3 × 12–15 @ 10–15 lb each side","C2"),
-    R("Cable face pull","3 × 15 @ 30–40 lb (rope)","C3")]},
-   {h:"Core", info:HLR_GUIDE, t:{n:2,rest:30,r:[[35,10],[90,20]]}, note:"Superset D, 2 rounds, rest 30 sec.", rows:[
-    R("Hanging leg raise, hip curl","2 × 6–8 · 1-sec squeeze, 3 sec down","D1"),
-    R("Cable woodchop, high to low","2 × 10 each side @ 20–30 lb","D2")]},
+   {h:"Zercher + Shoulders", info:SQUAT_GUIDE, t:{n:3,rest:120,pre:80,r:[[30,12],[56,12],[45,12]]}, note:"Superset A, 3 rounds, rest 2 min. Warm up first: 135 × 5. Take the full rest so every Zercher set is solid.", rows:[
+    R("Smith Zercher squat","3 × 6 @ 165 · to your depth line","A1","Bar in your elbow crease, chest tall, 3 sec down, stop above parallel. Not braced and ready? Rest longer before you unrack"),
+    R("Crossed cable lateral raise (both arms)","3 × 12–15 @ 10–15 lb each side","A2"),
+    R("Cable face pull","3 × 15 @ 30–40 lb (rope)","A3")]},
+   {h:"Core", t:{r:[[90,10,2]]}, rows:[
+    R("Cable woodchop, high to low","2 × 10 each side @ 20–30 lb",undefined,"Hips turn first, then ribs, then arms. 1 sec across, 3 sec back. Let the back foot spin: never twist on a planted foot. Rest 30 sec")]},
    {h:"Cool-Down", t:{r:[[90,8]]}, rows:[R("Couch stretch","45 sec each side")]}];
   const wed = [
-   {h:"Warm-Up", t:{r:[[30,6],[32,6]]}, note:"Trip day. Get in, get out, get on the road.", rows:[
+   {h:"Warm-Up", t:{r:[[30,6],[32,6]]}, note:"Trip day. StairMaster first, so you're already warm.", rows:[
     R("Band pull-aparts + chin tuck","1 × 15"), R("Wall slides","1 × 8")]},
    {h:"Handstand", t:{r:[[30,10,2]]}, rows:[
     R("Wall handstand hold","2 × 30 sec",undefined,"Arms locked, push the floor away, ribs down, glutes tight. Rest 30 sec")]},
-   {h:"Bench + Pull-Ups", info:BENCH_GUIDE, guide:true, t:{n:3,rest:90,pre:120,r:[[22,10],[24,12]]}, note:"Superset A, 3 rounds, rest 90 sec. Warm up first: 135 × 8, 185 × 4. No heavy top set today.", rows:[
-    ["Smith bench press","3 × 6 @ 225","Stoppers set. Shoulder blades pinched, 2 sec down to your lower chest, drive up fast. Leave 2 reps in the tank. Chest still sore from Monday? Use 205",HAM,S("smith machine bench press form"),"A1"],
-    R("Bodyweight pull-ups","3 × 6 · easy and clean","A2","Dead hang, pool move, crush the bar, 2 sec down. Every rep looks the same")]},
-   {h:"Core", t:{n:2,rest:30,r:[[50,10],[64,15],[42,8]]}, note:"Superset B, 2 rounds, rest 30 sec.", rows:[
-    R("Cable crunch, heavy","2 × 12 @ up to 50 lb","B1","Ribs toward hips, squeeze 1 sec, slow on the way up, hips still"),
-    R("Cable Pallof press","2 × 8 each side · 2-sec hold","B2"), R("Dead bug, low back glued down","2 × 6 each side","B3")]},
+   {h:"Bench + Pull-Ups", info:BENCH_GUIDE, guide:true, t:{n:4,rest:90,pre:120,r:[[24,12],[24,12]]}, note:"Superset A, 4 rounds, rest 90 sec. Change plates inside the rest. Warm up first: 135 × 8, 185 × 4. No 275 today: you'll have 40 minutes of stairs in your legs and no spotter.", rows:[
+    ["Smith bench press","200 × 10, 215 × 8, 235 × 6, 245 × 5","Stoppers set every set. Shoulder blades pinched, 2 sec down to your lower chest, drive up fast. If a set slows down early, stay at that weight for the rest",HAM,S("smith machine bench press form"),"A1"],
+    R("Bodyweight pull-ups","4 × 6 · easy and clean","A2","Dead hang, pool move, crush the bar, 2 sec down. Every rep looks the same")]},
+   {h:"Curls + Core", info:HLR_GUIDE, t:{n:3,rest:30,r:[[55,8],[50,10],[35,10]]}, note:"Superset B, 3 rounds, rest 30 sec.", rows:[
+    R("Seated dumbbell curl","3 × 10–12 each arm @ 20–25 lb","B1"),
+    R("Cable crunch, heavy","3 × 12 @ up to 50 lb","B2","Ribs toward hips, squeeze 1 sec, slow on the way up, hips still"),
+    R("Hanging leg raise, hip curl","3 × 6–8 · 1-sec squeeze, 3 sec down","B3")]},
    {h:"Cool-Down", t:{r:[[50,8]]}, note:"Open your hips before you sit in the car.", rows:[
     R("Half-kneeling hip flexor stretch, tucked","25 sec each side")]}];
   const put = (id, o) => { let x=0; o.blocks.forEach(b=>{ if(!b.t) return; const q=blockSec(b); b.m=Math.max(1,Math.round(q/60))+" min"; x+=q; }); if(x) o.time=Math.round(x/60)+" min"; Object.assign(D(id), o); };
   put("mon",{kicker:"Monday · Home", title:"Lower + Incline", blocks:mon, stair:["30-min max burn","only if your legs have it after the lift"]});
-  put("tue",{kicker:"Tuesday · Home", title:"Lower + Arms", blocks:tue, stair:["35-min climb","first, then this workout"]});
-  put("wed",{kicker:"Wednesday · Home · Trip day", title:"Upper", blocks:wed});
-  [["thu","Thursday"],["fri","Friday"],["sat","Saturday"],["sun","Sunday"]].forEach(([id,n])=>{ PLAN_BY_DAY[id]=null; PUSH_BY_DAY[id]=false;
-    put(id,{kicker:n+" · Trip", title:"Rest", time:"Rest day", stair:["Off",""], blocks:[{h:"Today",m:"",note:"The work is done. Enjoy the trip. The normal week starts Monday.",rows:[]}]}); });
+  put("tue",{kicker:"Tuesday · Home", title:"Lower + Shoulders", blocks:tue, stair:["35-min climb","first, then this workout"]});
+  put("wed",{kicker:"Wednesday · Home · Trip day", title:"Upper", blocks:wed, stair:["40-min steady sweat","first, then this workout"]});
+  PLAN_BY_DAY.wed="p40";
+  /* Cabin days: no equipment. 100 push-ups inside the circuit, 100 more spread through the day. */
+  const PU="Hands a little wider than your shoulders, body straight, chest to the floor. Break it up if you need to, but finish the 25";
+  const cabin = (ab1, ab2, last) => [
+   {h:"Circuit", t:{n:4,rest:45,r:[[40,5],[35,5],[35,5]]}, note:"Superset A, 4 rounds, rest 45 sec. That's your first 100 push-ups, plus abs. Floor only.", rows:[
+    ["Push-ups","4 × 25",PU,LW,S("perfect push up form"),"A1"], [...ab1,"A2"], [...ab2,"A3"]]},
+   {h:"Posture", t:{r:[last[1]]}, note:"All push and no pull rolls your shoulders forward. This pulls them back.", rows:[last[0]]},
+   {h:"Rest of the Day", m:"", free:true, note:"The other 100. Spread them out: morning, lunch, before dinner, before bed.", rows:[
+    ["Push-ups, spread through the day","4 × 25","Change your hands each set: normal, wide, close, feet up on a couch. Shoulders or elbows feel beat up? Stop at 100 for the day",LW,S("push up variations hand positions")]]}];
+  const five = (name, dose, how) => R(name,dose,undefined,how).slice(0,5);
+  const A = () => cabin(five("V-ups","4 × 8–10"), five("Bent knee wipers","4 × 8 each way"), [R("Prone W to Y lift-offs","2 × 8, 2-sec hold in each"),[48,10,2]]);
+  const B = () => cabin(five("Jack knife, slow","4 × 8–10"), five("Hollow hold","4 × 30 sec","Low back pressed into the floor, ribs down. Bend your knees if your back lifts"), [R("Wall slides","2 × 10"),[40,8,2]]);
+  [["thu","Thursday",A],["fri","Friday",B],["sat","Saturday",A]].forEach(([id,n,f])=>{ PLAN_BY_DAY[id]=null; PUSH_BY_DAY[id]=false;
+    put(id,{kicker:n+" · Trip · No equipment", title:"Upper + Abs", stair:["Off",""], blocks:f()}); });
+  PLAN_BY_DAY.sun=null; PUSH_BY_DAY.sun=false;
+  put("sun",{kicker:"Sunday · Drive home", title:"Rest", time:"Rest day", stair:["Off",""], blocks:[{h:"Today",m:"",note:"Rest day. 600 push-ups are in the bank. Let your chest recover. The normal week, legs included, starts Monday.",rows:[]}]});
   /* Once: back up, then clear last week's checkmarks on the days still ahead. Logged weights stay. */
   if(local.get("hy1-trip")!==TRIP_WEEK){ archiveWeek("before trip "+TRIP_WEEK); const t=(new Date().getDay()+6)%7;
     ["mon","tue","wed","thu","fri","sat","sun"].forEach((id,i)=>{ if(i>t){ const d=docOf(id); d.checks={}; d.am=""; d.cal=""; d.push=false; save(id); } });
